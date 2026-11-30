@@ -130,8 +130,9 @@ time_budget_seconds: 180
   Standard title matching MUST NOT restrict valid non-standard exam layouts.
   Existing canonical root, kind, reserved-directory, question-bank reference,
   and path safety requirements still apply.
-- The manifest root MUST otherwise contain only `title` (as required or
-  forbidden above), `score_cap`, and `items`.
+- The manifest root MUST otherwise contain only path-appropriate `title`,
+  required `time_limit_seconds`, optional `score_cap` and `submission: zip`,
+  and `items`.
 - `items` MUST be an array of objects.
 - Each item MUST contain `id` and `ref`, and MAY contain `points`.
 - `id` MUST match `/^[A-Za-z0-9][A-Za-z0-9_.:-]*$/` and MUST be unique within
