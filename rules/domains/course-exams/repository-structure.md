@@ -10,10 +10,7 @@
 - Course assessment source files MUST use the common migrated Markdown/QTI
   assessment format.
 - An assessment directory MUST contain only `assessment.yaml`, `result/`, and
-  optionally `track-map.yaml` when Track-published. It MUST NOT keep question
-  Markdown locally.
-- Assessment-local runtime configuration files such as `assessment-run.json` are
-  not supported.
+  optionally `track-map.yaml` when Track-published.
 - The question-bank `ref` referenced by each manifest item is the only source of
   truth for question content.
 - Weekly quiz, exam, and preparation-set behavior MUST be distinguished by

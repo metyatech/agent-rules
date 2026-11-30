@@ -15,10 +15,10 @@ GUI verification: `gui-standards`. Procedural detail: `quality-workflow`.
   doesn't mandate it). Verify silent long tests' final exit/results; silence
   proves neither outcome nor justifies restart. For workflows that are used,
   preserve their timeout, billing, and failure-propagation controls. Never weaken
-  tests/assertions or skip existing mandatory gates merely to pass.
+  assertions; never weaken tests or skip existing mandatory gates merely to pass.
 - Behavior-changing code requires risk-proportionate tests; non-behavioral edits
   do not. Bug fixes MUST add red/green regression tests when feasible; otherwise
-  document alternative evidence and the unverified gap. Never weaken assertions.
+  document alternative evidence and the unverified gap.
 - Test behavior, schemas, limits, tool contracts, generated-artifact consistency,
   not rule/docs wording/paraphrases (duplicate policy, break equivalent rewrites).
   Exact literals require concrete external machine-identifier/protocol mandates.

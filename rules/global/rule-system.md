@@ -6,19 +6,22 @@ keywords mean MUST.
 ## Composition
 
 - Never edit generated `AGENTS.md` or `CLAUDE.md` directly.
-- Consumers MUST declare ordered `sources` and `profile` in `agent-ruleset.json`;
-  source-side `agent-profiles.json` selects domains. MUST NOT use legacy
-  `source`, `domains`, or `extra` config or `agent-rules-local` files.
+- Consumers MUST use the current `agent-ruleset.json` schema, declaring complete
+  ordered `sources` and the required `profile`; source-side `agent-profiles.json`
+  selects domains.
 - Put reusable rules in appropriate shared sources; keep truly private rules in
   private sources. compose-agentsmd procedures: `compose-agentsmd/tools/tool-rules.md`.
 
 ## Authoring
 
 - MECE rules (one obligation/module; cross-reference): atomic, imperative,
-  yes/no-testable, unhedged. Proposals/edits: map coverage;
-  compare keep/delete/revise/merge/add. Choose simplest sufficient, preserving
-  necessary obligations. Add only for gaps in rules/judgment worth
-  token/maintenance cost. Report choice, rationale, size delta.
+  yes/no-testable, unhedged. Map coverage; compare keep/delete/revise/merge/add.
+  Choose simplest sufficient; preserve necessary obligations. Add only gaps worth
+  token/maintenance cost. Retain or add prohibitions only when a plausible
+  selectable path causes concrete harm and existing rules/enforcement do not
+  adequately prevent it. Verify supported paths/versions; preserve necessary
+  valid-input guidance and safeguards against bypass or weakening. Report choice,
+  rationale, size delta.
 - Put any-workspace rules in `rules/global/` and selective rules in
   `rules/domains/<domain>/`; encode principles, not surface examples.
 - Persistent user instructions MUST use appropriate modules unless task-scoped.

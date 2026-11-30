@@ -59,7 +59,6 @@ time_budget_seconds: 180
 - `question_type` MUST be one of `descriptive`, `choice`, or `cloze`.
 - `time_budget_seconds` MAY be omitted. When present, it MUST be a positive
   integer.
-- `time_estimate_seconds` MUST NOT be used.
 - `## Type` MUST NOT be used. Put the type in `question_type` frontmatter
   instead.
 - Cloze answers MUST use `{{answer}}` for exact answers or `{{/regex/}}` for
@@ -69,19 +68,10 @@ time_budget_seconds: 180
 - In descriptive and choice questions, `{{...}}` is ordinary text and MAY appear
   in language examples or code snippets.
 - Use `question_type: cloze` when `{{...}}` is intended as a fill-in answer marker.
-- `## Scoring`, when present, MUST be a flat bullet list. Each bullet is one
-  scoring criterion described in prose.
-- `## Scoring` bullets MUST NOT carry inline points. An inline-point prefix
-  form (a hyphen, a number, then a colon before the criterion text) is
-  FORBIDDEN.
-- `## Scoring` MUST NOT use nested list items. A nested list under `## Scoring`
-  is an error.
+- `## Scoring`, when present, MUST be a flat bullet list. Each bullet contains
+  one scoring criterion in prose; points live in the assessment manifest item
+  `points` array.
 - An empty `## Scoring` section is an error.
-- Points are not stored in the question Markdown. Points live in the assessment
-  manifest item `points` array.
-- The manifest item `points` array is REQUIRED if and only if the referenced
-  question has a `## Scoring` section, and its length MUST equal the `## Scoring`
-  bullet count.
 - Keep educational quality rules in the education domain separate from this
   operational Markdown/QTI format rule.
 
@@ -113,7 +103,7 @@ time_budget_seconds: 180
 - Use ordinary HTML, such as `span`, for styled inline markers or blanks instead
   of custom syntax.
 - Scoring rubric criteria MUST use ordinary HTML `p` elements inside
-  `qti-rubric-block view="scorer"`; `qti-p` is FORBIDDEN.
+  `qti-rubric-block view="scorer"`.
 - Generated QTI is the presentation source for Track. QTI-to-Track conversion
   MUST remain structured and HTML-native, with no Markdown intermediate or
   Markdown reparsing; it MUST preserve rich choices, nested pre/code markup,
@@ -142,19 +132,14 @@ time_budget_seconds: 180
   and path safety requirements still apply.
 - The manifest root MUST otherwise contain only `title` (as required or
   forbidden above), optional `time_limit_seconds`, and `items`.
-- A root `type` field is FORBIDDEN. Manifest `type: quiz` and `type: exam` MUST
-  NOT be used. Distinguish quiz,
-  exam, and preparation-set behavior outside the common manifest schema.
-- `items` MUST be an array of objects. A string item is FORBIDDEN.
+- `items` MUST be an array of objects.
 - Each item MUST contain `id` and `ref`, and MAY contain `points`.
 - `id` MUST match `/^[A-Za-z0-9][A-Za-z0-9_.:-]*$/` and MUST be unique within
   the manifest.
 - `ref` MUST be a relative path from the manifest file's directory.
 - `ref` MUST point within the same course's `question-bank/` subtree.
-- `ref` absolute paths are FORBIDDEN and URLs are FORBIDDEN.
 - `ref` MUST resolve to an existing file.
 - `points`, when present, MUST be an array of positive integers.
-- `points` decimal values are FORBIDDEN.
 - `points` length MUST equal the `## Scoring` bullet count in the referenced
   question.
 - `points` is REQUIRED when the referenced question has a `## Scoring` section.
@@ -229,12 +214,7 @@ items:
 - Validation MUST refuse cross-kind refs: quizzes may reference only
   `question-bank/quizzes/`, exams only `question-bank/exams/`, and submissions
   only `question-bank/submissions/`.
-- Assessment directories MUST NOT keep question Markdown locally. They hold
-  `assessment.yaml`, an optional `track-map.yaml`, and `result/` only.
-- Assessment-local runtime configuration files such as `assessment-run.json` are
-  not supported.
-- The `ref`-referenced question-bank Markdown is the only source of truth for
-  question content.
+- Assessment-directory contents are defined in `repository-structure.md`.
 
 ## Assessment-kind requirements
 

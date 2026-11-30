@@ -30,6 +30,8 @@
 ## Resolving uncertainty
 
 - Resolve uncertainty by inspection, tests, or reliable checks where possible.
+  Reassess changed premises against the goal and acceptance criteria; continue
+  with compatible updates unless the premise itself is required.
 - Escalate only user-only judgment gaps; the agent MUST NOT fill them with its
   own default.
 - State material scope, risk, cost, irreversibility, and inferred intent with
@@ -39,8 +41,6 @@
 
 - In user-controlled repos, the user's in-scope request approves the plan;
   implement, test, commit, push, release, and deploy without re-asking.
-- For user-owned publishable packages, "commit and push" or "complete this fix"
-  approves the normal release/publish chain.
 - Delegation approves the plan; delegated agents MUST NOT re-request human
   approval; if scope must expand, fail back.
 - Require explicit approval before destructive/hard-to-reverse actions, third-
@@ -49,8 +49,9 @@
 ## Natural delivery chain
 
 - After any user instruction, follow the delivery chain to terminal state or an
-  irreducible blocker. For user-owned publishable packages, release/publish are
-  in-scope unless the user opts out.
+  irreducible blocker. For user-owned publishable packages, normal release/publish
+  are in-scope even for "commit and push" or "complete this fix", unless the user
+  opts out.
 
 ## Focus discipline
 

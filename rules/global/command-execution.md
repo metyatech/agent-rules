@@ -44,13 +44,9 @@
 
 ## Git
 
-- New Git worktrees MUST be outside every existing Git
-  working-tree root.
-  Verify resolved canonical destination before `git worktree add`
-  or `git worktree move`.
-  MUST NOT create or move a worktree into a repository's own directory,
-  including `.worktrees/` or nested paths. Use an external sibling; otherwise
-  stop.
+- Before `git worktree add` or `git worktree move`, verify the resolved canonical
+  destination is an external sibling outside every existing Git working-tree
+  root; otherwise stop.
 
 - Repository-scoped Git commands MUST select their repo explicitly, independent
   of shell directory. Avoid prompts (`--no-edit` or `GIT_EDITOR=true`).
