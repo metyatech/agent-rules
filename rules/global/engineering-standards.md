@@ -48,14 +48,14 @@
 
 ## Feature, restriction, and diagnostic design
 
-- Justify feature/restriction additions, changes, retention (e.g. allowlists,
-  suppression, replacement, access/display/processing limits): concrete needs,
-  failure modes, benefits vs implementation/maintenance/test/operational costs;
-  consider removal. For specific use cases, inspect constraints; prefer
-  removing needless restrictions or generalizing existing functionality over
-  special cases when sufficient. Remove obsolete restrictions; preserve specified
-  behavior and input-shape/authorization/state-transition validation. For user
-  decisions, explain each feature's behavior, purpose, removal impact.
+- Justify feature/restriction/check additions, changes, retention: concrete needs,
+  reachable failures, existing guarantees, benefits vs implementation/test/
+  maintenance/operational costs and harm to valid flows. Inspect constraints;
+  prefer sufficient removal/generalization over special cases. Remove obsolete
+  restrictions and redundant checks; validate at the appropriate boundary,
+  repeat only for distinct risks. Preserve specified behavior and input-shape/
+  authorization/state-transition validation. Explain behavior, purpose, removal
+  impact for user decisions.
 - Preserve structured diagnostic IDs verbatim (including unknown non-empty IDs);
   never genericize unregistered IDs. Escape line-safely/reversibly (actual
   newlines vs literal backslashes); validate known/unknown/missing IDs and

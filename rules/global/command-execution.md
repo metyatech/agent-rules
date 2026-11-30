@@ -117,12 +117,12 @@
   shell, tests or all commands. Include a brief reason in every native approval
   request.
 - For a new MXC-specific signature, request native approval once for the same
-  scoped command/directory; for tests, request the original full suite, never a
-  link-only probe. Use the configured reviewer (auto_review when available).
-  If approved, run the same command once and verify its exit code and all
-  assertions/the whole suite. Partial results and skipped tests are not passes.
-  If refused, unavailable or failing, do not retry or bypass; report uncovered
-  verification and continue independent safe work.
+  scoped command/directory (original full test suite, not a link-only probe)
+  via the configured reviewer (auto_review when available). If approved, run
+  once; verify exit code and all assertions. Equivalent host success satisfies
+  the gate; require no MXC pass or product/test changes solely for MXC.
+  Partial/skipped results are not passes. If refused, unavailable or failing,
+  do not retry or bypass; report gaps and continue independent safe work.
 - On Windows, MXC `EPERM`, `EACCES` or WinError 5 for junctions/hard links or
   atomic replacement, including sandboxed/redirected `%TEMP%`/`%LOCALAPPDATA%`,
   indicates a capability limit, not an app defect or OS denial. Node
