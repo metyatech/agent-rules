@@ -57,9 +57,7 @@ time_budget_seconds: 180
 ## Question frontmatter and sections
 
 - `question_type` MUST be one of `descriptive`, `choice`, or `cloze`.
-- `time_budget_seconds` MUST be a positive safe integer or exact `unlimited`
-  when present; quiz and exam questions MUST provide it, while submissions MAY
-  omit it.
+- `time_budget_seconds` MUST be a positive safe integer or exact `unlimited` for every question.
 - `## Type` MUST NOT be used. Put the type in `question_type` frontmatter
   instead.
 - Cloze answers MUST use `{{answer}}` for exact answers or `{{/regex/}}` for
@@ -118,8 +116,7 @@ time_budget_seconds: 180
 ## Manifest format
 
 - The manifest is `assessment.yaml`.
-- Manifests MUST contain `items`.
-- Manifests MAY contain `time_limit_seconds` and `score_cap`.
+- Manifests MUST contain `items` and `time_limit_seconds`; they MAY contain `score_cap`.
 - Standard assessment titles MUST be derived from course metadata only for
   exact standard paths under the canonical course/year/semester root:
   `quizzes/wNN/assessment.yaml` (two digits), or
@@ -134,7 +131,7 @@ time_budget_seconds: 180
   Existing canonical root, kind, reserved-directory, question-bank reference,
   and path safety requirements still apply.
 - The manifest root MUST otherwise contain only `title` (as required or
-  forbidden above), optional `time_limit_seconds`, `score_cap`, and `items`.
+  forbidden above), `score_cap`, and `items`.
 - `items` MUST be an array of objects.
 - Each item MUST contain `id` and `ref`, and MAY contain `points`.
 - `id` MUST match `/^[A-Za-z0-9][A-Za-z0-9_.:-]*$/` and MUST be unique within
@@ -154,14 +151,12 @@ time_budget_seconds: 180
 - The manifest `id` of an item is the QTI item XML filename and the QTI item
   identifier.
 - Item order in the manifest is the assessment-test order.
-- `time_limit_seconds`, when present, MUST be a positive safe integer, exact
-  `sum`, or exact `unlimited`. A finite value overrides item budgets;
-  `unlimited` means no QTI time limit. `sum` requires a budget for every item,
-  sums finite budgets safely, and resolves to unlimited if any budget is
-  unlimited, independent of item order.
-- Without `time_limit_seconds`, all present budgets are summed, all omitted
-  budgets resolve to unlimited, and a mixed set is invalid. Staged manifests
-  MUST contain the resolved value so QTI omits `qti-time-limits` for unlimited.
+- `time_limit_seconds` MUST be a positive safe integer, exact `sum`, or exact
+  `unlimited`. A finite value overrides item budgets; unlimited means no QTI
+  limit. Sum requires every question budget, safely sums finite budgets, and
+  resolves unlimited if any budget is unlimited, regardless of item order.
+- Assessment validation MUST resolve the limit and reject invalid budgets or
+  finite overflow. Staged manifests MUST contain the resolved value.
 - `score_cap`, when present, MUST be a positive safe integer no greater than
   the safe sum of all manifest criterion points; at least one scored criterion
   is required. It limits the effective maximum without adding a criterion.
@@ -225,8 +220,8 @@ items:
 - The supported assessment kinds are `quizzes`, `exams`, and `submissions`.
 - All kinds support only the `descriptive`, `choice`, and `cloze`
   `question_type` values.
-- Quiz and exam question-bank and assessment validation MUST require a valid
-  `time_budget_seconds` and a non-empty `## Explanation` section.
+- Quiz and exam validation MUST require a non-empty `## Explanation` section; all
+  question kinds require a valid `time_budget_seconds` as defined above.
 - `資料` MAY be omitted for quizzes, exams, and submissions. When present, it
   MUST contain exactly `repo` and `path`; the existing `owner/name` repository
   validation and safe relative-path validation apply.
@@ -234,13 +229,10 @@ items:
   common scoring rules above.
 - Exam validation MUST continue to require `## Scoring` and the corresponding
   manifest item `points` array.
-- Submission question-bank and assessment validation MUST allow omitted
-  `time_budget_seconds` and `## Explanation`. A present budget MUST be a
-  positive safe integer or exact `unlimited`; a present explanation MUST be
-  non-empty.
+- Submission question-bank and assessment validation MAY allow omitted
+  `## Explanation`; when present, it MUST be non-empty.
 - Submission questions MUST NOT contain `## Scoring`, and submission manifest
   items MUST NOT contain `points`.
-- Submission manifests MUST contain `time_limit_seconds`.
 
 ## Preparation and regular exam pairing
 
