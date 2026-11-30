@@ -17,10 +17,9 @@ keywords mean MUST.
 - MECE rules (one obligation/module; cross-reference): atomic, imperative,
   yes/no-testable, unhedged. Map coverage; compare keep/delete/revise/merge/add.
   Choose simplest sufficient; preserve necessary obligations. Add only gaps worth
-  token/maintenance cost. Retain or add prohibitions only when a plausible
-  selectable path causes concrete harm and existing rules/enforcement do not
-  adequately prevent it. Verify supported paths/versions; preserve necessary
-  valid-input guidance and safeguards against bypass or weakening. Report choice,
+  token/maintenance cost. Apply `engineering-standards.md`. Verify supported
+  paths/versions; preserve necessary valid-input guidance and safeguards against
+  bypass or weakening. Report choice,
   rationale, size delta.
 - Put any-workspace rules in `rules/global/` and selective rules in
   `rules/domains/<domain>/`; encode principles, not surface examples.

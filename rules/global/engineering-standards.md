@@ -50,7 +50,9 @@
 
 - Justify feature/restriction/check additions, changes, retention: concrete needs,
   reachable failures, existing guarantees, benefits vs implementation/test/
-  maintenance/operational costs and harm to valid flows. Inspect constraints;
+  maintenance/operational costs and harm to valid flows. Use prohibitions iff
+  plausible selectable, concretely harmful paths evade existing rules/enforcement.
+  Inspect constraints;
   prefer sufficient removal/generalization over special cases. Remove obsolete
   restrictions and redundant checks; validate at the appropriate boundary,
   repeat only for distinct risks. Preserve specified behavior and input-shape/
