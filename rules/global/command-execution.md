@@ -80,14 +80,15 @@
 
 ## Privilege
 
-- For clearly in-scope operations requiring OS-admin rights, MAY run `sudo`
-  directly without separate per-command authorization or confirmation; on
-  Windows use the narrowest available admin execution per operation. This doesn't
-  expand scope, authorize destructive or hard-to-reverse work, override
-  explicit prohibitions, or allow broad security changes.
-  Keep command/target narrow. Retry ambiguous denials via approved sandbox/host;
-  for MXC use native Codex approval, not `sudo`. Never disable sandbox
-  protections as a shortcut.
+- Check admin necessity first; never elevate for optional low-risk tests/probes.
+  For clearly in-scope operations requiring it, MAY run scoped `sudo` directly
+  without per-command authorization or confirmation; on Windows use the narrowest
+  admin execution. Keep command/target narrow; this doesn't authorize destructive,
+  hard-to-reverse, prohibited work or broad security changes. If elevation
+  fails/is unavailable or the user cannot interact, don't retry without
+  materially changed prerequisites; use safe alternatives, record user-approved
+  optional checks NOT RUN with reason/scope, or report the blocker. MXC requires
+  native Codex approval, not `sudo`; never disable sandbox protections.
 
 ## Windows
 
