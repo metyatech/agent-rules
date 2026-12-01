@@ -57,7 +57,8 @@ time_budget_seconds: 180
 ## Question frontmatter and sections
 
 - `question_type` MUST be one of `descriptive`, `choice`, or `cloze`.
-- `time_budget_seconds` MUST be a positive safe integer or exact `unlimited` for every question.
+- `time_budget_seconds` MUST be a positive safe integer or exact `unlimited`
+  for every question.
 - `## Type` MUST NOT be used. Put the type in `question_type` frontmatter
   instead.
 - Cloze answers MUST use `{{answer}}` for exact answers or `{{/regex/}}` for
@@ -68,8 +69,9 @@ time_budget_seconds: 180
   in language examples or code snippets.
 - Use `question_type: cloze` when `{{...}}` is intended as a fill-in answer marker.
 - `## Scoring`, when present, MUST contain top-level `- <criterion>` bullets.
-  A criterion MAY have one `  - Examples:` child with one or more non-empty
-  `    - <example>` children; no other or deeper nesting is allowed. Examples
+  A criterion MAY have one `- Examples:` child indented two spaces, with one
+  or more non-empty `- <example>` children indented four spaces; no other or
+  deeper nesting is allowed. Examples
   are ordered, illustrative, non-exhaustive, and never scored. Only criteria
   count against manifest item `points`; an empty section or malformed example
   block is an error.
