@@ -57,9 +57,8 @@ time_budget_seconds: 180
 ## Question frontmatter and sections
 
 - `question_type` MUST be one of `descriptive`, `choice`, or `cloze`.
-- Quiz and exam questions MUST contain `time_budget_seconds` as a positive
-  safe integer or exact `unlimited`. Submission questions MAY omit it; when
-  present, it MUST use one of those valid values.
+- Quiz, exam, and submission questions MUST contain `time_budget_seconds` as a
+  positive safe integer or exact `unlimited`.
 - `## Type` MUST NOT be used. Put the type in `question_type` frontmatter
   instead.
 - Cloze answers MUST use `{{answer}}` for exact answers or `{{/regex/}}` for
@@ -155,13 +154,11 @@ time_budget_seconds: 180
 - The manifest `id` of an item is the QTI item XML filename and the QTI item
   identifier.
 - Item order in the manifest is the assessment-test order.
-- New manifests MUST declare `time_limit_seconds` as a positive safe integer,
-  exact `sum`, or exact `unlimited`. For legacy source manifests only, runtime
-  validation continues to accept an omitted limit: all item budgets present
-  resolves to their sum, all absent resolves to unlimited, and a mixed set is
-  an error. A finite value overrides item budgets; explicit unlimited remains
-  unlimited. Sum requires every question budget, safely sums finite budgets,
-  and resolves unlimited if any budget is unlimited, regardless of item order.
+- Every manifest MUST declare `time_limit_seconds` as a positive safe integer,
+  exact `sum`, or exact `unlimited`; omitted limits are invalid. A finite value
+  overrides item budgets; explicit unlimited remains unlimited. Sum requires
+  every question budget, safely sums finite budgets, and resolves unlimited if
+  any question budget is unlimited, regardless of item order.
 - Assessment validation MUST resolve the limit and reject invalid budgets or
   finite overflow. Staged manifests MUST contain the resolved value.
 - `score_cap`, when present, MUST be a positive safe integer no greater than
@@ -227,9 +224,9 @@ items:
 - The supported assessment kinds are `quizzes`, `exams`, and `submissions`.
 - All kinds support only the `descriptive`, `choice`, and `cloze`
   `question_type` values.
-- Quiz and exam validation MUST require a non-empty `## Explanation` section
-  and a valid `time_budget_seconds` as defined above. Submission questions MAY
-  omit the budget; if present, it MUST be valid.
+- Quiz, exam, and submission validation MUST require a valid
+  `time_budget_seconds` as defined above. Quiz and exam validation MUST also
+  require a non-empty `## Explanation` section.
 - `資料` MAY be omitted for quizzes, exams, and submissions. When present, it
   MUST contain exactly `repo` and `path`; the existing `owner/name` repository
   validation and safe relative-path validation apply.
