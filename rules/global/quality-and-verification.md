@@ -4,23 +4,29 @@ GUI verification: `gui-standards`. Procedural detail: `quality-workflow`.
 
 ## Verification gates
 
-- Define binary acceptance criteria and an independent test oracle before
-  changes. Select checks by affected contracts, risk, detection value, and cost,
-  not change size; cover normal/boundary/failure cases; expand to
-  integration/E2E/repo-wide for shared components, dependencies, runtime, broad
-  workflows, or uncertainty as warranted.
-- Run required repo/CI/branch-protection/release checks (focused during
-  investigation, full after final changes); use smallest sufficient existing
-  commands; report broader omissions (an all-in-one verifier alone doesn't
-  mandate them). Verify
-  silent long checks' final results; silence proves neither pass nor restart.
-  Preserve used-workflow timeout, billing, and failure propagation. Never weaken
-  tests/assertions or skip mandatory gates. Explicit user waiver may omit a
-  high-cost, genuinely low-risk optional check; record NOT RUN, reason, scope,
-  and residual gap, never PASS. Actual failures or missing mandatory gates block.
-- Behavior-changing code requires risk-proportionate tests; non-behavioral edits
-  do not. Bug fixes MUST add red/green regression tests when feasible; otherwise
-  document alternative evidence and the unverified gap.
+- Define binary acceptance criteria and an independent oracle before changes.
+  Select checks by affected contracts, risk, detection value, and cost, not change
+  size; cover normal/boundary/failure cases; expand to integration/E2E/repo-wide
+  for shared components, dependencies, runtime, broad workflows, or uncertainty
+  as warranted.
+- Assess applicability of existing verification requirements. Run applicable
+  repo/CI/branch-protection/release gates using the smallest sufficient existing
+  commands (focused during investigation, full applicable set after final
+  changes). Omit unaffected checks unless externally enforced; review blanket
+  internal requirements that demand unnecessary checks. Never bypass enforced
+  gates, skip applicable mandatory checks, or weaken tests/assertions. Report
+  omissions; user-waived high-cost, genuinely low-risk optional checks are NOT
+  RUN with reason, scope, and residual gap, never PASS. Verify silent long checks'
+  final results; silence proves neither pass nor restart. Preserve workflow
+  timeout, billing, and failure propagation. Actual failures or missing
+  applicable mandatory gates block.
+- Behavior-changing code requires risk-proportionate tests. For text/content-only
+  edits, verify affected accuracy, requirements, format, references, conversion,
+  and rendering; omit unaffected optional system tests. Reuse verification
+  results while their relevant inputs, dependencies, and execution conditions
+  remain unchanged. Text files that change executable code or configuration
+  behavior are behavior changes. Bug fixes MUST add red/green regression tests
+  when feasible; otherwise document alternative evidence and gaps.
 - Test behavior, schemas, limits, tool contracts, generated-artifact consistency,
   not rule/docs wording/paraphrases (duplicate policy, break equivalent rewrites).
   Exact literals require concrete external machine-identifier/protocol mandates.
@@ -64,12 +70,13 @@ GUI verification: `gui-standards`. Procedural detail: `quality-workflow`.
 - Verify live-update compatibility with surviving processes, in-memory/persisted
   state, locks, queues, sessions, and mixed versions as applicable; cold-start
   success alone is insufficient.
-- After runtime dependency updates, verify intended revisions actually load/run
-  per claimed environment, not just manifest/lockfile/package-manager/Git sync;
-  rebuild dependent artifacts as needed and run focused checks. For deployed
-  behavior changes, exercise affected and material adjacent workflows via normal
-  user-facing entrypoints; assert observable outcomes. Version/health checks or
-  installed suites alone do not prove user behavior (`post-deploy`).
+- After runtime dependency updates, rebuild dependent artifacts as needed and
+  verify intended revisions actually load/run per claimed environment with
+  focused checks; manifest/lockfile/package-manager/Git sync alone is
+  insufficient. For deployed behavior changes, assert observable outcomes of
+  affected and material adjacent workflows via normal user-facing entrypoints,
+  not merely version/health checks or installed suites (`post-deploy`). Clean
+  temp resources.
 - Test OS-specific script generation, process launch, and autostart changes on
   actual OS/interpreter where feasible, not just text/mocks; cover applicable
   first install, migration, update, and failure recovery.

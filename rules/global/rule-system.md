@@ -14,13 +14,12 @@ keywords mean MUST.
 
 ## Authoring
 
-- MECE rules (one obligation/module; cross-reference): atomic, imperative,
-  yes/no-testable, unhedged. Map coverage; compare keep/delete/revise/merge/add.
-  Choose simplest sufficient; preserve necessary obligations. Add only gaps worth
-  token/maintenance cost. Apply `engineering-standards.md`. Verify supported
-  paths/versions; preserve necessary valid-input guidance and safeguards against
-  bypass or weakening. Report choice,
-  rationale, size delta.
+- MECE (one obligation/module; cross-reference), atomic, imperative,
+  yes/no-testable, unhedged. Map coverage; compare keep/delete/revise/merge/add;
+  choose simplest sufficient, preserving necessary obligations, valid-input
+  guidance and anti-bypass/weakening safeguards. Apply `engineering-standards.md`;
+  add only gaps worth token/maintenance cost. Verify supported paths/versions;
+  report choice, rationale, size delta.
 - Put any-workspace rules in `rules/global/` and selective rules in
   `rules/domains/<domain>/`; encode principles, not surface examples.
 - Persistent user instructions MUST use appropriate modules unless task-scoped.
@@ -46,5 +45,5 @@ keywords mean MUST.
 ## Mechanisation
 
 - Mechanize concrete machine contracts or critical invariants only when detection
-  benefit exceeds implementation and maintenance cost. Reuse existing checks; do
-  not add prose tests, duplicate gates, or infrastructure to verify infrastructure.
+  benefit exceeds implementation/maintenance cost. Reuse checks; no duplicate
+  gates or infrastructure to verify infrastructure.

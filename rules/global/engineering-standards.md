@@ -48,16 +48,15 @@
 
 ## Feature, restriction, and diagnostic design
 
-- Justify feature/restriction/check additions, changes, retention: concrete needs,
-  reachable failures, existing guarantees, benefits vs implementation/test/
-  maintenance/operational costs and harm to valid flows. Use prohibitions iff
-  plausible selectable, concretely harmful paths evade existing rules/enforcement.
-  Inspect constraints;
-  prefer sufficient removal/generalization over special cases. Remove obsolete
-  restrictions and redundant checks; validate at the appropriate boundary,
-  repeat only for distinct risks. Preserve specified behavior and input-shape/
-  authorization/state-transition validation. Explain behavior, purpose, removal
-  impact for user decisions.
+- Justify feature/restriction changes and retention by concrete needs, reachable
+  failures, existing guarantees, and benefits vs costs and harm to valid flows.
+  Prohibit only plausible
+  selectable, concretely harmful paths not already prevented. Inspect constraints;
+  prefer sufficient
+  removal/generalization over special cases; remove obsolete restrictions and
+  redundant checks. Validate at appropriate boundaries; repeat only for distinct
+  risks. Preserve specified behavior and input-shape/authorization/state-transition
+  validation. Explain behavior, purpose, and removal impact for user decisions.
 - Preserve structured diagnostic IDs verbatim (including unknown non-empty IDs);
   never genericize unregistered IDs. Escape line-safely/reversibly (actual
   newlines vs literal backslashes); validate known/unknown/missing IDs and
@@ -99,9 +98,7 @@
   or readability need.
 - No default hooks: add only for evidenced recurring misses or risks better
   prevented before commit than by existing checks; keep them lightweight and
-  staged-file scoped. CI MUST NOT mutate the repository. Use CI only for distinct
-  value, not every local check or PR by default. Remove existing gates only after
-  evidence-based review; never ignore or weaken required checks to pass. Used
+  staged-file scoped. CI MUST NOT mutate the repository. Used
   GitHub Actions `push`/`pull_request` jobs retain
   `timeout-minutes: 10`; optimize before a user-approved extension, capped at 15.
   Run longer checks manually. Keep within included usage unless paid spend is
@@ -134,9 +131,3 @@
 
 - Design tools/services for agent compatibility through standard interfaces
   (`cli-design` for CLI).
-
-## Post-change deployment verification
-
-- Assess deployment (`post-deploy`): apply dependency changes to actual runtimes;
-  rebuild globally linked packages/running services, restart as needed. Verify
-  live state/affected behavior per `quality-and-verification`; clean temp resources.

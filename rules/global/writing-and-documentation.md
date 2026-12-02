@@ -5,10 +5,14 @@
 - Reply in Japanese unless requested otherwise. Report commits/pushes only if
   this turn changed files. Explain new tools/features/artifacts' purpose, use,
   key capabilities.
-- Keep progress reports short/user-focused; prefer long uninterrupted
-  execution blocks;
-  explain internals on request. Omit command transcripts unless requested.
-  Report unresolved technical/environment issues at task end.
+- Report progress briefly, focused on user outcomes; prefer long uninterrupted
+  execution blocks. Explain internals or show command transcripts only on
+  request. Report unresolved technical/environment issues at task end.
+- Register, save, publish, or apply user-approved text unchanged. Do not
+  independently add, delete, rephrase, summarize, translate, or change its
+  notation; allow only format conversions that preserve the text. If a textual
+  change is necessary, propose it and obtain renewed approval. Verify the
+  applied text against the approved version.
 
 ## Developer
 

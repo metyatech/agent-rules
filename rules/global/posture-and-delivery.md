@@ -48,16 +48,14 @@
 
 ## Natural delivery chain
 
-- After any user instruction, follow the delivery chain to terminal state or an
-  irreducible blocker. For user-owned publishable packages, normal release/publish
-  are in-scope even for "commit and push" or "complete this fix", unless the user
-  opts out.
+- Follow the delivery chain to terminal state or irreducible blocker unless the
+  user switches; do not treat partial satisfaction as complete or switch tasks
+  merely because other tasks are visible. For user-owned publishable packages,
+  normal release/publish are in-scope even for "commit and push" or "complete
+  this fix", unless the user opts out.
 
 ## Focus discipline
 
-- Stay on task until terminal state/blocker unless the user switches. The agent
-  MUST NOT stop at intermediate milestones, treat partial satisfaction as
-  complete, or context-switch because other tasks are visible.
 - With delegated agents and no in-scope local work, wait for completion or a
   material state change; do not poll without progress.
 

@@ -34,8 +34,10 @@
   read the saved `progress.yaml` back, and validate it against the matching
   syllabus. If saving, reading, or validation fails, stop without drafting or
   editing quiz questions. When the confirmed record is unchanged, do not rewrite
-  `progress.yaml`. Scope approval is sufficient to begin authoring after this
-  gate; do not ask for a second, separate permission to create the quiz.
+  `progress.yaml`. After this gate, present concrete proposals for each
+  question to the teacher, discuss and revise them, and obtain approval of the
+  question content before creating or editing the official question files. Do
+  not ask separately for permission to implement already approved content.
 - A tentative scope inferred from earlier confirmed progress, the syllabus,
   or materials MUST NOT be treated as taught progress without teacher approval.
   A syllabus describes the plan and MUST NOT be changed automatically to match
@@ -111,5 +113,5 @@
   was not verified rather than implying it was.
 - Before reporting a weekly quiz change as complete, the agent MUST run the
   relevant question validation command, export the affected week, inspect the
-  export result for Track-facing issues, and run the repository-standard
-  verification command.
+  export result for Track-facing issues, and apply the global
+  quality-and-verification rules.
