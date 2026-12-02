@@ -4,22 +4,30 @@ GUI verification: `gui-standards`. Procedural detail: `quality-workflow`.
 
 ## Verification gates
 
-- Define the requested outcome and sufficient independent evidence before
-  changes. Choose normal/boundary/failure and broader integration/E2E/repo-wide
-  checks by affected contracts, risk, detection value, and cost. Simple probes
-  and text edits need no bespoke harness when direct observation suffices.
-- Run applicable repo/CI/branch-protection/release gates with the smallest
-  sufficient commands (focused during investigation, full applicable final set).
-  Omit unaffected/low-value optional checks autonomously; report material
-  omissions as NOT RUN with reason/residual gap, never PASS. Never bypass enforced
-  gates, skip applicable mandatory checks, or weaken assertions. Verify silent
-  results; preserve timeout, billing, and failure propagation. Actual failures or
-  missing mandatory gates block.
-- Retained behavior changes need risk-proportionate tests; disposable probes may
-  use safe direct execution and independent observation. For text edits, verify
-  affected content/rendering; omit unaffected tests. Reuse valid evidence. Bug
-  fixes need red/green regressions when feasible; otherwise state alternative
-  evidence/gaps.
+- Define outcome, binary acceptance criteria, and an independent oracle.
+  Choose normal/boundary/failure and broader integration/E2E/repo-wide
+  checks by affected contracts, risk, detection value, total cost—not change
+  size. Expand when shared components, dependencies, runtime, broad workflows, or
+  uncertainty warrant. Prefer direct checks; make one-off tools only when simpler
+  checks cannot supply necessary evidence cost-effectively. Reassess when blocked.
+  Simple probes/text edits need no bespoke harness when direct observation
+  suffices.
+- Run applicable repo/CI/branch-protection/release gates with smallest sufficient
+  commands: focused investigation, full final set. Omit unaffected/
+  low-value optional checks autonomously; report material omissions NOT RUN with
+  reason/residual gap, never PASS. Never bypass enforced gates, skip mandatory
+  checks, or weaken tests/assertions. Verify silent results; preserve
+  timeouts, billing, failure propagation. Failures/missing mandatory gates block.
+- Reuse sufficient evidence across checks/agents under unchanged
+  inputs/dependencies/conditions. Before extra checks, identify unmet criteria
+  or distinct uncovered risks; stop when acceptance criteria and
+  applicable gates are met.
+- Retained behavior changes, including executable code/config in text files,
+  need risk-proportionate tests. Disposable probes may use safe direct execution/
+  independent observation. Content-only edits: verify affected accuracy,
+  requirements, format, references, conversion, rendering; omit unaffected
+  optional system tests. Bug fixes MUST add red/green regression tests when
+  feasible; otherwise document alternative evidence/gaps.
 - Test behavior, schemas, limits, tool contracts, generated-artifact consistency,
   not rule/docs wording/paraphrases (duplicate policy, break equivalent rewrites).
   Exact literals require concrete external machine-identifier/protocol mandates.
