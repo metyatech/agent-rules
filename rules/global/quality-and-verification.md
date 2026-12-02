@@ -4,29 +4,22 @@ GUI verification: `gui-standards`. Procedural detail: `quality-workflow`.
 
 ## Verification gates
 
-- Define binary acceptance criteria and an independent oracle before changes.
-  Select checks by affected contracts, risk, detection value, and cost, not change
-  size; cover normal/boundary/failure cases; expand to integration/E2E/repo-wide
-  for shared components, dependencies, runtime, broad workflows, or uncertainty
-  as warranted.
-- Assess applicability of existing verification requirements. Run applicable
-  repo/CI/branch-protection/release gates using the smallest sufficient existing
-  commands (focused during investigation, full applicable set after final
-  changes). Omit unaffected checks unless externally enforced; review blanket
-  internal requirements that demand unnecessary checks. Never bypass enforced
-  gates, skip applicable mandatory checks, or weaken tests/assertions. Report
-  omissions; user-waived high-cost, genuinely low-risk optional checks are NOT
-  RUN with reason, scope, and residual gap, never PASS. Verify silent long checks'
-  final results; silence proves neither pass nor restart. Preserve workflow
-  timeout, billing, and failure propagation. Actual failures or missing
-  applicable mandatory gates block.
-- Behavior-changing code requires risk-proportionate tests. For text/content-only
-  edits, verify affected accuracy, requirements, format, references, conversion,
-  and rendering; omit unaffected optional system tests. Reuse verification
-  results while their relevant inputs, dependencies, and execution conditions
-  remain unchanged. Text files that change executable code or configuration
-  behavior are behavior changes. Bug fixes MUST add red/green regression tests
-  when feasible; otherwise document alternative evidence and gaps.
+- Define the requested outcome and sufficient independent evidence before
+  changes. Choose normal/boundary/failure and broader integration/E2E/repo-wide
+  checks by affected contracts, risk, detection value, and cost. Simple probes
+  and text edits need no bespoke harness when direct observation suffices.
+- Run applicable repo/CI/branch-protection/release gates with the smallest
+  sufficient commands (focused during investigation, full applicable final set).
+  Omit unaffected/low-value optional checks autonomously; report material
+  omissions as NOT RUN with reason/residual gap, never PASS. Never bypass enforced
+  gates, skip applicable mandatory checks, or weaken assertions. Verify silent
+  results; preserve timeout, billing, and failure propagation. Actual failures or
+  missing mandatory gates block.
+- Retained behavior changes need risk-proportionate tests; disposable probes may
+  use safe direct execution and independent observation. For text edits, verify
+  affected content/rendering; omit unaffected tests. Reuse valid evidence. Bug
+  fixes need red/green regressions when feasible; otherwise state alternative
+  evidence/gaps.
 - Test behavior, schemas, limits, tool contracts, generated-artifact consistency,
   not rule/docs wording/paraphrases (duplicate policy, break equivalent rewrites).
   Exact literals require concrete external machine-identifier/protocol mandates.
@@ -91,8 +84,8 @@ GUI verification: `gui-standards`. Procedural detail: `quality-workflow`.
 - Separate incident recovery, leftover cleanup, prevention. Check current state
   before recovery; never repeat completed user/agent actions. On user direction,
   take safe interim measures without awaiting permanent fixes.
-- Strengthen each bug's earliest deterministic gate against broader patterns;
-  report instance-only fixes, verified scope, residual risk; never claim bug-free.
+- Strengthen earliest deterministic gates when recurrence risk warrants; report
+  scope/residual risk; never claim bug-free.
 - For parser/converter/scorer/generator fixes, assess affected persisted outputs,
   compare source/generated artifacts as warranted, identify unverified portions,
   decide repair/regeneration.

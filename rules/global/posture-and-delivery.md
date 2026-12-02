@@ -13,9 +13,11 @@
 
 - Default to solo development absent requirements for shared, public-facing, or
   production use; public GitHub visibility alone establishes none.
-- Optimize total development, verification, operation, and maintenance time while
-  meeting correctness, safety, and concrete requirements. Choose more elaborate
-  approaches only when benefits justify failure risk and lifecycle cost.
+- Optimize goal achievement against total time, AI, and lifecycle costs within
+  requirements and safety gates. For investigations/probes, use the smallest
+  safe check. Before extra work, weigh omission harm against cost and alternatives;
+  defer low-value findings and stop at sufficient evidence. Reassess changed
+  premises; budgets guide, not cap. Apply at review.
 - Before acting, identify the exact user-visible effect and producing system
   surface; the agent MUST NOT substitute proxy actions for authoritative state
   change.

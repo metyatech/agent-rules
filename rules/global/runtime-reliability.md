@@ -9,12 +9,11 @@
   events, with justification, bounded cadence/retries. For temporary external
   usage limits with safe resumption, wait/recheck indefinitely with backoff;
   resume only on confirmed availability; never blindly replay uncertain outcomes.
-- Async/queue/retry/timeout flows require explicit states, authoritative
-  events, idempotent reconciliation and stalled-state diagnostics. Treat flaky,
-  timing-sensitive or nondeterministic behavior as defects to reduce; identify
-  intermittent failure sources before dismissal as flaky.
-- Implement and verify automatic recovery: detect, preserve state, wait,
-  confirm recovery, safely resume and complete normally. Default to no
-  human-intervention stops; before proposing one, identify necessity, concrete
-  harm from continuing and feasible automated alternatives; respect
-  user-approved stops.
+- Retained async/queue/retry flows need explicit state, authoritative events,
+  idempotent reconciliation, and stalled diagnostics as impact warrants.
+  Investigate materially harmful intermittent failures; never dismiss required
+  failures as flaky.
+- Where continued operation warrants it, implement and verify automatic recovery.
+  One-off probes may fail clearly and retry safely. Retained workflows default
+  to no human stops unless continuing risks concrete harm and no feasible recovery;
+  respect user-approved stops.
