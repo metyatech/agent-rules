@@ -5,28 +5,30 @@ GUI verification: `gui-standards`. Procedural detail: `quality-workflow`.
 ## Verification gates
 
 - Define binary acceptance criteria and an independent oracle before changes.
-  Select checks by affected contracts, risk, detection value, and cost, not change
-  size; cover normal/boundary/failure cases; expand to integration/E2E/repo-wide
-  for shared components, dependencies, runtime, broad workflows, or uncertainty
-  as warranted.
-- Assess applicability of existing verification requirements. Run applicable
-  repo/CI/branch-protection/release gates using the smallest sufficient existing
-  commands (focused during investigation, full applicable set after final
-  changes). Omit unaffected checks unless externally enforced; review blanket
-  internal requirements that demand unnecessary checks. Never bypass enforced
-  gates, skip applicable mandatory checks, or weaken tests/assertions. Report
-  omissions; user-waived high-cost, genuinely low-risk optional checks are NOT
-  RUN with reason, scope, and residual gap, never PASS. Verify silent long checks'
-  final results; silence proves neither pass nor restart. Preserve workflow
-  timeout, billing, and failure propagation. Actual failures or missing
-  applicable mandatory gates block.
-- Behavior-changing code requires risk-proportionate tests. For text/content-only
-  edits, verify affected accuracy, requirements, format, references, conversion,
-  and rendering; omit unaffected optional system tests. Reuse verification
-  results while their relevant inputs, dependencies, and execution conditions
-  remain unchanged. Text files that change executable code or configuration
-  behavior are behavior changes. Bug fixes MUST add red/green regression tests
-  when feasible; otherwise document alternative evidence and gaps.
+  Select normal/boundary/failure checks by affected contracts, risk, detection
+  value and total cost, not change size. Expand to integration/E2E/repo-wide for
+  shared components, dependencies, runtime, broad workflows or uncertainty as
+  warranted. Prefer direct checks; build one-off verification tools only when
+  simpler methods cannot provide necessary evidence cost-effectively. Reassess
+  the method against acceptance criteria when blocked.
+- Run applicable repo/CI/branch-protection/release gates using the smallest
+  sufficient existing commands (focused during investigation, full applicable
+  set after final changes). Omit unaffected checks unless externally enforced;
+  review unnecessary blanket internal requirements. Never bypass enforced gates,
+  skip applicable mandatory checks, or weaken tests/assertions. Report omissions;
+  user-waived high-cost, genuinely low-risk optional checks are NOT RUN with
+  reason, scope and residual gap, never PASS. Verify silent long checks' final
+  results; silence proves neither pass nor restart. Preserve workflow timeout,
+  billing and failure propagation. Failures or missing mandatory gates block.
+- Reuse sufficient verification evidence across checks and agents while relevant
+  inputs, dependencies and conditions remain unchanged. Before additional checks,
+  identify an unmet criterion or distinct uncovered risk; stop when acceptance
+  criteria and applicable gates are met.
+- Behavior changes (including executable code/config in text files) require
+  risk-proportionate tests. For content-only edits, verify affected accuracy,
+  requirements, format, references, conversion and rendering; omit unaffected
+  optional system tests. Bug fixes MUST add red/green regression tests when
+  feasible; otherwise document alternative evidence and gaps.
 - Test behavior, schemas, limits, tool contracts, generated-artifact consistency,
   not rule/docs wording/paraphrases (duplicate policy, break equivalent rewrites).
   Exact literals require concrete external machine-identifier/protocol mandates.
