@@ -14,8 +14,9 @@
 - Default to solo development absent requirements for shared, public-facing, or
   production use; public GitHub visibility alone establishes none.
 - Optimize goal achievement against total time, AI, and lifecycle costs within
-  requirements and safety gates. For probes, use the smallest
-  safe check. Before extra work, weigh omission harm against cost, alternatives;
+  requirements and safety gates. For investigations/probes, use the smallest
+  safe check. Before extra work, weigh omission harm against cost and
+  alternatives;
   defer low-value findings and stop at sufficient evidence. Reassess changed
   premises; budgets guide, not cap. Apply at review.
 - Before acting, identify the exact user-visible effect and producing system
