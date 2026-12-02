@@ -4,14 +4,13 @@ GUI verification: `gui-standards`. Procedural detail: `quality-workflow`.
 
 ## Verification gates
 
-- Define outcome, binary acceptance criteria, and an independent oracle.
-  Choose normal/boundary/failure and broader integration/E2E/repo-wide
-  checks by affected contracts, risk, detection value, total cost—not change
-  size. Expand when shared components, dependencies, runtime, broad workflows, or
-  uncertainty warrant. Prefer direct checks; make one-off tools only when simpler
-  checks cannot supply necessary evidence cost-effectively. Reassess when blocked.
-  Simple probes/text edits need no bespoke harness when direct observation
-  suffices.
+- Define binary acceptance criteria and an independent oracle before changes;
+  use direct evidence without standalone plans or harnesses when sufficient.
+  State the outcome. Select normal/boundary/failure and integration/E2E/repo-wide
+  checks by contracts, risk, detection value, total cost—not change size. Expand
+  for shared components, dependencies, runtime, broad workflows or uncertainty
+  as warranted. Make one-off tools only if simpler checks cannot supply necessary
+  evidence cost-effectively; reassess when blocked.
 - Run applicable repo/CI/branch-protection/release gates with smallest sufficient
   commands: focused investigation, full final set. Omit unaffected/
   low-value optional checks autonomously; report material omissions NOT RUN with
