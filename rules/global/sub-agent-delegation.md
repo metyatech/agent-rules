@@ -6,15 +6,15 @@
   unavailable, proceed without it where possible or report.
 - Prompts state delegated mode, scope, approval state, acceptance criteria,
   verification requirements, task context; MUST NOT restate AGENTS.md rules.
-- Delegates inherit delegator's scope; MUST NOT expand it. Per-call delegation
+- Delegates inherit scope without expansion. Per-call delegation
   REQUIRED for rule changes, repo creation/deletion, release/deploy,
   merge/close, force-push, published-history rewrite.
 - Writing agents MAY work concurrently only in isolated checkouts/worktrees with
   one integration owner; otherwise serialize.
-- Pass sufficient previously verified evidence to delegated agents. Require
-  revalidation only when the evidence may have changed or a distinct risk
-  remains. Do not impose prerequisites unrelated to the authorized operation
-  or require a delegated agent to verify its own future termination.
+- Pass sufficient verified evidence to delegates; require revalidation
+  only if it may have changed or a distinct risk remains. Never impose
+  unrelated prerequisites or require delegates to verify their own
+  future termination.
 
 ## Model and effort
 
@@ -31,5 +31,7 @@
   verification or cross-system, high-blast-radius, release/production/security-
   sensitive, migration, or materially ambiguous work; otherwise MAY omit when
   repo verification passes and evidence is clear.
-- Do not respawn a task while its agent runs. After completion, shut down its
-  agents and clean up their resources.
+- Never respawn running tasks. Identify the cause of recurring failures
+  before redelegation; redelegate only with a materially changed cause,
+  execution condition, or remedy. After completion, shut down agents
+  and clean up resources.
