@@ -66,9 +66,9 @@ the canonical full verifier below; `apply-rules` independently enforces the
 
 Run the canonical verification command with
 `pwsh -NoProfile -File tools/verify.ps1`.
-It runs the machine-contract tests for profile data, token budgets, verifier
-configuration and CI jobs, `markdownlint-cli@0.49.1`, and the non-mutating
-compose-agentsmd freshness check.
+It checks profile data, the canonical ruleset, the effective global token
+budget and its read-only measurement, then runs `markdownlint-cli@0.49.1`
+and the non-mutating compose-agentsmd freshness check.
 The command in [.mwt/config.toml](.mwt/config.toml) and CI both use the same
 canonical verifier.
 Use `compose-agentsmd check` to verify generated instruction synchronization.
