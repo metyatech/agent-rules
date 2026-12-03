@@ -13,15 +13,10 @@
   `【練習】定期試験`, or `【再試験】定期試験` according to the canonical assessment path.
   Optional exam sections such as `（学科）` or `（実技）` are appended only when the
   course metadata defines that section.
-- When creating course exam questions, check the syllabus and course materials
-  specified by the user, and limit questions to the taught scope at the time of
-  the exam.
 - Before drafting or revising exam questions, identify the exam type, target
-  exam lesson, covered lesson range, syllabus entries for that range, and the
-  actual material files referenced by those syllabus entries.
-- Check the `syllabus-data` repository and the actual course material repository
-  files referenced by the relevant syllabus entries before creating exam
-  questions.
+  lesson and covered range; inspect the relevant `syllabus-data` entries and
+  actual material files they reference, including sources specified by the user.
+  Limit assessment to the verified taught scope at the exam.
 - For midterm and regular-term exams, including preparation and retake versions,
   inspect the matching `progress.yaml` records for the entire covered lesson
   range and cross-check the actually taught sections, textbook pages, examples,
@@ -52,14 +47,16 @@
   estimate on that workload; changing the assessment kind alone is insufficient.
   The assessment manifest's `time_limit_seconds` overrides question budgets and
   need not equal their sum.
-- Match the total scoring points to the exam's full score.
+- Match the effective maximum score to the exam's full score; use `score_cap`
+  when the authorized rubric total exceeds that maximum.
 - For midterm exams in this course context, use 20 points unless the user
   explicitly specifies otherwise.
 - For regular term exams in this course context, use 80 points unless the user
   explicitly specifies otherwise.
-- For midterm exams, the time limit MUST be no more than 20 minutes multiplied
-  by the number of class periods allocated to the exam.
-- For regular term exams, the time limit MUST be no more than 60 minutes.
+- For standard timed midterm exams, limit time to 20 minutes per allocated
+  class period; for standard timed regular exams, limit time to 60 minutes.
+  Apply explicitly approved alternative timing, including unlimited creation
+  assessments, as specified by the teacher.
 - For beginner course exams, write questions that students can answer when they
   can solve the course exercises for the taught scope.
 - When the user specifies that certain skills are more important for continuing

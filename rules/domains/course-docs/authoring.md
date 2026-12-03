@@ -5,10 +5,10 @@
 - Use shared `course-docs-platform` MDX components for page structure, learner
   actions, explanations, checks, exercises, answers, references, and recovery
   support.
-- Common components include `<Section>`, `<Action>`, `<Concept>`, `<Reference>`,
-  `<Verify>`, `<QuickCheck>`, `<Checkpoint>`, `<Exercise>`, `<Evidence>`,
-  `<Hint>`, `<Answer>`, and `<Recovery>`. `<Instruction>` and `<ProblemSolving>`
-  are Learning System stage markers, not general-purpose containers.
+- For learner-facing tutorial authoring/review, follow `tutorial-authoring` and
+  its Course Docs platform reference for component selection and design.
+  `<Instruction>` and `<ProblemSolving>` are Learning System stage markers,
+  not general-purpose containers.
 - Section `goal` is optional learner-facing orientation at every depth,
   including Event-bearing Sections; its presence is not Evidence.
 - Learner-facing HTML examples MUST use normal HTML void elements without
@@ -25,20 +25,11 @@
 
 ## Research provenance
 
-- Classify pedagogical claims by provenance before turning them into rules:
-  - `R` — supported in the same direction by multiple independent studies or
-    research syntheses within relevant boundary conditions.
-  - `S` — a multi-study research synthesis whose inference chain is explicit
-    and uses only research-supported premises.
-  - `L` — a local, normative, product, authoring, or platform decision.
-  - `U` — unresolved by the available research.
-- Do not promote a claim to `R` or `S` by combining one research result with
-  unaudited design intuition. For `S`, the supporting studies and inference
-  chain MUST be traceable in the tutorial-authoring research foundation.
-- `U` items MUST NOT become pedagogical authoring rules merely to fill a design
-  gap. Gather more evidence or keep the choice explicitly local/experimental.
-- Keep `L` contracts explicit; strict enforcement does not make a local rule a
-  scientific finding.
+- Before making pedagogical rules, use `tutorial-authoring`'s `R`/`S`/`L`/`U`
+  provenance and research foundation, including its evidence and inference-chain
+  requirements. Keep local contracts explicit; unresolved research does not
+  justify empirical prescriptions. Gather evidence or label choices local or
+  experimental.
 
 ## Learning System contract
 
@@ -87,7 +78,7 @@
   explanation adds no learning value. Explain the reasoning or address a likely
   misconception when it helps the learner; do not invent a misconception.
 - When present, Hints MUST be non-empty direct children of the task before its
-  final Answer; they MAY provide progressively stronger support.
+  final Answer.
 - Exercise is a task/container format, not a learning phase. Near-copy and
   routine application tasks MAY use `<Exercise>`; the component name alone does
   not make a task transfer.
@@ -176,13 +167,10 @@
   evidence is bounded to multiple-choice items (Strohmaier et al., 2023,
   [DOI](https://doi.org/10.1016/j.edurev.2023.100533); Breakall, Randles, &
   Tasker, 2019, [DOI](https://doi.org/10.1039/C8RP00262B)).
-- Runtime or shared UI fallback copy MUST NOT invent domain-specific instructional
-  meaning that authoring omitted. A response-bearing task must make clear, from
-  authored visible context and control semantics together, what the learner is
-  responding about, what action is required, and the expected response form.
-  Neutral platform/accessibility fallback wording is allowed only when it cannot
-  misstate the task. Missing or mismatched task meaning is an authoring/validation
-  defect, not a renderer convenience.
+- A response-bearing task must make its subject, required action and response
+  form clear through authored visible context and control semantics. Missing or
+  mismatched task meaning is an authoring/validation defect; see
+  `repository-and-site.md` for the runtime fallback contract.
 - Learner-facing structure SHOULD distinguish document/lesson identity,
   meaningful activity or task headings, task prompts, response surfaces, and
   results/feedback when those roles are present. Do not flatten these roles into

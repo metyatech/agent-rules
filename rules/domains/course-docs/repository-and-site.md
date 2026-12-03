@@ -18,7 +18,7 @@
 - Shared Course Docs runtime/components MUST NOT derive domain-specific learner-facing
   prompts, labels, explanations, or feedback from generic response/evaluator kinds.
   Required instructional meaning belongs in validated authored content; generic
-  runtime fallbacks must remain semantically neutral.
+  platform/accessibility fallbacks must remain neutral and never misstate the task.
 - Shared learner-facing runtimes MUST preserve explicit semantic hierarchy for
   lesson/page identity, meaningful activity/task headings, prompts, responses,
   and results rather than deriving hierarchy from internal IDs or flattening all

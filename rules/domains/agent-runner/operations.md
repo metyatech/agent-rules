@@ -1,9 +1,6 @@
 # Agent Runner Operations
 
-- After any agent-runner change that requires a process or task restart to take
-  effect, restart the affected local components before concluding.
-- Verify and report each restarted component and final status using deterministic
-  evidence such as a new PID, port check, or the latest task-run log showing the
-  expected new behavior.
-- For agent-runner behavior changes, identify the responsible runtime component
-  before restarting.
+- Identify the runtime components affected by behavior changes. When activation
+  requires a restart, follow global process-authorization and `post-deploy`
+  requirements. Verify the loaded revision and affected behavior; report missing
+  authorization or unverified activation without claiming completion.

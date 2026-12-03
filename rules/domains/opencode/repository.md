@@ -3,16 +3,11 @@
 ## Repository workflow
 
 - To regenerate the JavaScript SDK, run `./packages/sdk/js/script/build.ts`.
-- Prefer automation: execute requested actions without confirmation unless
-  blocked by missing information, safety, or irreversibility.
 - Repository-local OpenCode workflows MUST live in `.opencode/commands/`.
-- The canonical verification command MUST be the same command used for local
-  validation before delivery.
-- When no canonical verification command is configured, stop and report the
-  missing bootstrap requirement instead of inventing a partial substitute.
-- Bug fixes MUST add or strengthen a regression check before concluding.
-- Irreversible operations such as destructive deletion, publish, release,
-  force-push, or external side effects MUST remain approval-gated.
+- Use the configured canonical verification command; if absent, report that
+  fact and apply global verification requirements without inventing a gate.
+- Follow global authorization and delivery requirements; destructive deletion,
+  force-push and out-of-scope external side effects require explicit approval.
 
 ## Style guide
 

@@ -2,12 +2,9 @@
 
 - Apply these rules only when the repository path is under the `ghws` workspace
   root.
-- All folders in the `ghws` workspace, except rules-local folders, are Git
-  repositories connected to GitHub.
-- Some repositories are not owned by the user, but the user can commit and push
-  to them.
-- If the target repository already exists under the current `ghws` workspace,
-  edit it in place.
+- Keep the `ghws` workspace for user-managed GitHub repositories and rules-local
+  folders. Use an existing checkout as the repository source; isolate work when
+  required by the task or concurrent changes.
 - If the target repository is not present under the current `ghws` workspace,
   clone it from GitHub with `--recursive` and then work in the cloned folder.
 - When adding a new repository, create it under the `ghws` workspace first and
@@ -17,10 +14,7 @@
   explicitly requests or approves them.
 - Never clone repositories that are not managed by the user into the `ghws` workspace.
 - Repository-local OpenCode workflows MUST live in `.opencode/commands/`.
-- The canonical verification command MUST be the same command used for local
-  validation before delivery.
-- When no canonical verification command is configured, stop and report the
-  missing bootstrap requirement instead of inventing a partial substitute.
-- Bug fixes MUST add or strengthen a regression check before concluding.
-- Irreversible operations such as destructive deletion, publish, release,
-  force-push, or external side effects MUST remain approval-gated.
+- Use the configured canonical verification command; if absent, report that
+  fact and apply global verification requirements without inventing a gate.
+- Follow global authorization and delivery requirements; destructive deletion,
+  force-push and out-of-scope external side effects require explicit approval.

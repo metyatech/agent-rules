@@ -4,8 +4,8 @@
 
 - For web automation or UI verification, use the browser automation tooling
   available in the current agent environment.
-- If browser launch fails due to missing Playwright binaries, run
-  `npx playwright install chromium` and retry.
+- If a required Playwright browser is missing, install it using the repository's
+  configured Playwright version and supported browser-install command; retry.
 
 ## UI verification and E2E
 
@@ -20,7 +20,6 @@
   transition-dependent behavior; static or presentational edits need no such tests.
 - Configure E2E to fail fast and avoid auto-opening browsers (headless/no-open).
 - For Next.js E2E, prefer next build + next start.
-- If Playwright tests fail to launch, clear playwright/.cache and retry.
 - Verify changed links by browser/manual/direct check; automate critical or
   generated destinations and recurring failures.
 - For cross-system flows, use proportionate boundary checks; manual checks suit

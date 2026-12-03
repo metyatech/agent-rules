@@ -46,7 +46,7 @@
   root; otherwise stop.
 
 - Repository-scoped Git commands MUST select their repo explicitly, independent
-  of shell directory. Avoid prompts (`--no-edit` or `GIT_EDITOR=true`).
+  of shell directory. Avoid interactive prompts.
 - Omitted branch defaults to current branch.
   Direct commits to `main`/`master` are permitted in
   user-controlled repositories.
@@ -91,13 +91,12 @@
 
 - On Windows use native PowerShell commands and `pwsh` or `powershell -File`;
   match syntax, quoting and encoding to the interpreter and preserve failures.
-- Console children MUST launch headlessly; don't start them with PowerShell `&`
-  from a windowless parent. Before destructive file operations, verify the
-  absolute target, normalize attributes if needed, and prefer PowerShell/.NET
-  APIs to `rm`.
-- Name browser sessions when supported; on bind failure retry with a task name
-  and close owned sessions. `.cmd`/`.bat` require BOM-free CRLF/matching code
-  page; Japanese PowerShell 5.1 requires UTF-8 BOM.
+- Launch console children headlessly; verify the final absolute target before
+  destructive file operations. Name browser sessions when supported and close
+  owned sessions.
+- Follow `command-execution` for Windows launch/encoding, browser-session
+  recovery, deletion and Git prompt avoidance procedures. If unavailable,
+  verify applicable platform procedures without bypassing safety gates.
 
 ## Sandbox
 
@@ -117,9 +116,8 @@
   do not retry or bypass; report gaps and continue independent safe work.
 - On Windows, MXC `EPERM`, `EACCES` or WinError 5 for junctions/hard links or
   atomic replacement, including sandboxed/redirected `%TEMP%`/`%LOCALAPPDATA%`,
-  indicates a capability limit, not an app defect or OS denial. Node
-  `fs.symlinkSync(target, link, 'junction')` creates a junction, not a
-  symlink privilege probe. Distinguish genuine OS symlink privilege limits
-  after approval and scope admin actions. Never use legacy `elevated`,
+  indicates a capability limit, not an app defect or OS denial. Follow
+  `command-execution` for junction diagnostics; distinguish genuine OS symlink
+  privilege limits after approval and scope admin actions. Never use legacy `elevated`,
   `danger-full-access`, global sandbox disablement or broad security/config
   changes.

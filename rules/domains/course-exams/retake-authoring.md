@@ -2,8 +2,6 @@
 
 - Retake questions MUST preserve the original exam's learning target, question
   type, `## Scoring` bullet list, and expected difficulty band.
-- Retake questions MUST use the same `## Scoring` bullet list as the original
-  exam question.
 - Retake questions MUST be materially different from both the original exam
   question and any preparation question while remaining gradable by the same
   criteria.

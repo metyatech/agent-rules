@@ -46,7 +46,6 @@
 
 - Prefer native SDKs/stable APIs; isolate unavoidable unstable ones; externalize
   large strings/templates.
-- Never commit build artifacts; align artifact dirs with `.gitignore`.
 
 ## Feature, restriction, and diagnostic design
 
@@ -81,10 +80,10 @@
 
 ## Repository hygiene
 
-- Never commit or require in tests/CI task/review/build/verification-only evidence
-  (reports, screenshots, logs, result JSON). Keep it in OS temp or untracked temp.
-  Source, tests, config, reproducibility fixtures and product/distribution
-  artifacts may remain under the repo contract.
+- Exclude non-deliverable build outputs from Git; align artifact dirs with
+  `.gitignore`. Never commit or require in tests/CI task/review/build/verification-only
+  evidence. Keep it in OS temp or untracked temp. Source, tests, config,
+  reproducibility fixtures and contractual product/distribution artifacts may remain.
 
 ## Quality tooling and CI
 
