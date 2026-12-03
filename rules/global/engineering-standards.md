@@ -18,11 +18,9 @@
 
 ## Unreal Blueprint graph capture
 
-- Use `ue-graph-capture` first for all Blueprint graph images supported by
-  its installed version. Never reimplement supported capture via direct
-  GraphPrinter automation, editor UI automation, Win32 window capture, custom
-  WebSocket bridges, or similar; use fallbacks only for unsupported surfaces
-  (e.g. Timeline/Widget Designer in `0.1.0`).
+- Use `ue-graph-capture` first for supported Blueprint graph images; follow
+  its skill for current support and workflow. Never reimplement supported
+  capture; use fallbacks only for unsupported surfaces.
 
 ## System design
 
@@ -117,10 +115,8 @@
 
 ## Visual verification
 
-- Visually verify UI, layout, generated document, image, screenshot, slide,
-  PDF, and other rendered-output changes before concluding.
-- Personal-only UI needs no new accessibility harness by default; scale checks
-  by exposure and requirements (see `gui-standards`).
+- Visually verify affected rendered outputs before concluding; for GUI
+  verification and accessibility, follow `gui-standards`.
 
 ## Environment portability
 

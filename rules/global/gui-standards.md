@@ -1,70 +1,34 @@
 # GUI design and verification
 
-Theory, lenses, and workflow: `guided-gui-design`. Non-negotiable
-obligations follow.
+For new/major GUI designs and explicit GUI review, use `guided-gui-design`.
 
-## Task and structure
-
-- Design GUIs around the user's real workflow, not the internal
-  data model. Organize controls by task sequence; keep secondary
-  detail behind the primary flow.
-- For human/AI systems, the agent MUST NOT expose operator-only
-  or backend-only paths as product GUI controls unless the
-  requester explicitly asks.
-
-## State and feedback
-
-- At every stage, users MUST identify where they are, what they act on, the next
-  action, what will happen, and what changed. Interactive selection flows MUST
-  visually distinguish current selection, source, target, and result without
-  relying on tooltip or status bar; every state change MUST receive immediate,
-  localized feedback, with persistent indication beyond transient messages.
-
-## Cognitive load
-
-- GUIs MUST provide first-use clarity in ordinary task language; MUST NOT use
-  persistent explanatory prose to compensate for unclear UI, require recall of
-  hidden prior-screen state, or split flows into beginner/expert modes unless
-  explicitly asked. The agent MUST replace implementation jargon with task
-  language and keep domain terms only when they are part of users' real work.
-
-## Conventions
-
-- Follow established conventions for common controls; deviate only when UX gain
-  clearly outweighs surprise cost. The agent MUST NOT introduce horizontal
-  scrolling in primary UI without explicit justification and MUST place primary
-  confirmation near the artifact it commits.
-
-## Error prevention and recovery
-
-- The agent MUST make destructive/irreversible actions explicit, distinguishable
-  from routine actions, and confirmable or undoable; prevent invalid states at
-  input boundaries when possible and show validation next to the offending
-  control. The agent MUST provide visible recovery (undo, retry, reset, cancel)
-  where mistakes are plausible and MUST NOT hide it only in documentation.
-
-## Draft state
-
-- For Web GUIs with user-entered state costly to recreate, the
-  agent MUST preserve draft state across reloads and accidental
-  closes. When unsafe, provide an equally-safe recovery path; the
-  agent MUST NOT silently discard the draft.
-
-## Accessibility minimum
-
-- Keep low-cost basics in personal UI: accessible names, visible focus, primary-
-  flow keyboard access, and non-color cues where relevant. Full WCAG conformance
-  or scans are not defaults.
-- External-user interfaces or explicit accessibility requirements MUST meet
-  WCAG 2.1 AA contrast (4.5:1 text, 3:1 large text/UI) and other applicable
-  targets; retain visible focus or an equally visible replacement.
-
-## Verification gates
-
-- For new/major flows, layout changes, or high-consequence paths, walk through
-  the visible UI, review normal/reduced-width screenshots, check keyboard/focus,
-  and review the whole screen. For isolated changes, verify affected controls,
-  flow, or layout only.
-
-If the primary flow is not immediately understandable, iterate
-until first-use clarity is achieved.
+- Organize the primary flow around real user tasks, not the internal data
+  model; group controls by task sequence and defer secondary detail. Use task
+  language; keep domain terms only when part of users' work. For human/AI
+  systems, do not expose operator/backend-only paths in product UI unless
+  requested. Do not split beginner/expert modes unless requested.
+- At each stage make context, target, next action, expected effect and result
+  identifiable. Selection flows distinguish selection/source/target/result
+  without tooltip or status-bar dependence. Give immediate, localized feedback
+  for meaningful actions and consequential state changes; keep indications
+  persistent where needed for subsequent decisions or recovery. Do not use
+  persistent explanatory prose to compensate for unclear UI or require recall
+  of hidden prior-screen state.
+- Follow established control conventions; justify deviations by UX benefit
+  versus surprise cost. Justify primary-flow horizontal scrolling; place
+  primary confirmation near the artifact it commits.
+- Distinguish destructive/irreversible actions and make them confirmable or
+  undoable. Prevent invalid states at input boundaries where possible; show
+  validation next to the offending control. Provide visible recovery where
+  mistakes are plausible. Preserve costly Web GUI drafts across reloads and
+  accidental closes, or provide equally safe recovery; never silently discard.
+- Personal UI: accessible names, visible focus, primary-flow keyboard access
+  and non-color cues where relevant; no default full WCAG conformance, scans
+  or new accessibility harness. External-user UI or explicit accessibility
+  requirements: meet WCAG 2.1 AA contrast (4.5:1 text, 3:1 large text/UI)
+  and other applicable targets; retain visible focus or equivalent.
+- For new/major flows, layout changes or high-consequence paths, walk through
+  the visible UI, review whole-screen screenshots at relevant viewport sizes
+  (including reduced width where applicable), and check keyboard/focus.
+  For isolated changes verify affected controls, flow or layout only.
+  Iterate until the primary flow is immediately understandable.

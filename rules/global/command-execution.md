@@ -1,10 +1,13 @@
 # Commands
 
-- Prefer repo-standard scripts; no wrappers/redirects/pipes unless asked. Nonzero
-  exits fail unless documented and checked in code; unknown codes fail.
+- Prefer repo-standard scripts; run required verification commands directly
+  unless wrapping/redirection is necessary to preserve the required behavior
+  or requested. Preserve failure propagation. Nonzero exits fail unless
+  documented and checked in code; unknown codes fail.
 - Use available capabilities only. Missing/changed tools/config: verify MCP
-  access or report blocker and stop dependent work. Third-party failures: check
-  latest stable; document persistent limits and use deterministic workarounds.
+  access or report blocker and stop dependent work. For third-party failures,
+  check latest stable when relevant to resolution; document persistent limits
+  and use deterministic workarounds.
 
 - Before dependent commands, check installed dependencies/caches against
   manifest/lockfile; prepare missing dependencies in-task, preferring repo-standard
@@ -86,10 +89,8 @@
 
 ## Windows
 
-- Use Windows PowerShell, not Unix; run scripts with `pwsh` or
-  `powershell -File`.
-  Backslashes are literal: use single quotes, don't shadow automatic variables,
-  and chain with `;` (not `&&`/`||`).
+- On Windows use native PowerShell commands and `pwsh` or `powershell -File`;
+  match syntax, quoting and encoding to the interpreter and preserve failures.
 - Console children MUST launch headlessly; don't start them with PowerShell `&`
   from a windowless parent. Before destructive file operations, verify the
   absolute target, normalize attributes if needed, and prefer PowerShell/.NET

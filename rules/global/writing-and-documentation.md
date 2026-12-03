@@ -27,14 +27,14 @@
   behavior; omit no-op notes. If docs conflict with code, follow code
   conventions and
   report each inconsistency.
-- CLI docs MUST describe every parameter and include an example invocation and
-  an end-to-end example command. `--help`/`-h` MUST explain first use without
-  external docs;
-  top-level help MUST show workflows, shared flags, and `<tool> <command> -h`
-  syntax. Invalid usage/unknown commands MUST point to authoritative help.
+- CLI help/docs MUST cover supported public parameters and a runnable
+  end-to-end example without duplicate option lists. `--help`/`-h` MUST enable
+  first use without external docs; show applicable workflows, shared flags and
+  subcommand help syntax. Invalid usage/unknown commands MUST point to
+  authoritative help.
 - Documentation examples MUST omit user-specific paths, fixed workspaces, drive
   letters, and personal data; use repo-relative paths/placeholders.
 
-- Record conclusions, evidence, failed approaches, and unknowns in repo docs;
-  omit secrets/logs.
+- Record durable, repository-relevant conclusions, evidence, failed approaches
+  and unknowns in repo docs; omit secrets, logs and task-only evidence.
 - Local Markdown links MUST be relative to their document.
