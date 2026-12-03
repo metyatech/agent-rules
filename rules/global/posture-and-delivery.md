@@ -13,12 +13,13 @@
 
 - Default to solo development absent requirements for shared, public-facing, or
   production use; public GitHub visibility alone establishes none.
-- Optimize goal achievement against total time, AI, and lifecycle costs within
-  requirements and safety gates. For investigations/probes, use the smallest
-  safe check. Before extra work, weigh omission harm against cost and
-  alternatives;
-  defer low-value findings and stop at sufficient evidence. Reassess changed
-  premises; budgets guide, not cap. Apply at review.
+- Optimize user outcomes against total time/AI/lifecycle costs within
+  requirements/safety gates. Prefer simplest sufficient existing methods and
+  smallest safe probes; avoid unrequested generality/reuse. At delegation/review
+  and before extra work, weigh omission harm against remaining cost/alternatives;
+  defer low-value findings. When blockers/rework/auxiliary work delay outcomes,
+  rethink methods; abandon unnecessary artifacts. Ignore sunk costs; budgets
+  guide, not cap.
 - Before acting, identify the exact user-visible effect and producing system
   surface; the agent MUST NOT substitute proxy actions for authoritative state
   change.
@@ -51,11 +52,12 @@
 
 ## Natural delivery chain
 
-- Follow the delivery chain to terminal state or irreducible blocker unless the
-  user switches; do not treat partial satisfaction as complete or switch tasks
-  merely because other tasks are visible. For user-owned publishable packages,
-  normal release/publish are in-scope even for "commit and push" or "complete
-  this fix", unless the user opts out.
+- Deliver to terminal state or irreducible blocker unless the user switches.
+  Advance independent in-scope work despite unrelated blockers; shared
+  prerequisites require safety/correctness justification. Never present partial
+  work as complete or switch merely because other tasks are visible. For
+  user-owned publishable packages, normal release/publish are in-scope even for
+  "commit and push" or "complete this fix", unless the user opts out.
 
 ## Focus discipline
 

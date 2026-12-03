@@ -35,6 +35,6 @@
 - Documentation examples MUST omit user-specific paths, fixed workspaces, drive
   letters, and personal data; use repo-relative paths/placeholders.
 
-- Reuse findings before investigating. Record conclusions, evidence, failed
-  approaches, and unknowns in repo docs; omit secrets/logs.
+- Record conclusions, evidence, failed approaches, and unknowns in repo docs;
+  omit secrets/logs.
 - Local Markdown links MUST be relative to their document.

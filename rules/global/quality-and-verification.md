@@ -4,29 +4,28 @@ GUI verification: `gui-standards`. Procedural detail: `quality-workflow`.
 
 ## Verification gates
 
-- Define binary acceptance criteria and an independent oracle before changes;
-  use direct evidence without standalone plans or harnesses when sufficient.
-  State the outcome. Select normal/boundary/failure and integration/E2E/repo-wide
-  checks by contracts, risk, detection value, total cost—not change size. Expand
-  for shared components, dependencies, runtime, broad workflows or uncertainty
-  as warranted. Make one-off tools only if simpler checks cannot supply necessary
-  evidence cost-effectively; reassess when blocked.
-- Run applicable repo/CI/branch-protection/release gates with smallest sufficient
-  commands: focused investigation, full final set. Omit unaffected/
-  low-value optional checks autonomously; report material omissions NOT RUN with
-  reason/residual gap, never PASS. Never bypass enforced gates, skip mandatory
-  checks, or weaken tests/assertions. Verify silent results; preserve
-  timeouts, billing, failure propagation. Failures/missing mandatory gates block.
-- Reuse sufficient evidence across checks/agents under unchanged
-  inputs/dependencies/conditions. Before extra checks, identify unmet criteria
-  or distinct uncovered risks; stop when acceptance criteria and
-  applicable gates are met.
-- Retained behavior changes, including executable code/config in text files,
-  need risk-proportionate tests. Disposable probes may use safe direct execution/
-  independent observation. Content-only edits: verify affected accuracy,
-  requirements, format, references, conversion, rendering; omit unaffected
-  optional system tests. Bug fixes MUST add red/green regression tests when
-  feasible; otherwise document alternative evidence/gaps.
+- Before changes, define binary acceptance criteria and independent oracle;
+  state outcomes. Prefer sufficient direct evidence to plans/harnesses. Select
+  normal/boundary/failure/integration/E2E/repo-wide checks by contracts, risk,
+  detection value and total cost, not change size; expand as warranted for shared
+  components/dependencies/runtime/broad workflows/uncertainty. Build one-off
+  tools only if simpler checks cannot supply necessary evidence cost-effectively.
+- Run applicable repo/CI/branch-protection/release gates: focused investigation,
+  smallest sufficient commands, full final set. Omit unaffected/low-value optional
+  checks; report material omissions NOT RUN with reason/residual gap, never PASS.
+  Never bypass gates or weaken tests/assertions. Verify silent results; preserve
+  timeouts/billing/failure propagation. Failed/unrun mandatory gates block; claim
+  full verification only after all required checks pass.
+- Reuse sufficient evidence across checks/agents/reviews/investigations under
+  unchanged relevant inputs/dependencies/conditions. Repeat only for unmet
+  criteria, invalidated evidence, distinct material risks or mandatory gates;
+  revalidate affected claims only. Stop when acceptance criteria/gates are met.
+- Retained behavior changes (including executable code/config in text) MUST
+  have risk-proportionate tests. Disposable probes may use safe direct execution/
+  independent observation. Content-only: verify affected accuracy/requirements/
+  format/references/conversion/rendering; omit unaffected optional system tests.
+  Bug fixes MUST add red/green regression tests when feasible; otherwise document
+  alternative evidence/gaps.
 - Test behavior, schemas, limits, tool contracts, generated-artifact consistency,
   not rule/docs wording/paraphrases (duplicate policy, break equivalent rewrites).
   Exact literals require concrete external machine-identifier/protocol mandates.
@@ -35,11 +34,14 @@ GUI verification: `gui-standards`. Procedural detail: `quality-workflow`.
   operations, external users/distribution, known exploitable flaw); assess impact.
   Public visibility or dependencies alone do not trigger scanners, audits, or
   security documents.
-- Reproduce minimally. For environment-dependent defects, observe affected
-  runtimes read-only, encode relevant sanitized differences in test-owned
-  fixtures, not assumptions. Reproduce prior state (SHA/pre-bump seed) before
-  attributing dependency/environment regressions. Validate inputs/config, fail
-  fast, never swallow errors.
+- Before fixes, minimally reproduce reported failures (or closest equivalent).
+  Before reliance or dependent delegation, verify uncertain external-tool
+  commands/options, outputs, state transitions, side effects and environment
+  capabilities via authoritative docs or smallest safe observation. For
+  environment-dependent defects, observe affected runtimes read-only; encode
+  sanitized observed differences in test-owned fixtures, not assumptions.
+  Reproduce prior state (SHA/pre-bump seed) before attributing dependency/
+  environment regressions. Validate inputs/config; fail fast; never swallow errors.
 
 ## Negative-test fixtures
 

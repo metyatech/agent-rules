@@ -11,10 +11,8 @@
   merge/close, force-push, published-history rewrite.
 - Writing agents MAY work concurrently only in isolated checkouts/worktrees with
   one integration owner; otherwise serialize.
-- Pass sufficient verified evidence to delegates; require revalidation
-  only if it may have changed or a distinct risk remains. Never impose
-  unrelated prerequisites or require delegates to verify their own
-  future termination.
+- Pass sufficient verified evidence to delegates; never impose unrelated
+  prerequisites or require delegates to verify their future termination.
 
 ## Model and effort
 
@@ -25,8 +23,8 @@
 
 ## Verification and lifecycle
 
-- Delegated completion claims require evidence. Results list changed files,
-  verification evidence, assumptions, residual risks.
+- Substantiate delegated completion claims; list changed files, verification
+  evidence, assumptions and residual risks.
 - Require independent PASS review before completion for failed/unavailable
   verification or cross-system, high-blast-radius, release/production/security-
   sensitive, migration, or materially ambiguous work; otherwise MAY omit when

@@ -4,10 +4,8 @@
 
 - Every published artifact MUST include a LICENSE file with
   `metyatech` as the copyright holder.
-- The agent MUST NOT ship build artifacts, test artifacts, or
-  local configuration files. Verify a clean environment can
-  install and use the product via the README's documented
-  steps.
+- Never ship build/test artifacts or local config. Verify clean-environment
+  installation/use via documented README steps.
 - For versioned releases, document the versioning policy and breaking changes;
   align the release version with its Git tag.
 
@@ -28,11 +26,9 @@
 
 ## Verification of published artifacts
 
-- Before reporting a publishable-package change as complete,
-  verify the full delivery chain end-to-end: commit → push →
-  version bump → release → publish → install verify.
-- Verify that the published package resolves and runs correctly
-  from a clean install before reporting completion.
+- Before claiming publishable-package completion, verify end-to-end:
+  commit → push → version bump → release → publish → clean install, including
+  correct resolution and execution of the published package via documented setup.
 
 ## New repository bootstrap
 

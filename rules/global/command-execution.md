@@ -1,30 +1,24 @@
 # Commands
 
-- Prefer repo-standard scripts; no wrappers, redirects, or pipes unless asked.
-  Reproduce reported failures (or closest equivalent) before fixes.
-  Nonzero exits fail unless documented and checked explicitly in code; unknown
-  codes fail.
-- Use available capabilities only. For missing/changed tools/config, verify MCP
-  access or report blocker and stop dependent work. For third-party failures,
-  check latest stable; if persistent, document limits and use deterministic
-  workarounds.
+- Prefer repo-standard scripts; no wrappers/redirects/pipes unless asked. Nonzero
+  exits fail unless documented and checked in code; unknown codes fail.
+- Use available capabilities only. Missing/changed tools/config: verify MCP
+  access or report blocker and stop dependent work. Third-party failures: check
+  latest stable; document persistent limits and use deterministic workarounds.
 
-- Before dependency-requiring commands, check installed dependencies/caches
-  against manifest/lockfile; prepare missing dependencies in this task, preferring
-  the repo-standard installer.
-- If preparation fails, identify why and try permitted alternatives in the same
-  execution (compatible dependencies/cache or approved host retry for sandbox
-  restrictions). Stop only if none works or explicitly forbidden to continue.
-  Never modify shared dependencies unsafely, bypass approval, or weaken
-  verification.
+- Before dependent commands, check installed dependencies/caches against
+  manifest/lockfile; prepare missing dependencies in-task, preferring repo-standard
+  installers. On preparation failure, identify cause and try permitted alternatives
+  in the same execution (compatible dependencies/cache or approved host retry for
+  sandbox restrictions). Stop only if none works or continuation is forbidden.
+  Never modify shared dependencies unsafely, bypass approval or weaken verification.
 - For `EPERM`, `EACCES`, access denied, or denied file/Git operations
   (read/write, create, rename, install), verify target, ownership, conflicts,
   side effects. If ambiguous, retry same operation once via approved
   sandbox/host; for clearly OS-admin-only failures, use scoped admin. See
   Sandbox for MXC routing. HTTP 401/403, auth, timeouts, locks,
   and config errors aren't OS permission failures. Preserve approval gates;
-  report failed/refused/unavailable retries. Claim full verification only after
-  all required checks pass.
+  report failed/refused/unavailable retries.
 
 ## Processes
 

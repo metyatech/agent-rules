@@ -2,19 +2,19 @@
 
 ## Tooling and dependencies
 
-- Prefer maintained upstream tools; verify existing solutions before custom
-  logic. Use deterministic checks and exact path/symbol/string search. Narrow
-  12+ source candidates semantically with `jev_rank` (paths/globs), then
-  `jev_pick` by relevance within the supplied list.
+- Prefer maintained upstream tools; verify existing solutions before custom logic.
+  Use deterministic checks and exact path/symbol/string search. Narrow 12+ source
+  candidates via semantic `jev_rank` (paths/globs), then relevance-based `jev_pick`
+  within the supplied list.
 - Use `jev_decide` only for plan-changing choices among 2–6 plausible options,
   with evidence/user priorities; retain `ask_user`, `investigate`, `none`.
   Use `jev_verify` for specific claims against direct evidence, `jev_navigate`
   for supported multi-step browser work.
 - Never use Jev for generation, multi-hop reasoning, deep patch correctness
-  review, deterministic test/build/Git/version/hash/CI facts, or repeated
-  decisions on unchanged evidence. Completion reviews/generic next-step
-  judgments: optional. Low confidence, invalid/escape results, service failure:
-  use a stronger reasoner or ask a person.
+  review, deterministic test/build/Git/version/hash/CI facts or repeat decisions
+  on unchanged evidence. Optional: completion/generic next-step judgments.
+  Low confidence/invalid/escape results/service failure: stronger reasoner or
+  ask a person.
 
 ## Unreal Blueprint graph capture
 
@@ -33,12 +33,16 @@
   differences in inputs/config.
 - Manage/distribute interdependent tool files as one reusable bundle, not
   individually enumerated files.
-- On failure, tear down resources, verify cleanup, leave no partial state.
-  Preserve last-known-good state until replacement validates. Validate
-  updates/syncs/migrations/self-updates/generated-runtime replacements off-path
-  before narrow final cutover.
-- Persist durable state for deterministic multi-step resume/reconcile; keep
-  failed staged artifacts off authoritative paths; bound retention, retry cleanup.
+- Preserve last-known-good until replacement validates. On failure, reconcile
+  effects, tear down resources, verify cleanup/recoverability; leave no partial
+  state. Risky updates/syncs/migrations/self-updates/generated-runtime replacements:
+  validate off-path only if direct staged verification is insufficient; cut over
+  narrowly.
+- Retained multi-step recovery: persist durable state for deterministic
+  resume/reconcile; isolate failed stages from authoritative paths, bound retention
+  and retry cleanup. One-offs: prefer existing recovery, authoritative state and
+  minimal records; require concrete need for automated rollback, transaction
+  journals or recovery infrastructure.
 
 ## API surfaces
 
@@ -49,14 +53,12 @@
 ## Feature, restriction, and diagnostic design
 
 - Justify feature/restriction changes and retention by concrete needs, reachable
-  failures, existing guarantees, and benefits vs costs and harm to valid flows.
-  Prohibit only plausible
-  selectable, concretely harmful paths not already prevented. Inspect constraints;
-  prefer sufficient
-  removal/generalization over special cases; remove obsolete restrictions and
-  redundant checks. Validate at appropriate boundaries; repeat only for distinct
-  risks. Preserve specified behavior and input-shape/authorization/state-transition
-  validation. Explain behavior, purpose, and removal impact for user decisions.
+  failures, existing guarantees, cost/benefit and harm to valid flows. Prohibit
+  only plausible/selectable, concretely harmful paths not already prevented.
+  Inspect constraints; prefer sufficient removal/generalization over special
+  cases; remove obsolete restrictions/redundant checks. Validate appropriate
+  boundaries; preserve specified behavior and input-shape/authorization/
+  state-transition validation. Explain behavior/purpose/removal impact for users.
 - Preserve structured diagnostic IDs verbatim (including unknown non-empty IDs);
   never genericize unregistered IDs. Escape line-safely/reversibly (actual
   newlines vs literal backslashes); validate known/unknown/missing IDs and
@@ -81,11 +83,10 @@
 
 ## Repository hygiene
 
-- Never commit task/review/build/verification-only evidence (`review-verification`,
-  `build-evidence`, review screenshots, one-off logs, verification-result JSON,
-  review reports) or require it in tests/CI. Keep verification-only files in
-  OS temp or untracked temp areas. Source, tests, config, reproducibility
-  fixtures, and product/distribution artifacts may remain in the repo contract.
+- Never commit or require in tests/CI task/review/build/verification-only evidence
+  (reports, screenshots, logs, result JSON). Keep it in OS temp or untracked temp.
+  Source, tests, config, reproducibility fixtures and product/distribution
+  artifacts may remain under the repo contract.
 
 ## Quality tooling and CI
 
