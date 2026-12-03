@@ -4,32 +4,31 @@
 
 - Every Fab Unreal plugin MUST have a persistent manual test/demo project;
   temporary automation host projects do not count.
-- Implement in C++ when possible; avoid Blueprint Event Graphs.
-- Use Slate for widgets.
+- Choose C++ and Blueprint according to requirements, existing architecture,
+  designer-facing workflows, performance and maintainability. Prefer native C++
+  for reusable systems or demonstrated performance needs; do not prohibit
+  Blueprint Event Graphs or rewrite existing assets merely for style.
+- Choose Slate, UMG or their combination to fit the editor/game UI and existing
+  integration. Do not require a framework migration without concrete benefit.
 - Follow the UE coding standard and the C++ Core Guidelines:
   - [Epic C++ Coding Standard for Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/epic-cplusplus-coding-standard-for-unreal-engine)
   - [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
 
 ## Architecture and design
 
-- Apply SOLID proportionally to context; enforce strictly for public
-  APIs/plugins.
-- Keep layers clean: business logic does not depend on infra; depend on
-  abstractions.
-- Separate plugins/modules by feature; do not mix unrelated features.
-- Separate interface modules from implementation modules.
-- Keep tests in a separate module.
+- Apply global engineering design principles proportionately, including public
+  API compatibility. Keep unrelated features separate; introduce interface,
+  implementation or test modules only when a real dependency or isolation need
+  warrants the additional boundary. Exclude test-only code from shipping builds.
 - Strictly separate Runtime vs Editor; Editor dependencies only in Editor
   modules.
 - Prefer components over deep inheritance; avoid dynamic-cast heavy designs; use
   UInterface.
 - Avoid global state and service-locator patterns; inject dependencies via
   interfaces/factories.
-- Use Gameplay Tags for extensible categories; consider GAS for generic
-  buffs/debuffs.
-- Use UDeveloperSettings for config; define cvars in module namespaces; avoid
-  hardcoded values.
-- Save with USaveGame and versioning when needed.
+- Choose Gameplay Tags, GAS, UDeveloperSettings and USaveGame when they fit
+  the relevant extensibility, gameplay, configuration or persistence needs.
+  Namespace cvars and preserve persisted-data compatibility as applicable.
 
 ## C++/UE coding practices
 
@@ -38,9 +37,11 @@
 - Use explicit return types; avoid template/macro overuse.
 - Use FName for identifiers, FText for UI, FString for transient text.
 - Compare floats with tolerances (e.g., KINDA_SMALL_NUMBER).
-- UObject references use UPROPERTY with TObjectPtr; non-UObject use
-  TUniquePtr/TSharedPtr; non-null shared refs use TSharedRef.
-- Avoid raw pointers; use TWeakObjectPtr/TWeakPtr for non-owning references.
+- Use GC-visible references for retained strong UObject ownership (normally
+  `UPROPERTY` with `TObjectPtr`), and lifetime-appropriate weak, soft or other
+  supported object references. Use ownership-appropriate smart pointers for
+  non-UObjects. Raw pointers are acceptable for bounded non-owning use with
+  guaranteed lifetime; never rely on them to keep a UObject alive.
 - Create UObjects with NewObject/CreateDefaultSubobject, not direct
   constructors.
 - Avoid GWorld/GEngine direct access; use GetWorld/WorldContext.
@@ -57,19 +58,24 @@
 ## Networking and security
 
 - Server authoritative: validate client inputs; do not trust client state.
-- Use appropriate RPC reliability; implement replication correctly; optimize
-  with FastArray/COND\_\*/dormancy.
+- Select RPC reliability and replication conditions for the actual contract;
+  use FastArray or dormancy optimizations where justified by measured needs.
 - Never ship secrets to clients; store keys in secure storage; gate dev-only
   features in editor/shipping guards.
 
 ## Performance and async
 
 - Minimize Tick; prefer timers/delegates; avoid blocking I/O on the game thread.
-- Pre-allocate hot paths; profile with TRACE_CPUPROFILER.
-- Use AssetManager and soft references for assets; avoid hardcoded paths.
-- Use Enhanced Input and centralized mapping contexts.
-- Use UE5Coro for async; keep UObject access on the game thread and marshal
-  results back.
+- Profile material hot paths with Unreal Insights or existing profiling tools
+  before adding allocation or replication optimizations.
+- Use asset references and loading mechanisms appropriate to asset lifetime,
+  cooking and loading requirements; avoid brittle hardcoded paths.
+- Prefer Enhanced Input for new input systems where applicable; preserve existing
+  supported mappings unless migration is needed.
+- Choose native async APIs, Tasks, delegates or an established coroutine
+  dependency by the operation's requirements. Preserve existing UE5Coro
+  integrations; introduce the dependency only for a concrete need. Respect
+  UObject lifetime/thread-safety contracts; marshal game-thread-only work back.
 - Avoid synchronous subprocess execution (e.g., `FPlatformProcess::ExecProcess`)
   in gameplay/async paths; prefer UE-native APIs (e.g., `FHttpModule`) and keep
   the game thread responsive.
@@ -78,13 +84,12 @@
 
 ## Build and tests
 
-- UnrealBuildRunTestScript and UE5Coro are required when relevant; install
-  before use.
-- Build with UnrealBuildRunTestScript\\Fire-Build.ps1.bat --no-pause (add
-  configuration/platform as needed).
-- Add and run AutomationSpec/Functional Tests for important features.
-- Run tests after relevant changes; record repro steps for issues.
-- Use Fire-BuildAndTest.ps1.bat --no-pause -TestFilter "filter-pattern"
-  for test runs.
+- Use the repository's canonical build/test workflow and the target Engine
+  version. Reuse UnrealBuildRunTestScript where configured; otherwise use
+  supported Unreal build/test commands or the existing plugin workflow. For Fab
+  releases, use `fab-unreal-publishing` and `fab-plugin-release-tools`.
+- Select automation, functional, editor, packaged or other applicable tests
+  by the changed behavior and risk. Preserve all required repository gates;
+  verify the intended compiled/runtime behavior and record reproducible issues.
 - Tests should avoid Engine internal/private headers/APIs; prefer public `U*`
   APIs. If internals are unavoidable, isolate and document why.

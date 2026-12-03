@@ -119,6 +119,10 @@
 
 ## Learner-facing explanations and guidance
 
+Use `tutorial-authoring` for general instructional methods and the detailed
+research rationale, citations, and limitations in its research foundation.
+The following are Course Docs operational requirements and local conventions.
+
 - A `<Concept>` SHOULD focus on conceptual knowledge needed to understand or
   perform a current or near learning activity. Near-first-use placement is a
   default; earlier pre-training, summary, retrieval, or reference contexts MAY
@@ -161,12 +165,8 @@
   idea in the stem and make options natural answers to that stem. Reduce prompt
   decoding that would add difficulty unrelated to the target knowledge or skill;
   this is not a mandate to minimize words or remove needed causal detail. Exact
-  Japanese-copy checks and option phrasing are local Course Docs conventions,
-  not universal research laws. Clarity/elaboration evidence is bounded to STEM
-  text, and item-writing flaw
-  evidence is bounded to multiple-choice items (Strohmaier et al., 2023,
-  [DOI](https://doi.org/10.1016/j.edurev.2023.100533); Breakall, Randles, &
-  Tasker, 2019, [DOI](https://doi.org/10.1039/C8RP00262B)).
+  Japanese-copy checks and option phrasing are local Course Docs conventions;
+  see the skill's research foundation for the evidence boundaries.
 - A response-bearing task must make its subject, required action and response
   form clear through authored visible context and control semantics. Missing or
   mismatched task meaning is an authoring/validation defect; see
@@ -186,9 +186,8 @@
   fine when they describe the same action; do not enforce identical words.
   Multiple actions are fine when their order is explicit and each stage is
   clear. Cold-read question: “この見出しを読んで learner が予想する次の行動と、実際に次に要求される行動は一致しているか”
-  This is a Course Docs research synthesis from heading/signaling, coherence,
-  and consistent task-action mapping evidence; it is not a directly tested rule
-  about particular verb pairs.
+  See the skill's research foundation for this synthesis and its boundaries;
+  particular verb pairs are not research mandates.
 - Review sequence / discourse continuity as a broader cold-read question than
   learner-action consistency. Especially in novice-oriented initial
   instruction, make it clear from the learner's current state why the next
@@ -224,26 +223,8 @@
   decision at that point. Rework or remove candidates that only restate a
   heading or adjacent prose, a guaranteed course sequence, a canonical Unit
   objective, or information the learner cannot yet use. This review does not
-  reject objectives or advance organizers. Klauer (1984) found that presenting
-  behavioral objectives, learning directions, or questions before instructional
-  text improved goal-relevant learning, reduced goal-irrelevant learning, and
-  slightly improved overall learning; effects depended on text/task conditions
-  ([Klauer, 1984](https://doi.org/10.3102/00028312021002323)). Hamilton (1985)
-  provides a context-sensitive framework for evaluating adjunct questions and
-  objectives that accounts for text structure and learner characteristics; it
-  is not direct evidence that objectives are effective
-  ([Hamilton, 1985](https://doi.org/10.3102/00346543055001047)). Advance
-  organizers may facilitate learning and retention
-  ([Luiten, Ames, & Ackerson, 1980](https://doi.org/10.3102/00028312017002211)).
-- A term may appear in orientation or a heading before it is explained. If the
-  learner needs its meaning to understand or act, explain it before relying on
-  that understanding; a name-only list is not pre-training. Mayer's multimedia
-  pre-training principle concerns learning the names and characteristics of
-  main concepts before a complex multimedia lesson. Applying it to Course Docs
-  text/code tutorials by explaining a needed relation before an activity depends
-  on it is a bounded application, not a finding directly established by Mayer.
-  Use pre-training when the later activity needs it; do not require explanation
-  before every first appearance or pre-training in every lesson.
+  reject objectives or advance organizers; see the skill's research foundation
+  for their conditional effects and evidence boundaries.
 - Prior knowledge being important does not make a prerequisite callout useful
   on every page. In a guaranteed linear progression, do not add one mechanically
   when it adds no actionable preparation, re-entry, or recovery value; retain it
@@ -255,11 +236,8 @@
   target response or a decisive cue in a way that removes the intended
   retrieval or generation before the learner's first attempt. If the response
   is deliberately supplied as worked or guided instruction, do not count that
-  attempt as evidence of unaided retrieval or generation. This narrow principle
-  is supported by research on classroom retrieval practice and the generation
-  effect ([Agarwal, Nunes, & Blunt, 2021](https://doi.org/10.1007/s10648-021-09595-9);
-  [Bertsch, Pesta, Wiscott, & McDaniel, 2007](https://doi.org/10.3758/BF03193441));
-  it does not prescribe withholding answers in other task types.
+  attempt as evidence of unaided retrieval or generation. This does not prescribe
+  withholding answers in other task types.
 - Prediction/prequestion activities SHOULD present the object, code, or content
   clearly and ask for a concrete result or relation immediately about to be
   learned. Preserve the pre-attempt state so the answer is not disclosed.
@@ -269,11 +247,7 @@
   wording MAY be preferable to punitive wrong-labelling; exact wording, colour,
   and icon choices are local decisions, not research-derived requirements.
   Prequestion benefits apply to tested content, not automatically to unrelated
-  content (St Hilaire, Chan, & Ahn, 2024,
-  [DOI](https://doi.org/10.3758/s13423-023-02353-8)); code-output prediction
-  before explanation is supported for novices in the studied programming
-  context, not as a universal requirement (Tucker et al., 2024,
-  [DOI](https://doi.org/10.1016/j.learninstruc.2023.101871)).
+  content; prediction before explanation is not a universal requirement.
 - When self-explanation is useful, scaffold toward a causal or relational idea
   instead of assuming a generic “Why?” is best. Non-empty free text is not
   evidence of correctness, and never fake semantic correctness for ungraded free
@@ -285,9 +259,8 @@
   an answer route when appropriate. Where useful, show the learner's complete
   generated statement beside a canonical explanation. Use self-explanation
   selectively at conceptual transitions, not mechanically after each action.
-  The reported evidence supports explanation quality, error correction, and near
-  transfer in the studied problem-solving context, not far transfer (Zhang &
-  Fiorella, 2024, [DOI](https://doi.org/10.1016/j.cedpsych.2024.102326)).
+  The evidence concerns explanation quality, error correction and near transfer
+  in the studied context, not far transfer.
 - Useful verification is not UI-state narration. If a response is objectively or
   checkably scorable and verification resolves learner uncertainty, retain that
   performance feedback even when the result is visually apparent; do not delete
@@ -333,10 +306,7 @@
   improves attribution. For novices, worked example → completion/guided
   variation → independent application is a useful progression when appropriate,
   not a required page structure. Segmenting evidence supports meaningful
-  segments, not extra screens or cards for their own sake. Applying this
-  evidence to exact Course Docs cut points or separating simultaneous changes
-  is a local design decision (Rey et al., 2019,
-  [DOI](https://doi.org/10.1007/s10648-018-9456-4)).
+  segments, not extra screens or cards; exact cut points are local decisions.
 - Future information MAY be withheld until useful, especially when it would
   leak an answer or overload novices; do not unnecessarily remove previously
   learned information needed later. A guided forward path can keep completed
@@ -347,11 +317,8 @@
   cognitive offloading. A compact post-activity
   reference can help when later lookup is likely. When reviewing earlier steps,
   preserve answers and learner state where practical; make any intended reset
-  clear. Ito and Ichikawa (2026) studied one narrated biology slideshow with 40
-  Japanese university students; Chen et al. (2026) provide review-level support
-  connecting offloading with transient information, not a direct UI comparison
-  ([Ito and Ichikawa](https://doi.org/10.1002/jcal.70286);
-  [Chen et al.](https://doi.org/10.1007/s10648-026-10132-9)).
+  clear. See the skill's research foundation for the limits of the cumulative
+  presentation and cognitive-offloading evidence.
 - In sequential tutorials, newly revealed instructional content SHOULD
   normally appear at or after its trigger/current reading position so learners
   can continue forward. Do not silently change upstream prose after an action
@@ -367,9 +334,8 @@
   coordinated cue long enough to inspect. Motion is supplementary. Respect
   `prefers-reduced-motion` and do not create temporary low-contrast attention
   states. Exact animation duration and style remain local implementation and
-  usability choices. Baudisch et al. (2006) studied HCI change-awareness cues;
-  this is not direct evidence for learning outcomes or a mandated style
-  ([DOI](https://doi.org/10.1145/1166253.1166280)).
+  usability choices. HCI change-awareness evidence is not direct evidence for
+  learning outcomes or a mandated style.
 - When learners connect code, explanation, interface, diagram, or rendered
   output, explicitly support mapping among corresponding elements. Keep related
   representations close enough or use stable signaling to avoid unnecessary
@@ -377,13 +343,9 @@
   relation. Define or label rendered panels in learner language, such as
   “browser result,” before relying on that concept; prefer stable object names
   over layout positions. Signaling meta-analysis supports relevant mappings,
-  especially for learners with lower prior knowledge, not decorative cues
-  (Richter, Scheiter, & Eitel, 2016,
-  [DOI](https://doi.org/10.1016/j.edurev.2015.12.003)). A separate meta-analysis
-  supports integrating related text and visual information; applying it to
-  code/UI/output mapping is a bounded Course Docs synthesis, not evidence for a
-  particular layout (Schroeder & Cenkci, 2018,
-  [DOI](https://doi.org/10.1007/s10648-018-9435-9)).
+  especially for learners with lower prior knowledge, not decorative cues.
+  Applying signaling and spatial-contiguity evidence to code/UI/output mapping
+  is a bounded Course Docs synthesis; see the skill's research foundation.
 - For visible learner-facing prose, ask whether each sentence changes
   understanding, a decision, the next action, the causal model, error recovery,
   or needed orientation/accessibility. If not, it is a deletion candidate.
