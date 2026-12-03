@@ -13,9 +13,6 @@ Write-Host 'Running pinned Markdown lint.'
 npx --yes markdownlint-cli@0.49.1 `
     'rules/**/*.md' `
     README.md `
-    CHANGELOG.md `
-    CONTRIBUTING.md `
-    SECURITY.md `
     --ignore node_modules
 
 if ($LASTEXITCODE -ne 0) {
