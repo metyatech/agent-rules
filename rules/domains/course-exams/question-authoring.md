@@ -39,24 +39,20 @@
   lessons 1 through 13.
 - A regular term exam MUST emphasize lessons 7 through 13 more than lessons 1
   through 6 unless the user explicitly specifies a different weighting.
-- Confirm the exam's full score and time limit before finalizing the question set.
-- A question's `time_budget_seconds` estimates the time needed to answer that
-  individual question. When reusing an existing question in another assessment,
-  retain its value if the prompt and difficulty remain essentially unchanged.
-  Change it only when the answer workload materially changes, and base the new
-  estimate on that workload; changing the assessment kind alone is insufficient.
-  The assessment manifest's `time_limit_seconds` overrides question budgets and
-  need not equal their sum.
-- Match the effective maximum score to the exam's full score; use `score_cap`
-  when the authorized rubric total exceeds that maximum.
-- For midterm exams in this course context, use 20 points unless the user
-  explicitly specifies otherwise.
-- For regular term exams in this course context, use 80 points unless the user
-  explicitly specifies otherwise.
-- For standard timed midterm exams, limit time to 20 minutes per allocated
-  class period; for standard timed regular exams, limit time to 60 minutes.
-  Apply explicitly approved alternative timing, including unlimited creation
-  assessments, as specified by the teacher.
+- A question's `time_budget_seconds` estimates answer workload. Change an
+  existing budget only for a material workload change or explicit teacher
+  instruction, not solely because the assessment kind changes.
+- For approved assessment reuse, preserve question content,
+  scoring criteria, points, and timing except for explicitly
+  requested changes. Correct historical assessments only
+  within authorized scope.
+- Confirm the effective maximum score and time limit.
+  Use `score_cap` when capped scoring is intended.
+- Match the effective maximum score to the exam's full score.
+- Default midterm limits: 20 points and 20 minutes per
+  allocated class period. Default regular-term limits:
+  80 points and 60 minutes. Explicit teacher instructions,
+  including unlimited timing, override these defaults.
 - For beginner course exams, write questions that students can answer when they
   can solve the course exercises for the taught scope.
 - When the user specifies that certain skills are more important for continuing
