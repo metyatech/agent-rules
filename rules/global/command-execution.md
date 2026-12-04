@@ -50,10 +50,10 @@
 - Omitted branch defaults to current branch.
   Direct commits to `main`/`master` are permitted in
   user-controlled repositories.
-- Sandbox Git/`gh` auth failures don't prove invalid credentials. Check host
-  auth read-only; only then retry the same scoped operation once via approved
-  host route with repo/safety checks. Otherwise stop/report. Never expose
-  credentials or bypass approval.
+- Git/`gh` auth failures: distinguish credentials, permissions, helpers,
+  process startup. Sandbox: read-only host auth check, then one approved host
+  retry (same scoped operation, repo/safety checks) or stop/report.
+  Never expose credentials or bypass approval.
 - If Google/Apple/Microsoft/GitHub login is blocked, hand off only the IdP step
   to a real browser and resume after redirect. NEVER bypass anti-automation or
   embedded-browser restrictions.
