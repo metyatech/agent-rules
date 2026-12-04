@@ -1,8 +1,8 @@
 # Commands
 
 - Prefer repo scripts; run required checks directly unless wrapping/redirection
-  is necessary or requested. Preserve behavior/failures. Nonzero
-  exits fail unless documented and checked; unknown codes fail.
+  is necessary or requested. Preserve behavior/failures. Nonzero exits fail
+  unless documented and checked in code; unknown codes fail.
 - Use available capabilities only. Missing/changed tools/config: verify MCP
   access or report blocker and stop dependent work. Third-party failures:
   check latest stable when relevant, document persistent limits, use

@@ -33,13 +33,12 @@
   large strings/templates. Design agent-compatible tools/services via standard
   interfaces (cli-design for CLI).
 - Justify feature/restriction changes/retention by concrete need, reachable
-  failures, existing guarantees, cost/benefit, harm to valid flows. Prohibit
-  only plausible/selectable harmful paths not already prevented. Inspect
-  constraints; prefer sufficient removal/generalization over special cases;
-  remove obsolete restrictions/redundant checks. Validate appropriate
-  boundaries;
-  preserve specified behavior and input-shape/authorization/state-transition
-  validation. Explain behavior/purpose/removal impact for users.
+  failures, existing guarantees, cost/benefit, valid-flow harm. Prohibit only
+  plausible/selectable concretely harmful paths not already prevented.
+  Inspect constraints; prefer sufficient removal/generalization over special
+  cases; remove obsolete restrictions/redundant checks. Validate appropriate
+  boundaries; preserve specified behavior and input-shape/authorization/
+  state-transition validation. Explain behavior/purpose/removal impact to users.
 - Preserve structured diagnostic IDs verbatim incl. unknown nonempty IDs;
   never genericize unregistered IDs. Escape line-safely/reversibly (actual
   newlines vs literal backslashes); validate known/unknown/missing IDs/control
