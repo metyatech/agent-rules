@@ -1,129 +1,56 @@
-# Engineering and design standards
+# Engineering and design
 
-## Tooling and dependencies
-
-- Prefer maintained upstream tools; verify existing solutions before custom logic.
-  Use deterministic checks and exact path/symbol/string search. Narrow 12+ source
-  candidates via semantic `jev_rank` (paths/globs), then relevance-based `jev_pick`
-  within the supplied list.
-- Use `jev_decide` only for plan-changing choices among 2–6 plausible options,
-  with evidence/user priorities; retain `ask_user`, `investigate`, `none`.
-  Use `jev_verify` for specific claims against direct evidence, `jev_navigate`
-  for supported multi-step browser work.
-- Never use Jev for generation, multi-hop reasoning, deep patch correctness
-  review, deterministic test/build/Git/version/hash/CI facts or repeat decisions
-  on unchanged evidence. Optional: completion/generic next-step judgments.
-  Low confidence/invalid/escape results/service failure: stronger reasoner or
-  ask a person.
-
-## Unreal Blueprint graph capture
-
-- Use `ue-graph-capture` first for supported Blueprint graph images; follow
-  its skill for current support and workflow. Never reimplement supported
-  capture; use fallbacks only for unsupported surfaces.
-
-## System design
-
-- Use clear dependency direction, shallow control flow, intention-revealing
-  names, and centralized change points where they reduce real defects or change
-  cost. Fix root causes and remove obsolete code in the affected scope.
-- Unify equivalent concepts across targets; share logic, isolate target-specific
-  differences in inputs/config.
-- Manage/distribute interdependent tool files as one reusable bundle, not
-  individually enumerated files.
-- Preserve last-known-good until replacement validates. On failure, reconcile
-  effects, tear down resources, verify cleanup/recoverability; leave no partial
-  state. Risky updates/syncs/migrations/self-updates/generated-runtime replacements:
-  validate off-path only if direct staged verification is insufficient; cut over
-  narrowly.
-- Retained multi-step recovery: persist durable state for deterministic
-  resume/reconcile; isolate failed stages from authoritative paths, bound retention
-  and retry cleanup. One-offs: prefer existing recovery, authoritative state and
-  minimal records; require concrete need for automated rollback, transaction
-  journals or recovery infrastructure.
-
-## API surfaces
-
-- Prefer native SDKs/stable APIs; isolate unavoidable unstable ones; externalize
-  large strings/templates.
-
-## Feature, restriction, and diagnostic design
-
-- Justify feature/restriction changes and retention by concrete needs, reachable
-  failures, existing guarantees, cost/benefit and harm to valid flows. Prohibit
-  only plausible/selectable, concretely harmful paths not already prevented.
-  Inspect constraints; prefer sufficient removal/generalization over special
-  cases; remove obsolete restrictions/redundant checks. Validate appropriate
-  boundaries; preserve specified behavior and input-shape/authorization/
-  state-transition validation. Explain behavior/purpose/removal impact for users.
-- Preserve structured diagnostic IDs verbatim (including unknown non-empty IDs);
+- Prefer maintained upstream tools; verify existing solutions before custom
+  logic. Use deterministic checks and exact path/symbol/string search. Narrow
+  12+ source candidates via semantic jev_rank (paths/globs), then
+  relevance-based
+  jev_pick within supplied list.
+- jev_decide only for plan-changing choices among 2–6 plausible options with
+  evidence/user priorities; retain ask_user, investigate, none. jev_verify:
+  specific claims against direct evidence; jev_navigate: supported multi-step
+  browser work.
+- No Jev for generation, multi-hop reasoning, deep patch correctness review,
+  deterministic test/build/Git/version/hash/CI facts or repeated unchanged
+  decisions. Completion/generic next-step judgments optional. Low confidence/
+  invalid/escape results/service failure: stronger reasoner or ask person.
+- Use ue-graph-capture first for supported Blueprint graph images; follow skill
+  for current support/workflow. Never reimplement supported capture; fallback
+  only for unsupported surfaces.
+- Clear dependency direction, shallow flow, intention-revealing names,
+  centralized change points where they reduce defects/change cost. Fix root
+  causes; remove obsolete code in affected scope. Don't fix defects exclusive
+  to deprecated methods superseded by official default unless current
+  behavior/safety/contract affected or explicitly requested.
+- Unify equivalent concepts across targets; share logic, isolate differences in
+  inputs/config. Manage/distribute interdependent tool files as one reusable
+  bundle, not individually enumerated files.
+- Preserve last-known-good until replacement validates. Reconcile effects on
+  failure; tear down resources, verify cleanup/recoverability; no partial state.
+  Risky updates/syncs/migrations/self-updates/generated-runtime replacements:
+  off-path validation only if direct staged verification insufficient; narrow
+  cutover. Recovery: runtime-reliability.
+- Prefer native SDKs/stable APIs; isolate unavoidable unstable APIs; externalize
+  large strings/templates. Design agent-compatible tools/services via standard
+  interfaces (cli-design for CLI).
+- Justify feature/restriction changes/retention by concrete need, reachable
+  failures, existing guarantees, cost/benefit, harm to valid flows. Prohibit
+  only plausible/selectable harmful paths not already prevented. Inspect
+  constraints; prefer sufficient removal/generalization over special cases;
+  remove obsolete restrictions/redundant checks. Validate appropriate
+  boundaries;
+  preserve specified behavior and input-shape/authorization/state-transition
+  validation. Explain behavior/purpose/removal impact for users.
+- Preserve structured diagnostic IDs verbatim incl. unknown nonempty IDs;
   never genericize unregistered IDs. Escape line-safely/reversibly (actual
-  newlines vs literal backslashes); validate known/unknown/missing IDs and
-  control characters. Never mandate unconditional disclosure of exception
-  messages or sensitive tokens.
-- Retain original investigation-relevant local diagnostics without needless
-  omission/summarization/masking; honor data protection. Automatically
-  rotate/clean recurring logs with age/total-size bounds.
-
-## Automated test isolation and user-data protection
-
-- Tests/fixtures/mocks MUST NOT mutate real user data/config, credentials/tokens,
-  browser profiles, or auth/session files. Home/app-data defaults remain real
-  until redirected to test-owned paths.
-- Inject a unique test-owned temp root for stateful paths (missing-file defaults,
-  fallbacks, login/retry callbacks); validate resolved targets within it BEFORE
-  any test write. Mocked reads cannot prevent production-default writes by
-  callbacks. Prefer injected paths/isolated subprocesses over shared home/config
-  changes in concurrent tests; isolate targets before destructive tests.
-- Test regressions for original fallback writes; verify unchanged user state
-  without exposing secrets or sensitive file contents.
-
-## Repository hygiene
-
-- Exclude non-deliverable build outputs from Git; align artifact dirs with
-  `.gitignore`. Never commit or require in tests/CI task/review/build/verification-only
-  evidence. Keep it in OS temp or untracked temp. Source, tests, config,
-  reproducibility fixtures and contractual product/distribution artifacts may remain.
-
-## Quality tooling and CI
-
-- Reuse formatters required by repo/toolchain or useful for generated-output
-  consistency or diff noise; do not add one for AI style/readability or cause
-  formatting-only churn.
-- Add analyzers/lint only for correctness or architecture gaps missed by
-  compiler/type checks, tests, or review; prefer existing relevant rules.
-- Markdown lint requires human-edited documents and a real structural, rendering,
-  or readability need.
-- No default hooks: add only for evidenced recurring misses or risks better
-  prevented before commit than by existing checks; keep them lightweight and
-  staged-file scoped. CI MUST NOT mutate the repository. Used
-  GitHub Actions `push`/`pull_request` jobs retain
-  `timeout-minutes: 10`; optimize before a user-approved extension, capped at 15.
-  Run longer checks manually. Keep within included usage unless paid spend is
-  approved; estimate monthly cost from billable time, frequency, and runner rates
-  for CI changes/audits. See `code-quality-setup`.
-
-## GitHub Actions runtime currency
-
-- GitHub Actions JavaScript actions MUST use GitHub's current GA Node major;
-  migration windows require documented opt-in; remove when obsolete.
-  Procedure: `code-quality-setup`.
-- Fix runtime deprecation annotations in the same change. Do not pin workflows,
-  action metadata, or setup actions to deprecated runtime majors unless the user
-  explicitly requests it and documents the risk.
-
-## Visual verification
-
-- Visually verify affected rendered outputs before concluding; for GUI
-  verification and accessibility, follow `gui-standards`.
-
-## Environment portability
-
-- Never introduce machine-specific environments; use relative paths/config.
-  Lifecycle hooks must succeed on clean machines; regenerate lockfiles on
-  manifest changes. Agent-owned temp files: OS temp unless explicitly approved.
-
-## Tool integration
-
-- Design tools/services for agent compatibility through standard interfaces
-  (`cli-design` for CLI).
+  newlines vs literal backslashes); validate known/unknown/missing IDs/control
+  chars. Never mandate unconditional exception-message/sensitive-token
+  disclosure. Keep original investigation-relevant local diagnostics without
+  needless omission/summarization/masking; honor data protection. Auto-rotate/
+  clean recurring logs by age/total size.
+- Exclude non-deliverable build outputs; align dirs with .gitignore. No
+  task/review/build/verification-only evidence in Git or required by tests/CI;
+  OS/untracked temp. Source/tests/config/reproducibility fixtures and
+  contractual product/distribution artifacts may remain.
+- No machine-specific environments; relative paths/config. Lifecycle hooks
+  succeed on clean machines; regenerate lockfiles on manifest changes.
+  Agent-owned temp files: OS temp unless explicitly approved.

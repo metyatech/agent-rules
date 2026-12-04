@@ -1,123 +1,63 @@
 # Commands
 
-- Prefer repo-standard scripts; run required verification commands directly
-  unless wrapping/redirection is necessary to preserve the required behavior
-  or requested. Preserve failure propagation. Nonzero exits fail unless
-  documented and checked in code; unknown codes fail.
+- Prefer repo scripts; run required checks directly unless wrapping/redirection
+  is necessary or requested. Preserve behavior/failures. Nonzero
+  exits fail unless documented and checked; unknown codes fail.
 - Use available capabilities only. Missing/changed tools/config: verify MCP
-  access or report blocker and stop dependent work. For third-party failures,
-  check latest stable when relevant to resolution; document persistent limits
-  and use deterministic workarounds.
-
-- Before dependent commands, check installed dependencies/caches against
-  manifest/lockfile; prepare missing dependencies in-task, preferring repo-standard
-  installers. On preparation failure, identify cause and try permitted alternatives
-  in the same execution (compatible dependencies/cache or approved host retry for
-  sandbox restrictions). Stop only if none works or continuation is forbidden.
-  Never modify shared dependencies unsafely, bypass approval or weaken verification.
-- For `EPERM`, `EACCES`, access denied, or denied file/Git operations
-  (read/write, create, rename, install), verify target, ownership, conflicts,
-  side effects. If ambiguous, retry same operation once via approved
-  sandbox/host; for clearly OS-admin-only failures, use scoped admin. See
-  Sandbox for MXC routing. HTTP 401/403, auth, timeouts, locks,
-  and config errors aren't OS permission failures. Preserve approval gates;
-  report failed/refused/unavailable retries.
-
-## Processes
-
-- Diagnostics MUST be read-only by default. Never disrupt pre-existing
-  processes, shared daemons, or services without explicit action-specific user
-  authorization. Discovery/start does not make managed/shared daemons disposable.
-  Use official lifecycle for authorized stops/restarts; force termination
-  requires separate explicit authorization after managed shutdown fails.
-- Clean agent-started isolated temporary test fixtures without approval only
-  with verified ownership: retain a handle or verify executable identity and
-  creation time before termination. A PID alone is insufficient. Never use broad
-  process-name matches, unverified PIDs, or process-tree kills for diagnostics.
-  If ownership/identity is uncertain, leave it running and report why.
-- Autostart, scheduled, and background processes MUST show no console/GUI unless
-  user interaction is required. Verify actual launch, not just task visibility
-  settings; preserve startup, stop, monitoring, recovery, and updates.
-
-## Git
-
-- Before `git worktree add` or `git worktree move`, verify the resolved canonical
-  destination is an external sibling outside every existing Git working-tree
-  root; otherwise stop.
-
-- Repository-scoped Git commands MUST select their repo explicitly, independent
-  of shell directory. Avoid interactive prompts.
-- Omitted branch defaults to current branch.
-  Direct commits to `main`/`master` are permitted in
-  user-controlled repositories.
-- Git/`gh` auth failures: distinguish credentials, permissions, helpers,
-  process startup. Sandbox: read-only host auth check, then one approved host
-  retry (same scoped operation, repo/safety checks) or stop/report.
-  Never expose credentials or bypass approval.
-- If Google/Apple/Microsoft/GitHub login is blocked, hand off only the IdP step
-  to a real browser and resume after redirect. NEVER bypass anti-automation or
-  embedded-browser restrictions.
-- On CGCL `lock_active` from another task-directory worker, stop: no wait,
-  worker termination, or same-dir retry. If needed, use a task-specific
-  worktree at a distinct canonical path from a verified
-  base. Preserve the original checkout, other worktrees/workers, and pending
-  changes; integrate without force-push. Retry only if work definitely never
-  began; never duplicate ambiguous work. If isolation is unavailable, report it.
-- Task completion MUST remove task-owned temp worktrees, local/remote task
-  branches, and temp/prompt files only after verifying ownership, unused and clean
-  (no uncommitted/unmerged work), integration/commit/push where relevant, and no
-  active worker/PR/process references. Preserve dirty/unmerged, shared, unowned,
-  or active resources; report each unsafe leftover and why. Unsafe leftovers
-  prevent completion.
-- CGCL clean/integrated worktrees/branches: GC-owned, not unfinished; no
-  manual Git deletion. For GC failures, use CGCL.
-- After worktree removal, verify directory and Git registration are gone.
-  Unlink only verified task-owned `node_modules` junctions/symlinks, never
-  targets; remove empty remnants; preserve/report unexpected content.
+  access or report blocker and stop dependent work. Third-party failures:
+  check latest stable when relevant, document persistent limits, use
+  deterministic workarounds.
+- Before dependent commands check dependencies/cache against manifest/lockfile;
+  prepare missing ones in-task, prefer repo installers. On failure identify
+  cause; try permitted compatible dependencies/cache or approved host retry
+  for sandbox restrictions in the same execution. Stop only if alternatives
+  fail or are forbidden. No unsafe shared-dependency changes, approval bypass
+  or weakened verification.
+- EPERM/EACCES/access denied or denied file/Git operations: verify target,
+  ownership, conflicts, side effects. Ambiguous denial: one approved
+  sandbox/host retry. Admin only for clear OS-admin-only failures. Preserve
+  approval gates; report failed/refused/unavailable retries.
+- Expired external auth: try bounded safe recovery via existing sessions or
+  provider-standard flows before requesting only necessary user input; confirm
+  recovery before resuming. Not every 403 means expiry. Blocked Google/Apple/
+  Microsoft/GitHub login: hand off only IdP step to real browser; resume after
+  redirect. Never bypass authorization, anti-automation or embedded-browser
+  restrictions.
 
 ## Privilege
 
-- Check admin necessity first; never elevate for optional low-risk tests/probes.
-  For clearly in-scope operations requiring it, MAY run scoped `sudo` directly
-  without per-command authorization or confirmation; on Windows use the narrowest
-  admin execution. Keep command/target narrow; this doesn't authorize destructive,
-  hard-to-reverse, prohibited work or broad security changes. If elevation
-  fails/is unavailable or the user cannot interact, don't retry without
-  materially changed prerequisites; use safe alternatives, record user-approved
-  optional checks NOT RUN with reason/scope, or report the blocker. MXC requires
-  native Codex approval, not `sudo`; never disable sandbox protections.
+- Check admin necessity; no elevation for optional low-risk tests/probes.
+  In-scope admin-required operations MAY use scoped sudo without per-command
+  approval; Windows: narrowest admin execution. Narrow commands/targets; no
+  authorization for destructive/hard-to-reverse/prohibited work or broad
+  security changes. Failed/unavailable elevation or user interaction: retry
+  only with materially changed prerequisites; use safe alternatives, report
+  user-approved optional checks NOT RUN with reason/scope, or blocker.
 
 ## Windows
 
-- On Windows use native PowerShell commands and `pwsh` or `powershell -File`;
-  match syntax, quoting and encoding to the interpreter and preserve failures.
-- Launch console children headlessly; verify the final absolute target before
-  destructive file operations. Name browser sessions when supported and close
-  owned sessions.
-- Follow `command-execution` for Windows launch/encoding, browser-session
-  recovery, deletion and Git prompt avoidance procedures. If unavailable,
-  verify applicable platform procedures without bypassing safety gates.
+- Native PowerShell, pwsh or powershell -File; match syntax/quoting/encoding,
+  preserve failures. Console children headless. Verify final absolute targets
+  before destructive operations. Name browser sessions where supported; close
+  owned sessions. Follow command-execution skill for launch/encoding/browser
+  recovery/deletion/Git prompts; if unavailable, verify procedures without
+  bypassing gates.
 
 ## Sandbox
 
-- MXC is the default. Before execution, request native approval only when
-  evidence establishes that the same in-scope operation (or a required child
-  of its original full test suite) fails under the same MXC backend, version,
-  OS and environment; otherwise run in MXC. Auth, network, timeout, lock and
-  config errors alone are not MXC signatures. Never blanket-escalate Git,
-  shell, tests or all commands. Include a brief reason in every native approval
-  request.
-- For a new MXC-specific signature, request native approval once for the same
-  scoped command/directory (original full test suite, not a link-only probe)
-  via the configured reviewer (auto_review when available). If approved, run
-  once; verify exit code and all assertions. Equivalent host success satisfies
-  the gate; require no MXC pass or product/test changes solely for MXC.
-  Partial/skipped results are not passes. If refused, unavailable or failing,
-  do not retry or bypass; report gaps and continue independent safe work.
-- On Windows, MXC `EPERM`, `EACCES` or WinError 5 for junctions/hard links or
-  atomic replacement, including sandboxed/redirected `%TEMP%`/`%LOCALAPPDATA%`,
-  indicates a capability limit, not an app defect or OS denial. Follow
-  `command-execution` for junction diagnostics; distinguish genuine OS symlink
-  privilege limits after approval and scope admin actions. Never use legacy `elevated`,
-  `danger-full-access`, global sandbox disablement or broad security/config
-  changes.
+- Default MXC. Pre-escalate only with evidence of same scoped operation or
+  required child of original full suite failing under same backend/version/
+  OS/environment. Auth/network/timeout/lock/config errors alone aren't MXC or
+  OS permission signatures. No blanket escalation.
+- New MXC signature: native approval, not sudo, once for same command/cwd
+  (original full suite, not link probe), configured reviewer (auto_review
+  if available). Brief reason per request. If approved run once; verify
+  exit/all assertions. Equivalent host success suffices; no MXC pass or
+  product/test changes solely for MXC. Partial/skipped isn't PASS. Refused/
+  unavailable/failing: no retry/bypass; report gaps, continue independent work.
+- Windows MXC EPERM/EACCES/WinError 5 on junctions/hard links/atomic replacement
+  incl. sandboxed/redirected %TEMP%/%LOCALAPPDATA%: capability limit, not app
+  defect/OS denial. Follow command-execution skill for junction diagnostics;
+  distinguish actual OS symlink privilege limits after approval; scope admin.
+  Never use legacy elevated, danger-full-access, disable sandbox or broadly
+  change security/config.

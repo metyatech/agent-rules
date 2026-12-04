@@ -1,50 +1,36 @@
 # Rule system
 
-RFC 2119 / RFC 8174 keywords carry their RFC meanings; omitted compliance
-keywords mean MUST.
+RFC 2119 / RFC 8174 keywords carry RFC meanings; omitted compliance keywords
+mean MUST.
 
-## Composition
-
-- Never edit generated `AGENTS.md` or `CLAUDE.md` directly.
-- Consumers MUST use the current `agent-ruleset.json` schema, declaring complete
-  ordered `sources` and the required `profile`; source-side `agent-profiles.json`
-  selects domains.
-- Put reusable rules in appropriate shared sources; keep truly private rules in
-  private sources. compose-agentsmd procedures: `compose-agentsmd/tools/tool-rules.md`.
-
-## Authoring
-
+- Never edit generated AGENTS.md or CLAUDE.md directly.
+- Consumers use current agent-ruleset.json schema, complete ordered sources
+  and required profile; source-side agent-profiles.json selects domains.
+- Reusable rules in appropriate shared sources, truly private rules in private
+  sources. Procedures: compose-agentsmd/tools/tool-rules.md.
 - MECE (one obligation/module; cross-reference), atomic, imperative,
   yes/no-testable, unhedged. Map coverage; compare keep/delete/revise/merge/add;
-  minimize total rule tokens on every revision, preserving necessary obligations,
-  valid-input guidance and anti-bypass/weakening safeguards.
-  Apply `engineering-standards.md`;
-  add only gaps worth token/maintenance cost. Verify supported paths/versions;
-  report choice, rationale, size delta.
-- Put any-workspace rules in `rules/global/` and selective rules in
-  `rules/domains/<domain>/`; encode principles, not surface examples.
-- Persistent user instructions MUST use appropriate modules unless task-scoped.
-  In delegated mode, change rules only with explicit delegation; otherwise report
-  the gap to the delegator.
-- Rules are the source of truth across sessions.
-
-## Research provenance
-
+  minimize total rule tokens on every revision, preserving necessary
+  obligations,
+  valid-input guidance and anti-bypass/weakening safeguards. Apply
+  engineering-standards.md; add only gaps worth token/maintenance cost.
+  Verify supported paths/versions; report choice, rationale, size delta.
+- Any-workspace: `rules/global/`; selective: `rules/domains/<domain>/`.
+  Encode principles, not surface examples.
+- Persistent user instructions use appropriate modules unless task-scoped.
+  Delegated mode: change rules only with explicit delegation, otherwise report
+  gap to delegator. Rules are source of truth across sessions.
 - General prescriptions claiming improved human outcomes, learning, usability,
-  quality, productivity, decision making, or behavior MUST have directly
-  relevant empirical evidence before becoming rules.
-- Prefer systematic reviews/meta-analyses; otherwise require strong, converging
-  direct evidence matched to scope/population/task/outcome/strength/boundary
-  conditions and material contrary evidence.
-- Intuition, analogy, convention, logical derivation, or existing rules alone
-  MUST NOT support general empirical prescriptions; indirect, mixed, or
-  insufficient evidence MUST NOT be encoded as evidence-backed guidance.
+  quality, productivity, decision making or behavior require directly relevant
+  empirical evidence before becoming rules. Prefer systematic reviews/meta-
+  analyses; otherwise strong converging direct evidence matched to scope/
+  population/task/outcome/strength/boundary conditions and material contrary
+  evidence. Intuition, analogy, convention, logical derivation or existing
+  rules alone cannot support general empirical prescriptions; indirect, mixed
+  or insufficient evidence must not be encoded as evidence-backed guidance.
 - User-specific policy may be chosen without empirical support. Objective
-  platform/API/tool contracts, deterministic invariants, law, safety requirements,
-  and repo contracts may instead rely on authoritative sources.
-
-## Mechanisation
-
-- Mechanize concrete machine contracts or critical invariants only when detection
+  platform/API/tool contracts, deterministic invariants, law, safety and repo
+  requirements may rely on authoritative sources.
+- Mechanize concrete machine contracts/critical invariants only when detection
   benefit exceeds implementation/maintenance cost. Reuse checks; no duplicate
   gates or infrastructure to verify infrastructure.
