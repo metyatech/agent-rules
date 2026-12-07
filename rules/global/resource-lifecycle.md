@@ -21,22 +21,15 @@
   or approval bypass.
 - Before git worktree add/move verify resolved canonical destination is an
   external sibling outside all existing Git working-tree roots; otherwise stop.
-- CGCL lock_active from another task-directory worker: stop; no wait,
-  termination or same-dir retry. If needed isolate task worktree at distinct
-  canonical path from verified base. Preserve original checkout, other
-  worktrees/workers and pending changes; integrate without force-push. Retry
-  only if work definitely never began; never duplicate ambiguous work.
-  Report unavailable isolation.
 - At completion remove owned temp worktrees, local/remote task branches and
   temp/prompt files only after verifying ownership, unused/clean state (no
   uncommitted/unmerged work), applicable integration/commit/push, no active
-  worker/PR/process references. Preserve/report each dirty/unmerged/shared/
-  unowned/active resource and why; unsafe leftovers block completion.
-- CGCL clean/integrated worktrees/branches: GC-owned, not unfinished; no
-  manual Git deletion; use CGCL for GC failures. Verify removed worktree
-  directory and Git registration gone. Unlink only verified task-owned
-  node_modules junctions/symlinks, never targets; remove empty remnants,
-  preserve/report unexpected content.
+  worker/PR/process references. Use the owning tool for managed cleanup;
+  clean integrated resources awaiting its GC are not unfinished. Verify removed
+  worktree directory and Git registration gone. Unlink only verified task-owned
+  node_modules junctions/symlinks, never targets; remove empty remnants.
+  Preserve/report dirty/unmerged/shared/unowned/active/unexpected resources
+  and why; unsafe leftovers block completion.
 
 ## Test isolation
 
