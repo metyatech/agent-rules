@@ -41,7 +41,11 @@
   not just manifest/lockfile/package-manager/Git sync. For deployed behavior
   changes assert observable outcomes of affected/material adjacent workflows
   via normal user-facing entrypoints, not merely version/health checks or
-  installed suites (post-deploy). Clean temp resources.
+  installed suites (post-deploy). Run required live checks before completion
+  when safe, not deferred to future normal use. For bug fixes, also exercise
+  the path where the incident occurred. For process/resource shutdown or
+  release fixes, independently verify actual termination/release, not only
+  recorded status. Clean temp resources.
 - OS-specific script generation, process launch and autostart changes: test
   actual OS/interpreter where feasible, not just text/mocks; cover applicable
   first install, migration, update and failure recovery.
