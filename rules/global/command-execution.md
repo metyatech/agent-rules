@@ -53,8 +53,11 @@
   (original full suite, not link probe), configured reviewer (auto_review
   if available). Brief reason per request. If approved run once; verify
   exit/all assertions. Equivalent host success suffices; no MXC pass or
-  product/test changes solely for MXC. Partial/skipped isn't PASS. Refused/
-  unavailable/failing: no retry/bypass; report gaps, continue independent work.
+  product/test changes solely for MXC. Partial/skipped isn't PASS.
+  Refused/unavailable/failing: no bypass or unchanged retry.
+  Reassess the original reason after material changes to the
+  operation or conditions; obtain fresh approval where required.
+  Report gaps; continue independent work.
 - Windows MXC EPERM/EACCES/WinError 5 on junctions/hard links/atomic replacement
   incl. sandboxed/redirected %TEMP%/%LOCALAPPDATA%: capability limit, not app
   defect/OS denial. Follow command-execution skill for junction diagnostics;

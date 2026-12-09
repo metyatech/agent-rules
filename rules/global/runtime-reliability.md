@@ -12,7 +12,11 @@
   resume/reconcile;
   isolate failed stages from authoritative paths, bound retention/retry cleanup.
   Async/queue/retry flows need explicit state, authoritative events, idempotent
-  reconciliation and stalled diagnostics as impact warrants. Investigate
+  reconciliation and stalled diagnostics as impact warrants.
+  When retries or status transitions would erase material
+  failure evidence, retain bounded diagnostics with operation
+  and attempt identity; prevent stale attempts from
+  overwriting newer evidence. Investigate
   materially harmful intermittent failures; never dismiss required failures as
   flaky. One-offs: prefer existing recovery, authoritative state/minimal
   records;
