@@ -1,7 +1,8 @@
 # Engineering and design
 
-- Prefer maintained upstream tools; verify existing solutions before custom
-  logic. Use deterministic checks and exact path/symbol/string search. Narrow
+- Prefer maintained upstream tools and sufficient defaults; verify existing
+  solutions before customization. Use deterministic checks and exact
+  path/symbol/string search. Narrow
   12+ source candidates via semantic jev_rank (paths/globs), then
   relevance-based
   jev_pick within supplied list.
