@@ -33,7 +33,9 @@ resource-lifecycle.
   destructive operations, external users/distribution, known exploitable flaw.
   Public visibility/dependencies alone don't trigger scanners/audits/security
   docs.
-- Before fixes minimally reproduce failure (or closest equivalent). Before
+- Before fixes minimally reproduce failure (or closest equivalent) and localize
+  it from observed evidence. For external integrations isolate each boundary
+  to determine whether code changes are needed. Before
   reliance/dependent delegation verify uncertain external-tool commands/options/
   outputs/transitions/side effects/environment capabilities via authoritative
   docs or smallest safe observation. Environment-dependent defects: read-only
