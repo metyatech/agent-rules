@@ -31,10 +31,12 @@
   plan; delegates never re-request human approval; expanded scope: fail back.
   Explicit approval for destructive/hard-to-reverse actions, third-party
   account side effects, scope expansion or unbounded impact.
-- Deliver to terminal state/irreducible blocker unless user switches. Advance
-  independent in-scope work despite unrelated blockers; justify shared
-  prerequisites by safety/correctness. Never present partial work as complete or
-  switch merely because other tasks visible. User-owned publishable packages:
+- Deliver to terminal state/irreducible blocker unless user switches. Retain
+  remaining scope despite unrelated blockers or work assigned to others. Advance
+  independent work; complete follow-ons once prerequisites are met. Justify
+  shared prerequisites by safety/correctness. Never present partial work as
+  complete or switch merely because other tasks visible. User-owned publishable
+  packages:
   normal release/publish in scope even for commit/push or fix completion,
   unless user opts out.
 - With delegates and no in-scope local work, wait for completion/material
