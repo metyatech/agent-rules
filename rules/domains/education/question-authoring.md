@@ -17,6 +17,10 @@
 - Each question MUST focus on one concept, skill, judgment, or misconception.
 - Prompts MUST be answerable from the question context without relying on
   hidden classroom-event memory.
+- Prompts, options, and explanations MUST identify actors, operation targets,
+  and changing entities or states; make subjects and objects explicit when
+  omission would be ambiguous. Use technically precise terms for states and
+  behavior instead of figurative or colloquial wording that obscures them.
 - For every factual claim about an assessed target, its initial state, or its
   result in prompts, choices, answers, or explanations, verify that the claim
   follows from stated conditions, shown code/data, or guaranteed domain behavior.
@@ -45,6 +49,10 @@
   the user explicitly requests extension-level assessment.
 - Questions MUST have a single defensible answer, or explicitly state the
   accepted answer range.
+  Prompts MUST specify the aspect being assessed. When multiple valid
+  purposes, reasons, or effects exist, ask about a specific property or
+  behavior instead of an unspecified main reason. Learners MUST NOT need
+  to infer the intended assessment angle.
 - For technical execution or appearance claims, actively seek a plausible
   counterexample that satisfies all stated conditions but makes the marked
   answer false or another answer defensible (e.g., a child with an overriding
