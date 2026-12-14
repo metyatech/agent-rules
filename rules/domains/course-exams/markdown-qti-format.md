@@ -5,24 +5,6 @@
 - When creating or editing Markdown questions, quizzes, exams, or preparation
   question sets, use the common Markdown question format below. Small quizzes,
   exams, and preparation question collections share this format.
-- Markdown question files live under `courses/<slug>/question-bank/`.
-
-  Reusable weekly quiz questions live under
-  `courses/<slug>/question-bank/quizzes/<group>/<question>.q.md`.
-
-  Reusable exam (regular, preparation, retake) questions live under
-  `courses/<slug>/question-bank/exams/<group>/<question>.q.md`.
-
-  Reusable submission questions live under
-  `courses/<slug>/question-bank/submissions/<group>/<question>.q.md`.
-
-  For quizzes and exams, each `<group>` folder is an internal
-  `course-exams` organizational unit for grouping related reusable questions.
-  The group is independent of the optional `資料.repo` and `資料.path` metadata
-  and MUST NOT be derived from them. When `資料` is present, `資料.path`
-  records the actual repository-relative path of the material and is not
-  limited to a particular file extension.
-
 - markdown-to-qti is the only supported Markdown parser/compiler for question
   Markdown.
 - The authoritative human/AI-edited sources are the question-bank Markdown
@@ -206,7 +188,8 @@ items:
 - When `資料` is present, `資料.repo` MUST use the `owner/name` form.
 - When `資料` is present, `資料.path` MUST identify the actual material
   location and MUST pass the existing safe repository-relative,
-  slash-separated path validation.
+  slash-separated path validation; it is not limited to a particular file
+  extension.
 - The question-bank `<group>` remains independent of optional `資料` metadata.
 - Quiz assessment manifests MUST reference questions under
   `question-bank/quizzes/`.
@@ -241,18 +224,11 @@ items:
 
 ## Preparation and regular exam pairing
 
-- Pair preparation and regular exam questions by manifest item order.
-  - Example: the first item in `1preparation/assessment.yaml` corresponds to the
-    first item in `2regular/assessment.yaml`.
-  - Example: the second item in `1preparation/assessment.yaml` corresponds to
-    the second item in `2regular/assessment.yaml`.
-- The paired manifest items MAY use different `id` and `ref` values, but their
-  referenced questions MUST assess the same skill.
 - Pair preparation and regular exam questions one-to-one by manifest item order;
   their item counts MUST match, and each pair MUST assess the same skill. Their
-  `## Scoring` bullet wording and criterion counts MAY differ. Each question's
-  manifest `points` array MUST independently match that question's own scoring
-  bullet count.
+  `id`, `ref`, `## Scoring` bullet wording and criterion counts MAY differ.
+  Each question's manifest `points` array MUST independently match that
+  question's own scoring bullet count.
 - When using a note such as `本試験では`, write it for the paired regular exam
   question and clearly describe what changes in that paired regular exam
   question.
