@@ -1,6 +1,11 @@
 # Skill Repository Rules
 
 - A skill MUST follow the Agent Skills open standard.
+- Before delivery, locally run `skills-ref validate <skill-directory>` for each
+  created or changed skill; fix validation errors. If the repository directory
+  differs from the skill name, validate a temporary copy named for the skill.
+  Reuse passing evidence for unchanged inputs. Do not add CI or hooks solely
+  for this check. Report unavailable validation as NOT RUN, not PASS.
 - `SKILL.md` frontmatter MUST contain only `name` and `description`.
 - `name` MUST be lowercase alphanumeric with hyphens, at most 64 characters.
 - `description` MUST explain trigger conditions.
