@@ -229,17 +229,8 @@ items:
   `id`, `ref`, `## Scoring` bullet wording and criterion counts MAY differ.
   Each question's manifest `points` array MUST independently match that
   question's own scoring bullet count.
-- When using a note such as `本試験では`, write it for the paired regular exam
-  question and clearly describe what changes in that paired regular exam
-  question.
-- Write preparation questions as surface-varied versions of the paired regular
-  exam questions when students may view preparation materials during the exam.
-  Change surface details such as values, strings, prompt text, conditions,
-  ranges, examples, or output text while keeping the same assessed skill.
 - Points live in each assessment manifest item `points` array and MAY differ
   between paired preparation and regular exam questions.
-- Put the question intent at the beginning of `## Explanation`.
-  - Example: `出題意図: ...`
 
 ## Legacy tooling
 
