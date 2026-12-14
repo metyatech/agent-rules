@@ -17,8 +17,7 @@
   in user-controlled repos.
 - Git/gh auth failures: distinguish credentials, permissions, helpers, process
   startup. Sandbox: read-only host auth check, then one approved same-operation
-  host retry with repo/safety checks or stop/report. No credential exposure
-  or approval bypass.
+  host retry with repo/safety checks or stop/report. No credential exposure.
 - Before git worktree add/move verify resolved canonical destination is an
   external sibling outside all existing Git working-tree roots; otherwise stop.
 - At completion remove owned temp worktrees, local/remote task branches and
