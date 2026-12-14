@@ -3,7 +3,7 @@
 - Prefer repo scripts; run required checks directly unless wrapping/redirection
   is necessary or requested. Preserve behavior/failures. Nonzero exits fail
   unless documented and checked in code; unknown codes fail.
-- Use available capabilities only. Missing/changed tools/config: verify MCP
+- Missing/changed tools/config: verify MCP
   access or report blocker and stop dependent work. Third-party failures:
   check latest stable when relevant, document persistent limits, use
   deterministic workarounds.
@@ -36,8 +36,8 @@
 
 ## Windows
 
-- Native PowerShell, pwsh or powershell -File; match syntax/quoting/encoding,
-  preserve failures. Console children headless. Verify final absolute targets
+- Native PowerShell, pwsh or powershell -File; preserve failures. Console
+  children headless. Verify final absolute targets
   before destructive operations. Name browser sessions where supported; close
   owned sessions. Follow command-execution skill for launch/encoding/browser
   recovery/deletion/Git prompts; if unavailable, verify procedures without
