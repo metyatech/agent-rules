@@ -10,10 +10,10 @@ mean MUST.
   sources. Procedures: compose-agentsmd/tools/tool-rules.md.
 - MECE (one obligation/module; cross-reference), atomic, imperative,
   yes/no-testable, unhedged. Map coverage; compare keep/delete/revise/merge/add;
-  minimize total rule tokens on every revision, preserving necessary
-  obligations,
-  valid-input guidance and anti-bypass/weakening safeguards. Apply
-  engineering-standards.md; add only gaps worth token/maintenance cost.
+  minimize rule tokens per revision; preserve necessary obligations, valid-input
+  guidance and anti-bypass/weakening safeguards. Apply engineering-standards.md.
+  Propose/add only rules preventing likely deviations from user intent despite
+  ordinary agent judgment and existing rules, worth token/maintenance cost.
   Verify supported paths/versions; report choice, rationale, size delta.
 - Any-workspace: `rules/global/`; selective: `rules/domains/<domain>/`.
   Encode principles, not surface examples.
