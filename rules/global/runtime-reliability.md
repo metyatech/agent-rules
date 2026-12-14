@@ -23,8 +23,8 @@
   require concrete need for automated rollback, transaction journals or recovery
   infrastructure.
 - Where continued operation warrants, implement/verify automatic recovery.
-  One-off probes may fail clearly and retry safely. Retained workflows default
-  to no human stops unless continuing risks concrete harm and no feasible
+  Retained workflows default to no human stops unless continuing risks
+  concrete harm and no feasible
   recovery; respect user-approved stops.
 
 ## Runtime verification
@@ -45,7 +45,7 @@
   when safe, not deferred to future normal use. For bug fixes, also exercise
   the path where the incident occurred. For process/resource shutdown or
   release fixes, independently verify actual termination/release, not only
-  recorded status. Clean temp resources.
+  recorded status.
 - OS-specific script generation, process launch and autostart changes: test
   actual OS/interpreter where feasible, not just text/mocks; cover applicable
   first install, migration, update and failure recovery.
