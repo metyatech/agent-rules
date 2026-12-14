@@ -17,7 +17,7 @@
 - Use ue-graph-capture first for supported Blueprint graph images; follow skill
   for current support/workflow. Never reimplement supported capture; fallback
   only for unsupported surfaces.
-- Clear dependency direction, shallow flow, intention-revealing names,
+- Clear dependency direction, shallow flow,
   centralized change points where they reduce defects/change cost. Fix root
   causes; remove obsolete code in affected scope. Don't fix defects exclusive
   to deprecated methods superseded by official default unless current
