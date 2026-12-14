@@ -76,7 +76,9 @@
   defined. Only explicit code-completion blanks may omit the part being tested
   when surrounding code establishes the full receiver. Do not add untaught
   boilerplate or rewrite valid standalone global functions.
-- Follow `markdown-qti-format.md` for preparation and regular exam pairing.
+- Preparation and regular exams MUST have the same number of questions.
+  Questions with the same question number MUST assess the same knowledge or
+  skill, even when their specific content differs.
 - Corresponding preparation, regular, and retake exam questions MUST have
   identical `## Scoring` criterion text, count, and order. Manifest item
   `points` MAY differ.
