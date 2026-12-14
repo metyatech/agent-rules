@@ -14,7 +14,7 @@ For new/major GUI designs and explicit GUI review, use `guided-gui-design`.
   persistent where needed for subsequent decisions or recovery. Do not use
   persistent explanatory prose to compensate for unclear UI or require recall
   of hidden prior-screen state.
-- Follow established control conventions; justify deviations by UX benefit
+- Justify deviations from established control conventions by UX benefit
   versus surprise cost. Justify primary-flow horizontal scrolling; place
   primary confirmation near the artifact it commits.
 - Distinguish destructive/irreversible actions and make them confirmable or
@@ -31,4 +31,3 @@ For new/major GUI designs and explicit GUI review, use `guided-gui-design`.
   the visible UI, review whole-screen screenshots at relevant viewport sizes
   (including reduced width where applicable), and check keyboard/focus.
   For isolated changes verify affected controls, flow or layout only.
-  Iterate until the primary flow is immediately understandable.
