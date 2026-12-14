@@ -76,8 +76,14 @@
   defined. Only explicit code-completion blanks may omit the part being tested
   when surrounding code establishes the full receiver. Do not add untaught
   boilerplate or rewrite valid standalone global functions.
-- When creating a preparation set for a regular exam, pair each preparation
-  question one-to-one with the regular exam question.
+- Follow `markdown-qti-format.md` for preparation and regular exam pairing.
+- When using a note such as `本試験では`, write it for the paired regular exam
+  question and clearly describe what changes in that paired regular exam
+  question.
+- Write preparation questions as surface-varied versions of the paired regular
+  exam questions when students may view preparation materials during the exam.
+  Change surface details such as values, strings, prompt text, conditions,
+  ranges, examples, or output text while keeping the same assessed skill.
 - When `## Scoring` is disclosed to examinees, each bullet MUST name one concise,
   independently gradeable achievement. It MUST NOT reveal the concrete correct
   answer by itself, such as the correct option, code, property or value,
@@ -92,11 +98,6 @@
   questions solely to standardize this rubric.
 - Put the correct answer and its reasoning in `## Explanation`, not in
   student-visible `## Scoring` bullets.
-- Preparation and paired regular exam questions MUST assess the same skill,
-  but their `## Scoring` bullet wording, criterion counts, and manifest
-  `points` MAY differ.
-- The `## Scoring` bullet list carries no inline points; points are assigned per
-  assessment in the manifest item `points` array.
 - When an exam task requires a browser-viewable completed example, provide a
   working demo with behavior equivalent to the assessed result. Treat published
   HTML, CSS, JavaScript, WebAssembly, and other client assets as inspectable;
