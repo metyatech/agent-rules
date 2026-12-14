@@ -77,6 +77,9 @@
   when surrounding code establishes the full receiver. Do not add untaught
   boilerplate or rewrite valid standalone global functions.
 - Follow `markdown-qti-format.md` for preparation and regular exam pairing.
+- Corresponding preparation, regular, and retake exam questions MUST have
+  identical `## Scoring` criterion text, count, and order. Manifest item
+  `points` MAY differ.
 - When using a note such as `本試験では`, write it for the paired regular exam
   question and clearly describe what changes in that paired regular exam
   question.
