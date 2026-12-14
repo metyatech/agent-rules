@@ -14,9 +14,9 @@ Procedures: code-quality-setup.
   before user-approved extension, max 15. Longer checks manually. Stay within
   included usage unless paid spend approved; estimate monthly cost for CI
   changes/audits from billable time, frequency, runner rates.
-- When optimizing CI, preserve verification capability and prioritize reducing
-  redundant work and execution time. Verify performance improvements with
-  measurements; do not adopt changes whose benefit is not demonstrated.
+- Scope CI to affected checks; include all potentially affected checks if
+  uncertain. Preserve verification capability/required statuses. Reduce
+  redundant work/time; require measured benefit.
 - GitHub Actions JS actions: current GitHub GA Node major; documented migration
   opt-in, remove when obsolete. Fix runtime deprecation annotations in same
   change. No deprecated runtime-major pins in workflows/action metadata/setup

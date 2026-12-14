@@ -9,16 +9,15 @@ resource-lifecycle.
   detection value and total cost, not size; expand for shared components/
   dependencies/runtime/broad workflows/uncertainty as warranted. One-off tools
   only if simpler checks cannot cost-effectively supply necessary evidence.
-- Run applicable repo/CI/branch-protection/release gates: focused investigation,
-  smallest sufficient commands, full final set. Omit unaffected/low-value
-  optional checks; report material omissions NOT RUN with reason/residual gap.
-  Never bypass gates or weaken tests/assertions. Verify silent results;
-  preserve timeouts/billing/failure propagation. Full verification requires
-  all mandatory checks passing; failed/unrun gates block.
-- Reuse sufficient evidence across checks/agents/reviews/investigations with
-  unchanged relevant inputs/dependencies/conditions. Repeat only for unmet
-  criteria, invalidated evidence, distinct material risks or mandatory gates;
-  revalidate affected claims only; stop when criteria/gates met.
+- Run applicable repo/CI/branch-protection/release gates using smallest
+  sufficient commands. Omit unaffected/low-value optional checks; report
+  material omissions NOT RUN with reason/gap. Never bypass gates or weaken
+  tests/assertions. Verify silent results; preserve timeouts/billing/failure
+  propagation. Failed/unrun mandatory gates block completion.
+- Reuse sufficient passing evidence across local/CI/release checks, agents/
+  reviews/investigations with unchanged relevant inputs/dependencies/conditions.
+  Repeat only for unmet criteria, invalidated evidence, distinct material risks
+  or mandatory gates; revalidate affected claims only; stop when satisfied.
 - Retained behavior changes (incl. executable code/config in text):
   risk-proportionate tests. Disposable probes: safe direct execution/
   independent observation. Content-only: verify affected accuracy/requirements/

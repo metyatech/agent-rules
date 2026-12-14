@@ -36,9 +36,8 @@
   independent work; complete follow-ons once prerequisites are met. Justify
   shared prerequisites by safety/correctness. Never present partial work as
   complete or switch merely because other tasks visible. User-owned publishable
-  packages:
-  normal release/publish in scope even for commit/push or fix completion,
-  unless user opts out.
+  packages: normal release/publish even for commit/push or fix completion
+  unless opted out; omit release/deploy if delivery inputs/behavior unaffected.
 - With delegates and no in-scope local work, wait for completion/material
   change; no polling without progress.
 - Failing PRs with known automated fixes: apply, reverify, commit, push.
