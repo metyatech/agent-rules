@@ -5,13 +5,6 @@
 - When creating or editing Markdown questions, quizzes, exams, or preparation
   question sets, use the common Markdown question format below. Small quizzes,
   exams, and preparation question collections share this format.
-- markdown-to-qti is the only supported Markdown parser/compiler for question
-  Markdown.
-- The authoritative human/AI-edited sources are the question-bank Markdown
-  question files plus the assessment manifest. The shared intermediate
-  representation is the generated QTI package.
-- Track publish workflows should treat the QTI package as the source artifact
-  when publishing support is available.
 
 ```md
 ---
@@ -165,24 +158,8 @@ items:
     ref: ../../../../question-bank/exams/variables-comments-assignment/debug-error-regular.q.md
 ```
 
-## Question-bank layout
+## Source material metadata
 
-- `courses/<slug>/question-bank/` is the course question bank.
-- Reusable weekly quiz questions live under
-  `courses/<slug>/question-bank/quizzes/<group>/<question>.q.md`.
-- Reusable exam (regular, preparation, retake) questions live under
-  `courses/<slug>/question-bank/exams/<group>/<question>.q.md`.
-- Reusable submission questions live under
-  `courses/<slug>/question-bank/submissions/<group>/<question>.q.md`.
-- A one-level `<group>` folder MUST be present. The group is an internal
-  `course-exams` organizational unit and is independent of `資料.repo` and
-  `資料.path`; it MUST NOT be derived from or matched against `資料.path`.
-- `.q.md` files MUST live directly under
-  `courses/<slug>/question-bank/quizzes/<group>/`,
-  `courses/<slug>/question-bank/exams/<group>/`, or
-  `courses/<slug>/question-bank/submissions/<group>/` — no nested
-  subdirectories under a `<group>` folder, no flat `<question>.q.md` directly
-  under a kind directory, no `imported/` or other intermediate directories.
 - `資料` MAY be omitted. When present, it MUST contain exactly `repo` and
   `path`.
 - When `資料` is present, `資料.repo` MUST use the `owner/name` form.
@@ -190,17 +167,6 @@ items:
   location and MUST pass the existing safe repository-relative,
   slash-separated path validation; it is not limited to a particular file
   extension.
-- The question-bank `<group>` remains independent of optional `資料` metadata.
-- Quiz assessment manifests MUST reference questions under
-  `question-bank/quizzes/`.
-- Exam assessment manifests MUST reference questions under
-  `question-bank/exams/`.
-- Submission assessment manifests MUST reference questions under
-  `question-bank/submissions/`.
-- Validation MUST refuse cross-kind refs: quizzes may reference only
-  `question-bank/quizzes/`, exams only `question-bank/exams/`, and submissions
-  only `question-bank/submissions/`.
-- Assessment-directory contents are defined in `repository-structure.md`.
 
 ## Assessment-kind requirements
 
@@ -221,23 +187,6 @@ items:
   `## Explanation`; when present, it MUST be non-empty.
 - Submission questions MUST NOT contain `## Scoring`, and submission manifest
   items MUST NOT contain `points`.
-
-## Preparation and regular exam pairing
-
-- Pair preparation and regular exam questions one-to-one by manifest item order;
-  their item counts MUST match, and each pair MUST assess the same skill. Their
-  `id`, `ref`, `## Scoring` bullet wording and criterion counts MAY differ.
-  Each question's manifest `points` array MUST independently match that
-  question's own scoring bullet count.
-- Points live in each assessment manifest item `points` array and MAY differ
-  between paired preparation and regular exam questions.
-
-## Legacy tooling
-
-- `convert-exam-md-to-html` is legacy/deprecated. Do not use it for new
-  Markdown question compilation, validation, preview, or publication flows.
-- Migrate existing workflows toward `markdown-to-qti` output and QTI packages
-  instead of HTML generated from exam Markdown.
 
 ## Backward compatibility
 
