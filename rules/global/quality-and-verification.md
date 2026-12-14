@@ -6,9 +6,8 @@ resource-lifecycle.
 - Before changes define binary acceptance criteria and independent oracle;
   state outcomes. Prefer sufficient direct evidence to plans/harnesses. Select
   normal/boundary/failure/integration/E2E/repo-wide checks by contract, risk,
-  detection value and total cost, not size; expand for shared components/
-  dependencies/runtime/broad workflows/uncertainty as warranted. One-off tools
-  only if simpler checks cannot cost-effectively supply necessary evidence.
+  detection value and total cost; expand for shared components/
+  dependencies/runtime/broad workflows/uncertainty as warranted.
 - Run applicable repo/CI/branch-protection/release gates using smallest
   sufficient commands. Omit unaffected/low-value optional checks; report
   material omissions NOT RUN with reason/gap. Never bypass gates or weaken
@@ -56,6 +55,6 @@ resource-lifecycle.
   never repeat completed user/agent actions. On user direction take safe
   interim measures without awaiting permanent fixes.
 - Strengthen earliest deterministic gates when recurrence risk warrants; report
-  scope/residual risk; never claim bug-free. Parser/converter/scorer/generator
+  scope/residual risk. Parser/converter/scorer/generator
   fixes: assess affected persisted outputs, compare source/generated artifacts
   as warranted, identify unverified portions, decide repair/regeneration.
