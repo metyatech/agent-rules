@@ -12,8 +12,7 @@
   approval. Verify applied against approved text.
 - Developer docs/comments, commit messages, PR descriptions and rule modules:
   English.
-- Product README: purpose and applicable user setup/usage; no irrelevant
-  boilerplate. Assess doc impact; update all affected docs with behavior in
+- No irrelevant README boilerplate. Update all affected docs with behavior in
   same change set; omit no-op notes. Docs/code conflict: follow code
   conventions,
   report each inconsistency.
