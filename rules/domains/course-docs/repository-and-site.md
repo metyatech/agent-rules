@@ -68,10 +68,8 @@
 
 ## Course structure and navigation
 
-- A Page is a display/distribution unit, not a pedagogical Learning Unit.
-  Learning Event order is the source for actual course material progression; do
-  not treat a page, Nextra navigation entry, or file path as a Learning Unit or
-  substitute it for Event order.
+- Do not treat a page, Nextra navigation entry, or file path as a Learning
+  Unit or substitute it for Event order.
 - Course Docs MAY use Nextra navigation order where it represents material
   progression. If navigation order is incomplete, progression may be uncertain;
   a path-based fallback MUST NOT be described as lesson order.
