@@ -4,9 +4,8 @@
 
 - Every published artifact MUST include a LICENSE file with
   `metyatech` as the copyright holder.
-- Exclude non-deliverable build/test outputs and local config. Verify documented
-  clean installation/use for installable artifacts; verify other deliverables
-  against their delivery contract.
+- Exclude non-deliverable build/test outputs and local config.
+  Verify published artifacts against their delivery contract.
 - For versioned releases, document the versioning policy and breaking changes;
   align the release version with its Git tag.
 
