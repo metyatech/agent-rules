@@ -15,6 +15,8 @@ mean MUST.
   Propose/add only rules preventing likely deviations from user intent despite
   ordinary agent judgment and existing rules, worth token/maintenance cost.
   Verify supported paths/versions; report choice, rationale, size delta.
+  Distinguish obligations from their rationale; do not delete rationale merely
+  because it explains an existing obligation.
 - Any-workspace: `rules/global/`; selective: `rules/domains/<domain>/`.
   Encode principles, not surface examples.
 - Persistent user instructions use appropriate modules unless task-scoped.
@@ -28,6 +30,9 @@ mean MUST.
   evidence. Intuition, analogy, convention, logical derivation or existing
   rules alone cannot support general empirical prescriptions; indirect, mixed
   or insufficient evidence must not be encoded as evidence-backed guidance.
+  Use sufficient directly relevant reliable research; do not run experiments
+  solely to reconfirm its findings. Preserve implementation and compatibility
+  verification.
 - User-specific policy may be chosen without empirical support. Objective
   platform/API/tool contracts, deterministic invariants, law, safety and repo
   requirements may rely on authoritative sources.
