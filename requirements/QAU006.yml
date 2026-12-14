@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.6
+links: []
+module: domains/education/question-authoring.md
+normative: false
+rationale: null
+ref: ''
+references:
+- path: rules/domains/education/question-authoring.md
+  type: file
+reviewed: ELlSfM4HIfBD-QhRwGbYVG6k49tlEZkUnLwqSjW5fpc=
+text: |
+  - Apply formative feedback principles: explanations should help learners repair
+    misconceptions at their current level, not merely reveal the answer.

@@ -1,0 +1,20 @@
+active: true
+derived: false
+header: ''
+level: 1.28
+links: []
+module: domains/education/question-authoring.md
+normative: false
+rationale: null
+ref: ''
+references:
+- path: rules/domains/education/question-authoring.md
+  type: file
+reviewed: jQyFexk0Em60kcxuFqUoE5xihdoMPPly80Be_Oi3a0U=
+text: |
+  - For hands-on or creation tasks involving multiple steps,
+    order the steps so learners can implement a small part,
+    run or preview it, and confirm its behavior before
+    proceeding whenever practical. Prepare the starter
+    accordingly so later steps are not required to verify
+    earlier ones.

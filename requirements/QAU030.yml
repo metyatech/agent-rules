@@ -1,0 +1,19 @@
+active: true
+derived: false
+header: ''
+level: '1.30'
+links: []
+module: domains/education/question-authoring.md
+normative: false
+rationale: null
+ref: ''
+references:
+- path: rules/domains/education/question-authoring.md
+  type: file
+reviewed: C51ZmgD9d7Lw-Rv8BB7xVoOrolcwim1Wu52uRbsSAmY=
+text: |
+  - Keep scoring criteria few, independently assessable,
+    and focused on meaningful achievements. Avoid
+    unnecessary implementation constraints, excessive
+    precision, and distinctions that do not materially
+    affect the intended learning outcome.

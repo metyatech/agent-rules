@@ -1,0 +1,21 @@
+active: true
+derived: false
+header: ''
+level: 1.29
+links: []
+module: domains/education/question-authoring.md
+normative: true
+rationale: null
+ref: ''
+references:
+- path: rules/domains/education/question-authoring.md
+  type: file
+reviewed: HsbVlJnkvxmXlXKrmf08UZXm6IQlEz-z58g_0-SeeMQ=
+text: |
+  - When a starter is provided, assume learners have only
+    the starter and the question text. Clearly identify the
+    relevant files or assets and their locations, what is
+    already implemented, what learners must create or
+    modify, any required connections between provided
+    components, and the expected observable behavior.
+    Verify that these descriptions match the actual starter.

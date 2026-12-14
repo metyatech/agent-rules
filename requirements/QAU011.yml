@@ -1,0 +1,20 @@
+active: true
+derived: false
+header: ''
+level: 1.11
+links: []
+module: domains/education/question-authoring.md
+normative: true
+rationale: null
+ref: ''
+references:
+- path: rules/domains/education/question-authoring.md
+  type: file
+reviewed: dYcUpvPmRy63j0xiO5Blgz9XVxUspXA0oI7xJpAwr5o=
+text: |
+  - For every factual claim about an assessed target, its initial state, or its
+    result in prompts, choices, answers, or explanations, verify that the claim
+    follows from stated conditions, shown code/data, or guaranteed domain behavior.
+    A name is not evidence of runtime identity: a variable named `heading` does
+    not establish an `h1` element. Do not silently import facts from the teaching
+    example.

@@ -1,0 +1,20 @@
+active: true
+derived: false
+header: ''
+level: 1.16
+links: []
+module: domains/education/question-authoring.md
+normative: true
+rationale: null
+ref: ''
+references:
+- path: rules/domains/education/question-authoring.md
+  type: file
+reviewed: e5olK7QVUl-ERBgoJrzoyLDwkqhA32vODWb8acplook=
+text: |
+  - Questions MUST have a single defensible answer, or explicitly state the
+    accepted answer range.
+    Prompts MUST specify the aspect being assessed. When multiple valid
+    purposes, reasons, or effects exist, ask about a specific property or
+    behavior instead of an unspecified main reason. Learners MUST NOT need
+    to infer the intended assessment angle.

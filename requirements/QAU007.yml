@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.7
+links: []
+module: domains/education/question-authoring.md
+normative: true
+rationale: null
+ref: ''
+references:
+- path: rules/domains/education/question-authoring.md
+  type: file
+reviewed: qeJMP4D8EvSKIVWbm9z-ebzIAS26x4t-XaLd3z7cEt0=
+text: |
+  - Educational questions MUST align with the intended learning target, learner
+    level, and already-taught scope.

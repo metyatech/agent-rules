@@ -1,0 +1,21 @@
+active: true
+derived: false
+header: ''
+level: 1.14
+links: []
+module: domains/education/question-authoring.md
+normative: true
+rationale: null
+ref: ''
+references:
+- path: rules/domains/education/question-authoring.md
+  type: file
+reviewed: IiN6TsuwsEUa2WTT25ZvRJVRZ5iDDO0qy9i3sqFTwuI=
+text: |
+  - Unless an identifier or value is itself an intended learning target,
+    questions MUST NOT make recall of incidental source-specific names or values
+    part of the answer. This includes work titles, scenarios, characters,
+    Blueprint names, class names, function names, variable names, level names,
+    file names, message strings, instructor-assigned labels, example-specific
+    constants, placements, and outputs. Replace them with generic role-based
+    wording while preserving the taught technical distinction.

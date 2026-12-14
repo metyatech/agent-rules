@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: 1.26
+links: []
+module: domains/education/question-authoring.md
+normative: true
+rationale: null
+ref: ''
+references:
+- path: rules/domains/education/question-authoring.md
+  type: file
+reviewed: Xdn5mKKFnIgTeiOb0afyAmtNe1mZ99QTlMh0m0AE_ME=
+text: |
+  - When authoring a short question set, order items from lower intrinsic load to
+    higher intrinsic load and cover multiple important taught targets rather than
+    repeating one surface pattern.

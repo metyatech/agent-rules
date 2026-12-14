@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: 1.21
+links: []
+module: domains/education/question-authoring.md
+normative: true
+rationale: null
+ref: ''
+references:
+- path: rules/domains/education/question-authoring.md
+  type: file
+reviewed: CKxKXfN9StiaK79WeMIYjhof4Ag1oHc0v6am99IQ92A=
+text: |
+  - For technical workflow questions, multiple-choice distractors SHOULD remain
+    within the same tool, editor, panel, node family, command family, or
+    operation category as the correct answer.

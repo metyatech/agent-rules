@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.8
+links: []
+module: domains/education/question-authoring.md
+normative: true
+rationale: null
+ref: ''
+references:
+- path: rules/domains/education/question-authoring.md
+  type: file
+reviewed: UTkR-Rwj2KPvi434B5Zmi9N2nTgC9xeBVoN9pwXMhSM=
+text: |
+  - Each question MUST focus on one concept, skill, judgment, or misconception.

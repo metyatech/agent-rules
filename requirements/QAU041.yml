@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.41
+links: []
+module: domains/education/question-authoring.md
+normative: false
+rationale: null
+ref: ''
+references:
+- path: rationale/domains/education/question-authoring.md
+  type: file
+reviewed: hr2EnpZasrd4KZs1gbwQEm0X7HtDbmPIv2nGU0AZ1n0=
+text: |
+  ### Relationships

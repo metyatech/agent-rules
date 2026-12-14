@@ -1,0 +1,9 @@
+settings:
+  digits: 3
+  itemformat: yaml
+  prefix: QAU
+  sep: ''
+attributes:
+  reviewed:
+    - module
+    - rationale

@@ -1,0 +1,18 @@
+active: true
+derived: false
+header: ''
+level: 1.42
+links: []
+module: domains/education/question-authoring.md
+normative: false
+rationale: null
+ref: ''
+references:
+- path: rationale/domains/education/question-authoring.md
+  type: file
+reviewed: oy5M8LFEDsXQXRu7ptMQ5Q6pL1rBpeLqxfJsxS05sRc=
+text: |
+  The requirements support the independence in thinking and learning defined in
+  [course-purpose.md](../../../rules/domains/education/course-purpose.md).
+  They also complement the existing scientific-foundations guidance in the
+  question-authoring rule module.

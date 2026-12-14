@@ -1,0 +1,18 @@
+active: true
+derived: false
+header: ''
+level: 1.15
+links: []
+module: domains/education/question-authoring.md
+normative: true
+rationale: null
+ref: ''
+references:
+- path: rules/domains/education/question-authoring.md
+  type: file
+reviewed: EPs1tKGk4xDqJAMMZdod5pSeZowdHMxt37ZntAKaHao=
+text: |
+  - Questions, prompts, options, answers, scoring criteria, and explanations MUST
+    NOT introduce, require, or casually reference untaught concepts, features,
+    parameters, APIs, syntax, techniques, tools, or extension-only content unless
+    the user explicitly requests extension-level assessment.

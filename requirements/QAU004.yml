@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: 1.4
+links: []
+module: domains/education/question-authoring.md
+normative: false
+rationale: null
+ref: ''
+references:
+- path: rules/domains/education/question-authoring.md
+  type: file
+reviewed: xUhUCQHPKIz3OBgn_b28SW5ZV-yyx_Minb17ARfE9tg=
+text: |
+  - Apply retrieval practice and the testing effect: questions should require
+    learners to recall, explain, or apply taught knowledge, not merely recognize
+    classroom events.

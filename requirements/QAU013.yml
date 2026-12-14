@@ -1,0 +1,20 @@
+active: true
+derived: false
+header: ''
+level: 1.13
+links: []
+module: domains/education/question-authoring.md
+normative: true
+rationale: null
+ref: ''
+references:
+- path: rules/domains/education/question-authoring.md
+  type: file
+reviewed: uFNKHf5GZEcMkCZr61WSbBmYzaoPylrqW82CXOLt3Gc=
+text: |
+  - Educational questions MUST NOT assess content or context specific to a
+    particular teaching material, example, exercise, project, story, or classroom
+    activity. Use source materials only to establish the taught scope and
+    evidence. Rewrite assessment targets as self-contained, transferable
+    concepts, features, roles, procedures, judgments, debugging cues, or
+    misconceptions that remain valid outside the original teaching artifact.

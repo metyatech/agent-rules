@@ -1,0 +1,19 @@
+active: true
+derived: false
+header: ''
+level: 1.37
+links: []
+module: domains/education/question-authoring.md
+normative: false
+rationale: null
+ref: ''
+references:
+- path: rationale/domains/education/question-authoring.md
+  type: file
+reviewed: tPyXRCzY5xqzxKQaWcsabyMU8suXAuheyXg4Czwkkn8=
+text: |
+  | Feedback form | Effect size |
+  | --- | ---: |
+  | Elaborated feedback | 0.49 |
+  | Correct answer | 0.32 |
+  | Correctness only | 0.05 |

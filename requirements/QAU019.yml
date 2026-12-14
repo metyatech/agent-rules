@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.19
+links: []
+module: domains/education/question-authoring.md
+normative: true
+rationale: null
+ref: ''
+references:
+- path: rules/domains/education/question-authoring.md
+  type: file
+reviewed: DImon1-K0Xd5vg62gAf0Im-v_pXJYdSnolMOalfgyT0=
+text: |
+  - Each multiple-choice distractor MUST differ from the correct answer by one
+    meaningful concept, target, condition, order, or effect.

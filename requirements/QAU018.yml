@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.18
+links: []
+module: domains/education/question-authoring.md
+normative: true
+rationale: null
+ref: ''
+references:
+- path: rules/domains/education/question-authoring.md
+  type: file
+reviewed: GbVLUbwovxSq99VEZYkkRA4DVURBjUZH5JJEvG0sYdU=
+text: |
+  - Multiple-choice distractors MUST be plausible, close to the correct answer,
+    and based on likely misconceptions or mistakes.

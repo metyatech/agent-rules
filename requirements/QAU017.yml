@@ -1,0 +1,20 @@
+active: true
+derived: false
+header: ''
+level: 1.17
+links: []
+module: domains/education/question-authoring.md
+normative: true
+rationale: null
+ref: ''
+references:
+- path: rules/domains/education/question-authoring.md
+  type: file
+reviewed: cJUxIJwHQwdUGurUEzz7FYo8Ai624lHJpPN2d0RuCnM=
+text: |
+  - For technical execution or appearance claims, actively seek a plausible
+    counterexample that satisfies all stated conditions but makes the marked
+    answer false or another answer defensible (e.g., a child with an overriding
+    text color can defeat an inherited color animation on its parent). If one
+    exists, state the missing decisive condition or narrow the claim; do not
+    mechanically demand full code or add irrelevant details.
