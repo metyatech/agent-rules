@@ -5,12 +5,12 @@ level: 1.24
 links: []
 module: domains/education/question-authoring.md
 normative: true
-rationale: null
+rationale: QAU031
 ref: ''
 references:
 - path: rules/domains/education/question-authoring.md
   type: file
-reviewed: u6toUMA25gDOUw46kk6DyYAlvpGNz76c_1CpqBsgmiY=
+reviewed: 1EWGgBjscEUungdvwf4koR7Wnjiw6qzaSfO8Nttr8LE=
 text: |
   - Explanations MUST state the reasoning, concept, procedure, or misconception
     behind the answer.

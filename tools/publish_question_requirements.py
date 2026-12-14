@@ -104,6 +104,7 @@ def _validate_items(root: Path, document, selected_module: PurePosixPath):
     module_spellings = {}
     levels = set()
     sources = {}
+    modules = {}
     for item in items:
         uid = str(item.uid)
         if uid in by_uid:
@@ -115,6 +116,7 @@ def _validate_items(root: Path, document, selected_module: PurePosixPath):
             raise ProjectionError(f"unsupported custom attributes on {uid}: {sorted(unexpected)}")
 
         module = _module_path(item.get("module"))
+        modules[uid] = module
         folded = module.as_posix().casefold()
         prior = module_spellings.setdefault(folded, module.as_posix())
         if prior != module.as_posix():
@@ -126,23 +128,45 @@ def _validate_items(root: Path, document, selected_module: PurePosixPath):
         levels.add(level)
 
         source = _item_source(item)
-        if source.parts[0] not in {"rules", "rationale"}:
-            raise ProjectionError(f"source reference on {uid} must resolve under rules/ or rationale/")
-        _path_under(root, source, name=f"source reference on {uid}")
+        expected_rule = PurePosixPath("rules", *module.parts)
+        expected_rationale = PurePosixPath("rationale", *module.parts)
+        if source not in {expected_rule, expected_rationale}:
+            raise ProjectionError(
+                f"source reference on {uid} must be exactly {expected_rule} or {expected_rationale}"
+            )
+        source_path = _path_under(root, source, name=f"source reference on {uid}")
+        if not source_path.is_file():
+            raise ProjectionError(f"source reference on {uid} is not an existing regular file: {source}")
+        if source == expected_rationale and item.normative:
+            raise ProjectionError(f"rationale source item {uid} must be non-normative")
         sources[uid] = source
 
     for item in items:
+        uid = str(item.uid)
         rationale = item.get("rationale")
+        module = modules[uid]
+        expected_rule = PurePosixPath("rules", *module.parts)
+        expected_rationale = PurePosixPath("rationale", *module.parts)
+        source = sources[uid]
+        if source == expected_rationale and rationale is not None:
+            raise ProjectionError(f"rationale source item {uid} cannot point to another rationale item")
         if rationale is None:
             continue
+        if source != expected_rule:
+            raise ProjectionError(f"only a rule-source item may have a rationale reference: {uid}")
         if not isinstance(rationale, str) or rationale not in by_uid:
             raise ProjectionError(f"rationale on {item.uid} must reference a stable Doorstop UID")
         target = by_uid[rationale]
-        if target.get("module") != item.get("module"):
+        if modules[rationale] != module:
             raise ProjectionError(f"rationale reference on {item.uid} points to a different module")
-        expected = PurePosixPath("rationale", *_module_path(item.get("module")).parts)
-        if sources[rationale] != expected:
+        if sources[rationale] != expected_rationale:
             raise ProjectionError(f"rationale reference on {item.uid} does not point to its rationale source")
+        if not target.active:
+            raise ProjectionError(f"rationale target {rationale} must be active")
+        if target.normative:
+            raise ProjectionError(f"rationale target {rationale} must be non-normative")
+        if not str(target.text).strip():
+            raise ProjectionError(f"rationale target {rationale} must have nonempty text")
 
     rule_source = PurePosixPath("rules", *selected_module.parts)
     rationale_source = PurePosixPath("rationale", *selected_module.parts)
@@ -171,7 +195,7 @@ def _separator(previous, current) -> str:
     return "\n\n"
 
 
-def _render(all_items, active_items, final_newlines: int) -> bytes:
+def _render(all_items, active_items) -> bytes:
     ordered_all = sorted(all_items, key=lambda item: item.level)
     ordered_active = sorted(active_items, key=lambda item: item.level)
     positions = {str(item.uid): index for index, item in enumerate(ordered_all)}
@@ -192,7 +216,7 @@ def _render(all_items, active_items, final_newlines: int) -> bytes:
         output += body
         previous = item
 
-    return (output + "\n" * final_newlines).encode("utf-8")
+    return (output + "\n").encode("utf-8")
 
 
 def _target_path(output_root: Path, module: PurePosixPath) -> Path:
@@ -229,11 +253,7 @@ def project(root: Path, module_value: str, output_dir: Path, check: bool) -> boo
 
     document = _build_document(root)
     all_items, active_items = _validate_items(root, document, module)
-    source = PurePosixPath("rules", *module.parts)
-    source_file = _path_under(root, source, name="source module")
-    source_bytes = _canonical_lf(source_file.read_bytes())
-    final_newlines = len(source_bytes) - len(source_bytes.rstrip(b"\n"))
-    generated = _render(all_items, active_items, final_newlines)
+    generated = _render(all_items, active_items)
 
     if check:
         if not output_root.exists():
