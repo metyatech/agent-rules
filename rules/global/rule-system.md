@@ -3,20 +3,20 @@
 RFC 2119 / RFC 8174 keywords carry RFC meanings; omitted compliance keywords
 mean MUST.
 
-- Never edit generated AGENTS.md or CLAUDE.md directly.
+- Edit canonical sources, never generated rule/rationale views, AGENTS.md or CLAUDE.md.
 - Consumers use current agent-ruleset.json schema, complete ordered sources
   and required profile; source-side agent-profiles.json selects domains.
 - Reusable rules in appropriate shared sources, truly private rules in private
   sources. Procedures: compose-agentsmd/tools/tool-rules.md.
-- MECE (one obligation/module; cross-reference), atomic, imperative,
-  yes/no-testable, unhedged. Map coverage; compare keep/delete/revise/merge/add;
-  minimize rule tokens per revision; preserve necessary obligations, valid-input
-  guidance and anti-bypass/weakening safeguards. Apply engineering-standards.md.
-  Propose/add only rules preventing likely deviations from user intent despite
-  ordinary agent judgment and existing rules, worth token/maintenance cost.
-  Verify supported paths/versions; report choice, rationale, size delta.
-  Distinguish obligations from their rationale; do not delete rationale merely
-  because it explains an existing obligation.
+- MECE: one canonical location per obligation; cross-reference. Atomic,
+  imperative, yes/no-testable, unhedged. Map coverage; compare keep/delete/
+  revise/merge/add; minimize rule tokens per revision; preserve necessary
+  obligations, valid-input guidance and anti-bypass/weakening safeguards.
+  Apply engineering-standards.md. Propose/add only rules preventing likely
+  deviations from user intent despite ordinary agent judgment and existing
+  rules, worth token/maintenance cost. Verify supported paths/versions;
+  report choice, rationale, size delta. Record rationale separately for
+  new/revised rules; retain existing rationale while applicable.
 - Any-workspace: `rules/global/`; selective: `rules/domains/<domain>/`.
   Encode principles, not surface examples.
 - Persistent user instructions use appropriate modules unless task-scoped.

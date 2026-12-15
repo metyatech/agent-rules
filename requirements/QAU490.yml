@@ -5,16 +5,16 @@ level: '1.490'
 links: []
 module: rules/global/rule-system.md
 normative: true
-rationale: null
+rationale: QAU527
 ref: ''
-reviewed: UocN5dePTv4wtz0Z2R7LLU2eKLTtHxj4fCiJHh0OYJ8=
+reviewed: nLA7mdO83ZXGXF7SwQycB-ICqjvfN-uEgzb3rmYtKw4=
 text: |
-  - MECE (one obligation/module; cross-reference), atomic, imperative,
-    yes/no-testable, unhedged. Map coverage; compare keep/delete/revise/merge/add;
-    minimize rule tokens per revision; preserve necessary obligations, valid-input
-    guidance and anti-bypass/weakening safeguards. Apply engineering-standards.md.
-    Propose/add only rules preventing likely deviations from user intent despite
-    ordinary agent judgment and existing rules, worth token/maintenance cost.
-    Verify supported paths/versions; report choice, rationale, size delta.
-    Distinguish obligations from their rationale; do not delete rationale merely
-    because it explains an existing obligation.
+  - MECE: one canonical location per obligation; cross-reference. Atomic,
+    imperative, yes/no-testable, unhedged. Map coverage; compare keep/delete/
+    revise/merge/add; minimize rule tokens per revision; preserve necessary
+    obligations, valid-input guidance and anti-bypass/weakening safeguards.
+    Apply engineering-standards.md. Propose/add only rules preventing likely
+    deviations from user intent despite ordinary agent judgment and existing
+    rules, worth token/maintenance cost. Verify supported paths/versions;
+    report choice, rationale, size delta. Record rationale separately for
+    new/revised rules; retain existing rationale while applicable.

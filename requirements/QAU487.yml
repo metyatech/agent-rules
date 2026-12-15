@@ -5,8 +5,8 @@ level: 1.487
 links: []
 module: rules/global/rule-system.md
 normative: true
-rationale: null
+rationale: QAU527
 ref: ''
-reviewed: 3UPYVEBFFesQ8sp1U2CUFEoutq5liSxav9yGyewP1FI=
+reviewed: XODbjkVP7h0NU-IwFbxtFJazvOmSrL5eRT6tNTjPYLU=
 text: |
-  - Never edit generated AGENTS.md or CLAUDE.md directly.
+  - Edit canonical sources, never generated rule/rationale views, AGENTS.md or CLAUDE.md.
