@@ -59,6 +59,13 @@ ruleset, the effective global token budget and read-only measurement, Markdown
 lint (`markdownlint-cli@0.49.1`), and generated instruction freshness
 (`compose-agentsmd check`).
 
+CI runs this full verifier in the required pinned `compose-agentsmd` job. The
+main-branch compatibility job runs the same Node and generated-freshness checks
+with `-ComposeCompatibilityOnly`; Markdown lint remains in the pinned job. Both
+jobs cache npm downloads using the checked-out composer lockfile, while `npm
+ci` still installs dependencies on every run. Local verification defaults to
+the full check sequence.
+
 ## Question and exam Markdown
 
 Question, quiz, exam, and preparation-set authoring rules live in

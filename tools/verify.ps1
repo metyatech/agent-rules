@@ -1,3 +1,7 @@
+param(
+    [switch]$ComposeCompatibilityOnly
+)
+
 $ErrorActionPreference = 'Stop'
 
 Write-Host 'Running Node regression tests.'
@@ -9,15 +13,17 @@ if ($LASTEXITCODE -ne 0) {
     exit $LASTEXITCODE
 }
 
-Write-Host 'Running pinned Markdown lint.'
-npx --yes markdownlint-cli@0.49.1 `
-    'rules/**/*.md' `
-    README.md `
-    --ignore node_modules
+if (-not $ComposeCompatibilityOnly) {
+    Write-Host 'Running pinned Markdown lint.'
+    npx --yes markdownlint-cli@0.49.1 `
+        'rules/**/*.md' `
+        README.md `
+        --ignore node_modules
 
-if ($LASTEXITCODE -ne 0) {
-    Write-Host "Markdown lint failed with exit code $LASTEXITCODE."
-    exit $LASTEXITCODE
+    if ($LASTEXITCODE -ne 0) {
+        Write-Host "Markdown lint failed with exit code $LASTEXITCODE."
+        exit $LASTEXITCODE
+    }
 }
 
 Write-Host 'Checking generated instruction freshness.'
