@@ -124,6 +124,10 @@ def _validate_items(document, items=None):
             raise ProjectionError(f"unsupported custom attributes on {uid}: {sorted(unexpected)}")
 
         module = _module_for(item)
+        if module not in MANAGED_MODULES:
+            raise ProjectionError(
+                f"{uid} uses unsupported module path: {module.as_posix()}"
+            )
         modules[uid] = module
         spelling = module.as_posix()
         folded = spelling.casefold()

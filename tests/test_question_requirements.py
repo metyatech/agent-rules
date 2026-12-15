@@ -463,7 +463,26 @@ class QuestionRequirementsTests(unittest.TestCase):
                 item = self.item("QAU001")
                 self.save_item(item, module=RULE_SOURCE)
 
-    def test_link_and_collision_paths_are_rejected(self) -> None:
+    def test_unsupported_module_path_fails_before_any_output_write(self) -> None:
+        self.clear_outputs()
+        try:
+            item = self.item("QAU001")
+            self.save_item(item, module="rules/domains/education/other.md")
+
+            with self.assertRaisesRegex(
+                projection.ProjectionError,
+                r"QAU001.*rules/domains/education/other\.md",
+            ):
+                projection.project(self.root)
+
+            self.assertFalse((self.root / RULE_SOURCE).exists())
+            self.assertFalse((self.root / RATIONALE_SOURCE).exists())
+            self.assertFalse((self.root / MANIFEST).exists())
+        finally:
+            item = self.item("QAU001")
+            self.save_item(item, module=RULE_SOURCE)
+
+    def test_link_and_unsupported_module_paths_are_rejected(self) -> None:
         self.clear_outputs()
         with mock.patch.object(
             projection,
@@ -496,7 +515,7 @@ class QuestionRequirementsTests(unittest.TestCase):
 
         item = self.item("QAU002")
         self.save_item(item, module="rules/domains/Education/question-authoring.md")
-        with self.assertRaisesRegex(projection.ProjectionError, "collision"):
+        with self.assertRaisesRegex(projection.ProjectionError, "unsupported module path"):
             projection.project(self.root)
         self.assertFalse((self.root / MANIFEST).exists())
 
@@ -524,6 +543,7 @@ class QuestionRequirementsTests(unittest.TestCase):
         cases = (
             ("QAU024", "rationale", "MISSING031", "stable Doorstop UID"),
             ("QAU024", "rationale", "QAU024", "must target rationale/"),
+            ("QAU024", "rationale", "QAU002", "must target rationale/"),
         )
         for uid, attribute, value, message in cases:
             with self.subTest(uid=uid, value=value):
@@ -539,7 +559,6 @@ class QuestionRequirementsTests(unittest.TestCase):
             ("active", False, "must be active"),
             ("normative", True, "must be non-normative"),
             ("text", "", ""),
-            ("module", "rationale/domains/education/other.md", "must target rationale/"),
             ("rationale", "QAU024", "cannot point to another rationale item"),
         )
         for attribute, value, message in target_checks:
