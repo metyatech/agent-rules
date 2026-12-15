@@ -4,7 +4,7 @@ header: ''
 level: 1.445
 links: []
 module: rules/global/posture-and-delivery.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: mmbP5jOEZ6h0uaxzB4-z2poZikN-X-Buczy5BbPs2iM=

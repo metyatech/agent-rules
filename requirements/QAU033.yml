@@ -4,7 +4,7 @@ header: ''
 level: 1.33
 links: []
 module: rules/domains/agent-runner/operations.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: KRvdthA4tTONyE7vAbIqARDM8zPTqDTuHhQ4Fx9spE8=

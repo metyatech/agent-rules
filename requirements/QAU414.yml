@@ -4,7 +4,7 @@ header: ''
 level: 1.414
 links: []
 module: rules/global/engineering-standards.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: rIwm2atNgCyat7wkMySEqS0XrWL4sVpXf_tymXjduhg=

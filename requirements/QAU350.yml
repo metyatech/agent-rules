@@ -4,7 +4,7 @@ header: ''
 level: '1.350'
 links: []
 module: rules/domains/web/web-ui-and-testing.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: JDARy5wITE7CRbw7BBuKiEvV6SJTws-HG6YiKsUPtYw=

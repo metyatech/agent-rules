@@ -241,6 +241,34 @@ class RuleProjectionTests(unittest.TestCase):
         strict = self.run_cli("-e", "-F")
         self.assertEqual(strict.returncode, 0, strict.stdout + strict.stderr)
 
+    def test_normative_status_distinguishes_rules_from_context_and_examples(self) -> None:
+        module = "rules/domains/demo/normative-status.md"
+        self.add_item(
+            4,
+            module,
+            "- Restart the service after changing its configuration.",
+            normative=True,
+        )
+        self.add_item(5, module, "# Example heading", normative=False)
+        self.add_item(
+            6,
+            module,
+            "Example command:\n\n```sh\nservice restart\n```",
+            normative=False,
+        )
+        self.add_item(
+            7,
+            module,
+            "This note explains why the service has a restart command.",
+            normative=False,
+        )
+
+        self.assertTrue(self.item("QAU004").normative)
+        self.assertFalse(self.item("QAU005").normative)
+        self.assertFalse(self.item("QAU006").normative)
+        self.assertFalse(self.item("QAU007").normative)
+        self.assertFalse(self.item("QAU002").normative)
+
     def test_new_module_and_missing_views_recover_from_items(self) -> None:
         new_module = "rules/domains/demo/new-module.md"
         text = (

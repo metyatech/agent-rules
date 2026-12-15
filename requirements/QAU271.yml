@@ -4,7 +4,7 @@ header: ''
 level: 1.271
 links: []
 module: rules/domains/python/repository.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: i4c2A0Ouy6sp_SqMxFO9ZR0pbzZ8vO-mLqziSdMZczw=

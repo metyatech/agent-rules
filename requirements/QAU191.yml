@@ -4,7 +4,7 @@ header: ''
 level: 1.191
 links: []
 module: rules/domains/dotfiles/agent-dotfiles.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: 0VVEwFIZRWi28QpBQSzhLkz8AydOAWVIlinZbJhRi_I=

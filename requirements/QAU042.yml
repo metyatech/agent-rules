@@ -4,7 +4,7 @@ header: ''
 level: 1.42
 links: []
 module: rules/domains/compose-agentsmd/self-composition.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: lNN1c3pOQxuye6Tsbuqr_WA8vHm31D2Kh4u9YHPsTik=

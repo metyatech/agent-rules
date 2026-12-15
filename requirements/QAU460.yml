@@ -4,7 +4,7 @@ header: ''
 level: '1.460'
 links: []
 module: rules/global/quality-and-verification.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: FA2DayesbdIcftR9syvY_TTlPSM_xLPk1ft6NQ6zbns=

@@ -4,7 +4,7 @@ header: ''
 level: 1.301
 links: []
 module: rules/domains/unreal/core-guidelines.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: zPYYlB3o_-dwjhINnOGbyh3U7KkBTKV8og-qdQ2am0Y=

@@ -4,7 +4,7 @@ header: ''
 level: 1.219
 links: []
 module: rules/domains/markdown-to-qti/project.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: y9W2p4rftAVePnKwNRa4gm8uTkt7RElCoIj9397xfW8=

@@ -4,7 +4,7 @@ header: ''
 level: '1.480'
 links: []
 module: rules/global/release-and-publication.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: VkbFFb3r_wIqq9MKiqV3MVLosmoVfW64F_mmdZGr1dU=

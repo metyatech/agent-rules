@@ -4,7 +4,7 @@ header: ''
 level: '1.180'
 links: []
 module: rules/domains/course-exams/teams-sharepoint.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: 7yD3sBLd2A3OVXanEoQsy83jXmNKK4OJBcKsQYWhmPg=

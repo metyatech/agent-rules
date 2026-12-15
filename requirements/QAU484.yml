@@ -4,7 +4,7 @@ header: ''
 level: 1.484
 links: []
 module: rules/global/resource-lifecycle.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: wY1wwMF5oZDRlm34tDEwznGBtJtbCHiJqFTp4sQe2UA=

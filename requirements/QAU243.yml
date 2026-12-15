@@ -4,7 +4,7 @@ header: ''
 level: 1.243
 links: []
 module: rules/domains/node/npm-packages.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: 97skKTorZX8D26n1W4kqT6lx-GK-53G6MS3mhU8hikQ=

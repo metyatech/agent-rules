@@ -65,17 +65,23 @@ UID to find its rationale record. An absent rationale means no rationale has
 been recorded or verified. Do not invent one. Preserve Markdown structure and
 relative links from the generated file's location.
 
+Set native Doorstop `normative: true` for prescriptive rules, including
+imperatives, prohibitions, preferences, and binding policy or contract
+definitions, even when the text has no explicit RFC compliance keyword. Use
+`normative: false` only for headings, comments, examples, and genuinely
+explanatory or context-only material. Rationale items remain non-normative.
+
 Use the pinned Doorstop 3.2 API or CLI to add items and review changes. The CLI
 creates the next available UID; then set a unique level and the required
-`module` path (and `rationale` UID only when applicable) in the new YAML item.
-Keep levels sequential after the existing items, with each module's items
-grouped in deterministic module-path order.
+`module` path, text, and normative status (and `rationale` UID only when
+applicable) in the new YAML item. Keep levels sequential after the existing
+items, with each module's items grouped in deterministic module-path order.
 For example, from the `edit-rules` workspace:
 
 ```powershell
-doorstop add QAU --noreorder -f -j .
-# Edit the new requirements/QAU*.yml item: set level, module and text.
-doorstop review -i QAU526 -j .
+doorstop add QAU --noreorder --force --project .
+# Edit the item: set level, module, text and normative status.
+doorstop review --item --force QAU526 --project .
 ```
 
 Use the UID reported by `doorstop add` in place of `QAU526`. Preserve the

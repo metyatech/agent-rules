@@ -4,7 +4,7 @@ header: ''
 level: 1.425
 links: []
 module: rules/global/gui-standards.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: e1zbrA9gB6OeRgPtSe0wC4Q5i8tI0rmD-h7_sBrJ09Q=

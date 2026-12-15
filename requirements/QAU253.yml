@@ -4,7 +4,7 @@ header: ''
 level: 1.253
 links: []
 module: rules/domains/opencode/repository.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: Rz495fUBo6KUBtal4LPRFJF1Oj_pW9IsAcaXvV5uQuY=

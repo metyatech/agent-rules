@@ -4,7 +4,7 @@ header: ''
 level: 1.516
 links: []
 module: rules/global/unreal-game-creation.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: 9Z1vMpdVhkxjngakS5uqomMb-4dNAgWxgbxzuqdHL4k=

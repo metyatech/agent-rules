@@ -4,7 +4,7 @@ header: ''
 level: 1.92
 links: []
 module: rules/domains/course-exams/markdown-qti-format.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: aDo94f4i9eMjJcXhvIpKN8DsjbDw2Nn8slwn0WjEzhY=

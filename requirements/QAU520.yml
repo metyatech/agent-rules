@@ -4,7 +4,7 @@ header: ''
 level: '1.520'
 links: []
 module: rules/global/writing-and-documentation.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: f9oF4Z86x-xN0S1pREq4xQVI5xFxWV7H4PiMzlyZRRo=

@@ -4,7 +4,7 @@ header: ''
 level: 1.502
 links: []
 module: rules/global/runtime-reliability.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: WW9z0l7nLDJjU_M0jxG6iAXkeNaSBI-o5K3ePW_yT3g=

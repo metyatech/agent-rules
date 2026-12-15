@@ -4,7 +4,7 @@ header: ''
 level: 1.171
 links: []
 module: rules/domains/course-exams/repository-structure.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: 7onVD3LrCHF0W-5X04Xo3SxaUkDf5YxKJW5G_9chVhc=

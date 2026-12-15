@@ -4,7 +4,7 @@ header: ''
 level: '1.240'
 links: []
 module: rules/domains/node/module-system.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: MNidl0W2pLbBtHpB0vf3UpZ8IKxENFyjiEzhggZz4qU=

@@ -4,7 +4,7 @@ header: ''
 level: 1.393
 links: []
 module: rules/domains/xroidverse/workflow.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: T_ssS-KpP8es3QjjWwgyAL0bbX_kyBT7zgnUnYvfoNY=

@@ -4,7 +4,7 @@ header: ''
 level: 1.202
 links: []
 module: rules/domains/education/course-purpose.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: oFfd0MQ1dDPWKwyNZfiQH33SaHfAlOf_U8hzfUBV42U=

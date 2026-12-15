@@ -4,7 +4,7 @@ header: ''
 level: 1.204
 links: []
 module: rules/domains/education/grading-review.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: 1xlLTmS0j61N0nTs8FZIuDD4hu95EFA1uw52b3Rx360=

@@ -4,7 +4,7 @@ header: ''
 level: 1.494
 links: []
 module: rules/global/rule-system.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: -qKba_vUW02hmtkX2J6ekXBvX6QJLbOl-8DKZg3DEWQ=

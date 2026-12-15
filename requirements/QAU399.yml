@@ -4,7 +4,7 @@ header: ''
 level: 1.399
 links: []
 module: rules/global/command-execution.md
-normative: false
+normative: true
 rationale: null
 ref: ''
 reviewed: HaybKkL0fIO4vmJIHdiH1I9mreqL7a-EC2zGpj7cfts=
