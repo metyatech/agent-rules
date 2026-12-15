@@ -1,12 +1,12 @@
 # Engineering and design
 
-- Prefer suitable established methods, maintained upstream tools and sufficient
-  defaults. Verify existing solutions first; limit custom development and
-  maintenance to unmet needs. Use deterministic checks and exact
-  path/symbol/string search. Narrow
-  12+ source candidates via semantic jev_rank (paths/globs), then
-  relevance-based
-  jev_pick within supplied list.
+- Prefer established tools/defaults; verify before custom work. Use
+  deterministic exact path/symbol search. For 12+ unresolved source
+  candidates, use jev_rank then jev_pick. Use paths or one glob (brace
+  expansion for multiple patterns; never semicolon lists). Keep each rank
+  request at or below 20,000 candidate characters (less for CJK); split large
+  inputs. On max_tokens_exceeded, split/shorten, never retry unchanged; on
+  no_matches, check root/pattern.
 - jev_decide only for plan-changing choices among 2–6 plausible options with
   evidence/user priorities; retain ask_user, investigate, none. jev_verify:
   specific claims against direct evidence; jev_navigate: supported multi-step
