@@ -3,14 +3,12 @@ derived: false
 header: ''
 level: '1.20'
 links: []
-module: domains/education/question-authoring.md
+module: rules/domains/education/question-authoring.md
 normative: true
 rationale: null
 ref: ''
-references:
-- path: rules/domains/education/question-authoring.md
-  type: file
-reviewed: GEWNXXi8_D5AwSIJCHiG7K7ry5cwIwkkjMwvrFH9_ps=
+references: []
+reviewed: BTb0BDFedX-0mOGTffjig6aQFpffa2ZNmXSlUjydv4A=
 text: |
   - Multiple-choice distractors MUST NOT be obviously unrelated options from a
     different feature area when the question assesses specific technical

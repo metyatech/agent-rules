@@ -3,13 +3,11 @@ derived: false
 header: ''
 level: 1.2
 links: []
-module: domains/education/question-authoring.md
+module: rules/domains/education/question-authoring.md
 normative: false
 rationale: null
 ref: ''
-references:
-- path: rules/domains/education/question-authoring.md
-  type: file
-reviewed: LydwtwiboalroSN45etBxImUV1ruAv3zk4nnsNV9N4k=
+references: []
+reviewed: CHb_IT3ntHRRPZso738DKoA34F5rNjyLtmN7HRrPayQ=
 text: |
   ## Scientific foundations

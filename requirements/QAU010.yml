@@ -3,14 +3,12 @@ derived: false
 header: ''
 level: '1.10'
 links: []
-module: domains/education/question-authoring.md
+module: rules/domains/education/question-authoring.md
 normative: true
 rationale: null
 ref: ''
-references:
-- path: rules/domains/education/question-authoring.md
-  type: file
-reviewed: 1X2tJGLUWW1J76f6KXepVmHbbsNN9AIlovG0rYMc0q4=
+references: []
+reviewed: GMF6BBfzYCDfIMjvVTjJelNwCnqWze-5q5_2QCo81d8=
 text: |
   - Prompts, options, and explanations MUST identify actors, operation targets,
     and changing entities or states; make subjects and objects explicit when

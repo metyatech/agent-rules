@@ -3,14 +3,12 @@ derived: false
 header: ''
 level: 1.13
 links: []
-module: domains/education/question-authoring.md
+module: rules/domains/education/question-authoring.md
 normative: true
 rationale: null
 ref: ''
-references:
-- path: rules/domains/education/question-authoring.md
-  type: file
-reviewed: uFNKHf5GZEcMkCZr61WSbBmYzaoPylrqW82CXOLt3Gc=
+references: []
+reviewed: g_tIwwztBz5y3yIQ3xEG6TMPMZHulsROOYcdJ55N1RA=
 text: |
   - Educational questions MUST NOT assess content or context specific to a
     particular teaching material, example, exercise, project, story, or classroom

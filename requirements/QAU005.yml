@@ -3,14 +3,12 @@ derived: false
 header: ''
 level: 1.5
 links: []
-module: domains/education/question-authoring.md
+module: rules/domains/education/question-authoring.md
 normative: false
 rationale: null
 ref: ''
-references:
-- path: rules/domains/education/question-authoring.md
-  type: file
-reviewed: ihnXOTqAME3YzmZTfzDTOKpAeW5j6rebtiKQ4luU7eI=
+references: []
+reviewed: kSB7yusUJ_3LAh_Y-uP99pIuD4C4C5EcZwc_q9wRAcU=
 text: |
   - Apply transfer-appropriate processing: questions should assess concepts,
     procedures, judgments, debugging cues, or misconceptions in reusable contexts.

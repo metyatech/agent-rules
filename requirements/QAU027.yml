@@ -3,13 +3,11 @@ derived: false
 header: ''
 level: 1.27
 links: []
-module: domains/education/question-authoring.md
+module: rules/domains/education/question-authoring.md
 normative: false
 rationale: null
 ref: ''
-references:
-- path: rules/domains/education/question-authoring.md
-  type: file
-reviewed: xbSGVznZBix-pQyXwFMDjQgRrdc7FBMf1E6ftfgBBR4=
+references: []
+reviewed: AKwHrSzSSGMMtDxfMKztduzO98Ag_3DwULv8VS9FSUw=
 text: |
   ## Multi-step hands-on and creation assessments

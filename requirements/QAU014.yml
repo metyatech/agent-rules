@@ -3,14 +3,12 @@ derived: false
 header: ''
 level: 1.14
 links: []
-module: domains/education/question-authoring.md
+module: rules/domains/education/question-authoring.md
 normative: true
 rationale: null
 ref: ''
-references:
-- path: rules/domains/education/question-authoring.md
-  type: file
-reviewed: IiN6TsuwsEUa2WTT25ZvRJVRZ5iDDO0qy9i3sqFTwuI=
+references: []
+reviewed: KgV-wfaakDyxFiYzGGDn_tECADDrY3iqMq2-WnhrCWg=
 text: |
   - Unless an identifier or value is itself an intended learning target,
     questions MUST NOT make recall of incidental source-specific names or values

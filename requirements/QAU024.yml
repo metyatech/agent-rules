@@ -3,14 +3,12 @@ derived: false
 header: ''
 level: 1.24
 links: []
-module: domains/education/question-authoring.md
+module: rules/domains/education/question-authoring.md
 normative: true
 rationale: QAU031
 ref: ''
-references:
-- path: rules/domains/education/question-authoring.md
-  type: file
-reviewed: 1EWGgBjscEUungdvwf4koR7Wnjiw6qzaSfO8Nttr8LE=
+references: []
+reviewed: CTAFoVo9NQEhdBo8-GWSeK9BSYaoJxRsakkxMeetjt8=
 text: |
   - Explanations MUST state the reasoning, concept, procedure, or misconception
     behind the answer.

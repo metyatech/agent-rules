@@ -3,14 +3,12 @@ derived: false
 header: ''
 level: 1.31
 links: []
-module: domains/education/question-authoring.md
+module: rationale/domains/education/question-authoring.md
 normative: false
 rationale: null
 ref: ''
-references:
-- path: rationale/domains/education/question-authoring.md
-  type: file
-reviewed: I7iQhOYYV2EnYx5gfSGfORQHvt65kjIlJ3YbNYkg44E=
+references: []
+reviewed: 7hhRvX5eMKaxTH4nbjM_7l3yOQKC7K7VapWPp_sNucE=
 text: |
   # Educational question authoring rationale
 

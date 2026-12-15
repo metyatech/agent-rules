@@ -3,14 +3,12 @@ derived: false
 header: ''
 level: 1.16
 links: []
-module: domains/education/question-authoring.md
+module: rules/domains/education/question-authoring.md
 normative: true
 rationale: null
 ref: ''
-references:
-- path: rules/domains/education/question-authoring.md
-  type: file
-reviewed: e5olK7QVUl-ERBgoJrzoyLDwkqhA32vODWb8acplook=
+references: []
+reviewed: ecx4aaf5lVupcjK_2IT8vWTm6JG_4vevu9K1aT37eSw=
 text: |
   - Questions MUST have a single defensible answer, or explicitly state the
     accepted answer range.

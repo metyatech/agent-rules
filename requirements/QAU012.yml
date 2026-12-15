@@ -3,14 +3,12 @@ derived: false
 header: ''
 level: 1.12
 links: []
-module: domains/education/question-authoring.md
+module: rules/domains/education/question-authoring.md
 normative: true
 rationale: null
 ref: ''
-references:
-- path: rules/domains/education/question-authoring.md
-  type: file
-reviewed: b7owAAP7Ja5qcl1OZIAQVwDhYhCjR09AiO5QYwrEv6k=
+references: []
+reviewed: 7NogdG3U1e4U6rxcqE2eG3WAE_RUHsMBzYPhd04cJlc=
 text: |
   - Prompts, answers, and explanations MUST stand alone without referring to
     "this material", "the attached document", "lesson N", or other external

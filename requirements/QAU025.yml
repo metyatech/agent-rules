@@ -3,14 +3,12 @@ derived: false
 header: ''
 level: 1.25
 links: []
-module: domains/education/question-authoring.md
+module: rules/domains/education/question-authoring.md
 normative: true
 rationale: QAU031
 ref: ''
-references:
-- path: rules/domains/education/question-authoring.md
-  type: file
-reviewed: CIjb5VI2_5inHq6p1PX-pgBJQgKwz9585ep2vkU4w0Y=
+references: []
+reviewed: AfEzJ0onacM35VkSOC2lomxTc18pUEMdWZxW5ucBQbw=
 text: |
   - Explanations for novice learners MUST be instructional rather than answer-key
     only: include enough reasoning for the learner to repair the misconception.

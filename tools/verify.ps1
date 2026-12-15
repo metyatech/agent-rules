@@ -1,5 +1,31 @@
 $ErrorActionPreference = 'Stop'
 
+# Use the explicitly activated authoring environment. This script never installs Python packages.
+$env:PYTHONDONTWRITEBYTECODE = '1'
+$pythonCommand = Get-Command python -ErrorAction Stop
+$doorstopCommand = Get-Command doorstop -ErrorAction Stop
+
+Write-Host 'Checking generated question-authoring views and checksum manifest.'
+& $pythonCommand.Source -B tools/publish_question_requirements.py --check
+if ($LASTEXITCODE -ne 0) {
+    Write-Host "Question-authoring projection check failed with exit code $LASTEXITCODE."
+    exit $LASTEXITCODE
+}
+
+Write-Host 'Running strict Doorstop validation.'
+& $doorstopCommand.Source -e -j . -F
+if ($LASTEXITCODE -ne 0) {
+    Write-Host "Doorstop validation failed with exit code $LASTEXITCODE."
+    exit $LASTEXITCODE
+}
+
+Write-Host 'Running Doorstop projection tests.'
+& $pythonCommand.Source -B -m unittest discover -s tests -p 'test_question_requirements.py' -v
+if ($LASTEXITCODE -ne 0) {
+    Write-Host "Doorstop projection tests failed with exit code $LASTEXITCODE."
+    exit $LASTEXITCODE
+}
+
 Write-Host 'Running Node regression tests.'
 node --test `
     tests/verify-global-rules.test.mjs

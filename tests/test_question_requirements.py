@@ -1,8 +1,9 @@
-"""Isolated checks for the Doorstop question-authoring pilot."""
+"""Isolated checks for the Doorstop question-authoring projection."""
 
 from __future__ import annotations
 
 import contextlib
+import hashlib
 import shutil
 import subprocess
 import sys
@@ -19,6 +20,8 @@ MODULE = "domains/education/question-authoring.md"
 RULE_SOURCE = f"rules/{MODULE}"
 RATIONALE_SOURCE = f"rationale/{MODULE}"
 TOOL = ROOT / "tools" / "publish_question_requirements.py"
+DEPENDENCIES = "tools/requirements-doorstop.txt"
+MANIFEST = "generated-rules.sha256"
 sys.path.insert(0, str(ROOT / "tools"))
 
 import publish_question_requirements as projection  # noqa: E402
@@ -39,16 +42,29 @@ class QuestionRequirementsTests(unittest.TestCase):
         self.root = self.temp_root / "workspace"
         self.root.mkdir()
         subprocess.run(["git", "init", "--quiet", str(self.root)], check=True)
+        subprocess.run(
+            ["git", "-C", str(self.root), "config", "core.autocrlf", "false"],
+            check=True,
+        )
 
         shutil.copytree(ROOT / "requirements", self.root / "requirements")
         for relative in (
             RULE_SOURCE,
             RATIONALE_SOURCE,
             "rules/domains/education/course-purpose.md",
+            "tools/publish_question_requirements.py",
+            DEPENDENCIES,
         ):
             destination = self.root / relative
             destination.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(ROOT / relative, destination)
+
+        self.expected_rule = canonical_bytes(self.root / RULE_SOURCE)
+        self.expected_rationale = canonical_bytes(self.root / RATIONALE_SOURCE)
+        self.expected_other = canonical_bytes(
+            self.root / "rules/domains/education/course-purpose.md"
+        )
+        self.migrate_fixture()
         subprocess.run(["git", "-C", str(self.root), "add", "--", "."], check=True)
         subprocess.run(
             [
@@ -67,17 +83,52 @@ class QuestionRequirementsTests(unittest.TestCase):
             check=True,
         )
 
-    def run_tool(self, output_dir: Path, *options: str) -> subprocess.CompletedProcess[str]:
+    def migrate_fixture(self) -> None:
+        document = self.document()
+        original = [
+            (
+                str(item.uid),
+                str(item.level),
+                str(item.text),
+                item.get("rationale"),
+                item.active,
+                item.normative,
+            )
+            for item in document
+        ]
+        with contextlib.chdir(self.root):
+            for item in document:
+                is_rationale = str(item.uid) == "QAU031"
+                item.auto = False
+                item.set(
+                    "module",
+                    RATIONALE_SOURCE if is_rationale else RULE_SOURCE,
+                )
+                item.set("references", [])
+                item.review()
+                item.auto = True
+                item.save()
+        migrated = [
+            (
+                str(item.uid),
+                str(item.level),
+                str(item.text),
+                item.get("rationale"),
+                item.active,
+                item.normative,
+            )
+            for item in self.document()
+        ]
+        self.assertEqual(migrated, original)
+        self.assertTrue(all(not item.references for item in self.document()))
+
+    def run_tool(self, *options: str) -> subprocess.CompletedProcess[str]:
         return subprocess.run(
             [
                 sys.executable,
                 str(TOOL),
                 "--root",
                 str(self.root),
-                "--module",
-                MODULE,
-                "--output-dir",
-                str(output_dir),
                 *options,
             ],
             cwd=self.root,
@@ -90,22 +141,10 @@ class QuestionRequirementsTests(unittest.TestCase):
         tree = doorstop.build(cwd=self.root, root=self.root)
         return tree.find_document("QAU")
 
-    def items_for_source(self, source: str):
-        return [
-            item
-            for item in self.document()
-            if item.references and item.references[0]["path"] == source
-        ]
+    def item(self, uid: str):
+        return next(item for item in self.document() if str(item.uid) == uid)
 
-    def save_item(self, item) -> None:
-        with contextlib.chdir(self.root):
-            item.save()
-
-    def set_item(self, item, attribute: str, value) -> None:
-        with contextlib.chdir(self.root):
-            item.set(attribute, value)
-
-    def add_other_module_item(self) -> None:
+    def add_fixture_item(self, level: str, text: str, *, active: bool):
         document = self.document()
         with mock.patch.object(doorstop.settings, "ADDREMOVE_FILES", False):
             with contextlib.chdir(self.root):
@@ -113,48 +152,102 @@ class QuestionRequirementsTests(unittest.TestCase):
                 item.auto = False
                 item.set_attributes(
                     {
-                        "active": True,
-                        "level": "2.0",
-                        "module": "domains/education/course-purpose.md",
-                        "normative": True,
+                        "active": active,
+                        "level": level,
+                        "module": RULE_SOURCE,
+                        "normative": False,
                         "rationale": None,
-                        "references": [
-                            {"path": "rules/domains/education/course-purpose.md", "type": "file"}
-                        ],
-                        "text": "Fixture requirement for a different module.",
+                        "references": [],
+                        "text": text,
                     }
                 )
+                item.review()
+                item.auto = True
                 item.save()
+        return item
 
-    def test_rule_and_rationale_items_round_trip_exactly(self) -> None:
-        rule_source = canonical_bytes(self.root / RULE_SOURCE)
-        rule_items = self.items_for_source(RULE_SOURCE)
-        self.assertEqual(len(rule_items), 30)
-        rendered_rules = projection._render(rule_items, [item for item in rule_items if item.active])
-        self.assertEqual(rendered_rules, rule_source)
+    def clear_outputs(self) -> None:
+        for relative in (RULE_SOURCE, RATIONALE_SOURCE, MANIFEST):
+            target = self.root / relative
+            if target.exists():
+                target.unlink()
 
-        rationale_source = canonical_bytes(self.root / RATIONALE_SOURCE)
-        rationale_items = self.items_for_source(RATIONALE_SOURCE)
-        self.assertEqual(len(rationale_items), 1)
-        self.assertEqual([str(item.uid) for item in rationale_items], ["QAU031"])
-        rendered_rationale = projection._render(rationale_items, rationale_items)
-        self.assertEqual(rendered_rationale, rationale_source)
+    def save_item(self, item, **changes) -> None:
+        with contextlib.chdir(self.root):
+            item.auto = False
+            for attribute, value in changes.items():
+                item.set(attribute, value)
+            item.review()
+            item.auto = True
+            item.save()
 
-        document = self.document()
+    def generate(self) -> None:
+        result = self.run_tool()
+        self.assertEqual(result.returncode, 0, result.stderr)
+
+    def manifest_entries(self) -> list[str]:
+        return [
+            line.split("  ", 1)[1]
+            for line in (self.root / MANIFEST).read_text(encoding="utf-8").splitlines()
+        ]
+
+    def expected_manifest(self) -> bytes:
+        source_paths = [
+            path.relative_to(self.root).as_posix()
+            for path in (self.root / "requirements").rglob("*")
+            if path.is_file()
+        ]
+        paths = sorted(
+            [
+                *source_paths,
+                "tools/publish_question_requirements.py",
+                DEPENDENCIES,
+                RULE_SOURCE,
+                RATIONALE_SOURCE,
+            ]
+        )
+        lines = []
+        for relative in paths:
+            data = (self.root / relative).read_bytes().replace(b"\r\n", b"\n")
+            digest = hashlib.sha256(data).hexdigest()
+            lines.append(f"{digest}  {relative}\n")
+        return "".join(lines).encode("utf-8")
+
+    def test_migration_recreates_both_missing_views_from_requirements_alone(self) -> None:
+        (self.root / RULE_SOURCE).unlink()
+        (self.root / RATIONALE_SOURCE).unlink()
+        self.assertFalse((self.root / RULE_SOURCE).exists())
+        self.assertFalse((self.root / RATIONALE_SOURCE).exists())
+
+        self.generate()
+
+        rule = (self.root / RULE_SOURCE).read_bytes()
+        rationale = (self.root / RATIONALE_SOURCE).read_bytes()
+        self.assertEqual(rule, self.expected_rule)
+        self.assertEqual(len(rule), 6282)
+        self.assertEqual(rationale, self.expected_rationale)
+        self.assertEqual(
+            canonical_bytes(self.root / "rules/domains/education/course-purpose.md"),
+            self.expected_other,
+        )
+
+        doc = self.document()
+        self.assertEqual([str(item.uid) for item in doc], [f"QAU{i:03}" for i in range(1, 32)])
         explanation_items = [
             item
-            for item in document
-            if str(item.text).startswith(
-                (
-                    "- Explanations MUST state the reasoning",
-                    "- Explanations for novice learners MUST be instructional",
-                )
-            )
+            for item in doc
+            if str(item.uid) in {"QAU024", "QAU025"}
         ]
-        self.assertEqual(len(explanation_items), 2)
-        self.assertEqual([str(item.uid) for item in explanation_items], ["QAU024", "QAU025"])
         self.assertEqual([item.get("rationale") for item in explanation_items], ["QAU031", "QAU031"])
-        self.assertEqual(str(rationale_items[0].text) + "\n", rationale_source.decode("utf-8"))
+        self.assertEqual(
+            [item.get("module") for item in explanation_items],
+            [RULE_SOURCE, RULE_SOURCE],
+        )
+        rationale_item = doc.find_item("QAU031")
+        self.assertEqual(rationale_item.get("module"), RATIONALE_SOURCE)
+        self.assertFalse(rationale_item.normative)
+        self.assertTrue(rationale_item.active)
+        self.assertEqual(str(rationale_item.text) + "\n", rationale.decode("utf-8"))
 
         rationale_file = self.root / RATIONALE_SOURCE
         relative_rule_link = rationale_file.parent / "../../../rules/domains/education/question-authoring.md"
@@ -165,234 +258,322 @@ class QuestionRequirementsTests(unittest.TestCase):
             (self.root / "rules/domains/education/course-purpose.md").resolve(),
         )
 
-    def test_selected_output_is_exact_deterministic_and_hides_rationale(self) -> None:
-        self.add_other_module_item()
-        output_root = self.temp_root / "isolated-output"
-        result = self.run_tool(output_root)
-        self.assertEqual(result.returncode, 0, result.stderr)
+        check = self.run_tool("--check")
+        self.assertEqual(check.returncode, 0, check.stderr)
+        self.assertEqual((self.root / MANIFEST).read_bytes(), self.expected_manifest())
 
-        output = output_root / RULE_SOURCE
-        original = canonical_bytes(self.root / RULE_SOURCE)
-        self.assertEqual(output.read_bytes(), original)
+    def test_manifest_has_exact_sorted_coverage_and_handles_crlf_checkouts(self) -> None:
+        for path in (self.root / "requirements").rglob("*"):
+            if path.is_file():
+                original = path.read_bytes().replace(b"\r\n", b"\n")
+                path.write_bytes(original.replace(b"\n", b"\r\n"))
+        self.generate()
+
+        expected = self.expected_manifest()
+        manifest = (self.root / MANIFEST).read_bytes()
+        self.assertEqual(manifest, expected)
+        self.assertFalse(manifest.startswith(b"\xef\xbb\xbf"))
+        self.assertTrue(manifest.endswith(b"\n"))
+        self.assertFalse(manifest.endswith(b"\n\n"))
+        entries = self.manifest_entries()
+        self.assertEqual(entries, sorted(entries))
+        self.assertEqual(len(entries), len(set(path.casefold() for path in entries)))
+        self.assertIn("requirements/.doorstop.yml", entries)
+        self.assertIn("requirements/QAU031.yml", entries)
+        self.assertIn("tools/publish_question_requirements.py", entries)
+        self.assertIn(DEPENDENCIES, entries)
+        self.assertIn(RULE_SOURCE, entries)
+        self.assertIn(RATIONALE_SOURCE, entries)
+        self.assertNotIn("rules/domains/education/course-purpose.md", entries)
+
+        for relative in (RULE_SOURCE, RATIONALE_SOURCE, MANIFEST):
+            path = self.root / relative
+            normalized = path.read_bytes().replace(b"\r\n", b"\n")
+            path.write_bytes(normalized.replace(b"\n", b"\r\n"))
+        check = self.run_tool("--check")
+        self.assertEqual(check.returncode, 0, check.stderr)
+
+    def test_repeat_generation_is_deterministic_and_does_not_rewrite_equal_files(self) -> None:
+        self.generate()
+        outputs = (RULE_SOURCE, RATIONALE_SOURCE, MANIFEST)
+        before = {relative: (self.root / relative).read_bytes() for relative in outputs}
+        with mock.patch.object(projection, "_write_atomic") as write:
+            projection.project(self.root)
+        write.assert_not_called()
         self.assertEqual(
-            [path.relative_to(output_root).as_posix() for path in output_root.rglob("*") if path.is_file()],
-            [RULE_SOURCE],
+            {relative: (self.root / relative).read_bytes() for relative in outputs},
+            before,
         )
 
-        doc = self.document()
-        rationale = next(item for item in doc if item.references[0]["path"] == RATIONALE_SOURCE)
-        marker = "PILOT_RATIONALE_MUST_NOT_LEAK_7F3A"
-        self.set_item(rationale, "text", f"{rationale.text}\n{marker}")
-        self.save_item(rationale)
-        result = self.run_tool(output_root)
-        self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertNotIn(marker.encode(), output.read_bytes())
+        check = self.run_tool("--check")
+        self.assertEqual(check.returncode, 0, check.stderr)
 
-        first = output.read_bytes()
-        result = self.run_tool(output_root)
-        self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertEqual(output.read_bytes(), first)
+    def test_check_detects_missing_stale_and_hand_edited_outputs_without_writing(self) -> None:
+        self.generate()
+        for relative in (RULE_SOURCE, RATIONALE_SOURCE, MANIFEST):
+            target = self.root / relative
+            original = canonical_bytes(target)
+            target.unlink()
+            result = self.run_tool("--check")
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("missing", result.stderr)
+            self.assertFalse(target.exists())
+            self.generate()
+            self.assertEqual(canonical_bytes(target), original)
 
-    def test_inactive_rule_item_is_omitted(self) -> None:
-        doc = self.document()
-        item = next(
-            item
-            for item in doc
-            if str(item.text).startswith("- Multiple-choice distractors MUST be plausible")
-        )
-        self.set_item(item, "active", False)
-        self.save_item(item)
+        for relative in (RULE_SOURCE, RATIONALE_SOURCE):
+            target = self.root / relative
+            original = canonical_bytes(target)
+            target.write_bytes(original + b"\nhand edit\n")
+            edited = target.read_bytes()
+            result = self.run_tool("--check")
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("stale", result.stderr)
+            self.assertEqual(target.read_bytes(), edited)
+            self.generate()
+            self.assertEqual(canonical_bytes(target), original)
 
-        output_root = self.temp_root / "inactive-output"
-        result = self.run_tool(output_root)
-        self.assertEqual(result.returncode, 0, result.stderr)
-        output = (output_root / RULE_SOURCE).read_bytes()
-        self.assertNotIn(b"Multiple-choice distractors MUST be plausible", output)
-        self.assertIn(b"Each multiple-choice distractor MUST differ", output)
-
-    def test_check_detects_missing_stale_and_hand_edited_output_without_writes(self) -> None:
-        missing_output = self.temp_root / "missing-output"
-        missing_output.mkdir()
-        before = {path.relative_to(missing_output): path.read_bytes() for path in missing_output.rglob("*") if path.is_file()}
-        result = self.run_tool(missing_output, "--check")
+        manifest = self.root / MANIFEST
+        original_manifest = canonical_bytes(manifest)
+        manifest.write_bytes(original_manifest + b"hand edit\n")
+        edited_manifest = manifest.read_bytes()
+        result = self.run_tool("--check")
         self.assertNotEqual(result.returncode, 0)
-        self.assertIn("missing", result.stderr)
-        self.assertEqual(before, {path.relative_to(missing_output): path.read_bytes() for path in missing_output.rglob("*") if path.is_file()})
-        self.assertFalse((missing_output / "rules").exists())
+        self.assertIn("manifest", result.stderr)
+        self.assertEqual(manifest.read_bytes(), edited_manifest)
+        self.generate()
+        self.assertEqual(canonical_bytes(manifest), original_manifest)
 
-        canonical = self.root / RULE_SOURCE
-        on_disk = canonical.read_bytes()
-        original = canonical_bytes(canonical)
-        result = self.run_tool(self.root, "--check")
-        self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertEqual(canonical_bytes(canonical), original)
+    def test_source_edit_with_unchanged_view_is_detected_by_manifest(self) -> None:
+        self.generate()
+        rule_before = (self.root / RULE_SOURCE).read_bytes()
+        rationale_before = (self.root / RATIONALE_SOURCE).read_bytes()
+        manifest_before = (self.root / MANIFEST).read_bytes()
 
-        output_root = self.temp_root / "stale-output"
-        result = self.run_tool(output_root)
-        self.assertEqual(result.returncode, 0, result.stderr)
-        target = output_root / RULE_SOURCE
-        target.write_bytes(target.read_bytes() + b"\nhand edit\n")
-        edited = target.read_bytes()
-        result = self.run_tool(output_root, "--check")
+        source = self.root / "requirements" / "QAU001.yml"
+        source.write_bytes(source.read_bytes() + b"\n# checksum-only source change\n")
+        changed_source = source.read_bytes()
+        self.assertEqual((self.root / RULE_SOURCE).read_bytes(), rule_before)
+        self.assertEqual((self.root / RATIONALE_SOURCE).read_bytes(), rationale_before)
+
+        result = self.run_tool("--check")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("manifest", result.stderr)
+        self.assertEqual((self.root / RULE_SOURCE).read_bytes(), rule_before)
+        self.assertEqual((self.root / RATIONALE_SOURCE).read_bytes(), rationale_before)
+        self.assertEqual((self.root / MANIFEST).read_bytes(), manifest_before)
+        self.assertEqual(source.read_bytes(), changed_source)
+
+    def test_check_rejects_traversal_and_case_insensitive_duplicate_manifest_paths(self) -> None:
+        self.generate()
+        manifest = self.root / MANIFEST
+        original = canonical_bytes(manifest)
+        malformed_manifests = (
+            b"0" * 64 + b"  ../outside.txt\n",
+            b"0" * 64 + b"  rules/domains/education/question-authoring.md\n"
+            + b"1" * 64
+            + b"  Rules/domains/education/question-authoring.md\n",
+        )
+        for malformed in malformed_manifests:
+            with self.subTest(manifest=malformed):
+                manifest.write_bytes(malformed)
+                result = self.run_tool("--check")
+                self.assertNotEqual(result.returncode, 0)
+                self.assertIn("manifest", result.stderr)
+                self.assertEqual(manifest.read_bytes(), malformed)
+        manifest.write_bytes(original)
+
+    def test_rationale_only_edit_is_detected_and_regenerated_without_rule_change(self) -> None:
+        self.generate()
+        rule_before = (self.root / RULE_SOURCE).read_bytes()
+        rationale_before = (self.root / RATIONALE_SOURCE).read_bytes()
+        item = self.item("QAU031")
+        self.save_item(item, text=f"{item.text}\nFixture rationale-only change.")
+
+        result = self.run_tool("--check")
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("stale", result.stderr)
-        self.assertEqual(target.read_bytes(), edited)
+        self.assertEqual((self.root / RULE_SOURCE).read_bytes(), rule_before)
+        self.assertEqual((self.root / RATIONALE_SOURCE).read_bytes(), rationale_before)
 
-        try:
-            canonical.write_bytes(original[:-1])
-            edited_canonical = canonical.read_bytes()
-            result = self.run_tool(self.root, "--check")
-            self.assertNotEqual(result.returncode, 0)
-            self.assertIn("stale", result.stderr)
-            self.assertEqual(canonical.read_bytes(), edited_canonical)
+        self.generate()
+        self.assertEqual((self.root / RULE_SOURCE).read_bytes(), rule_before)
+        self.assertNotEqual((self.root / RATIONALE_SOURCE).read_bytes(), rationale_before)
+        result = self.run_tool("--check")
+        self.assertEqual(result.returncode, 0, result.stderr)
 
-            canonical.write_bytes(original + b"\nhand edit\n")
-            edited_canonical = canonical.read_bytes()
-            result = self.run_tool(self.root, "--check")
-            self.assertNotEqual(result.returncode, 0)
-            self.assertIn("stale", result.stderr)
-            self.assertEqual(canonical.read_bytes(), edited_canonical)
-        finally:
-            canonical.write_bytes(on_disk)
+    def test_added_and_deleted_requirement_files_stale_manifest_coverage(self) -> None:
+        self.generate()
+        extra = self.root / "requirements" / "notes" / "operator-data.txt"
+        extra.parent.mkdir(parents=True)
+        extra.write_text("fixture input\n", encoding="utf-8", newline="\n")
 
-    def test_unsafe_empty_and_colliding_module_paths_fail_closed(self) -> None:
-        item = next(iter(self.document()))
-        output_root = self.temp_root / "rejected-output"
-
-        for invalid in ("", "../escape.md", "domains\\education\\question-authoring.md", "/absolute.md"):
-            with self.subTest(invalid=invalid):
-                self.set_item(item, "module", invalid)
-                self.save_item(item)
-                result = self.run_tool(output_root)
-                self.assertNotEqual(result.returncode, 0)
-                self.assertFalse(output_root.exists())
-        self.set_item(item, "module", MODULE)
-        self.save_item(item)
-
-        first = next(iter(self.document()))
-        another = next(item for item in self.document() if str(item.uid) != str(first.uid))
-        self.set_item(another, "module", "domains/Education/question-authoring.md")
-        self.save_item(another)
-        result = self.run_tool(output_root)
+        result = self.run_tool("--check")
         self.assertNotEqual(result.returncode, 0)
-        self.assertIn("collision", result.stderr)
-        self.assertFalse(output_root.exists())
+        self.assertIn("manifest", result.stderr)
+        self.generate()
+        self.assertIn("requirements/notes/operator-data.txt", self.manifest_entries())
 
-    def test_output_link_is_rejected(self) -> None:
-        output_root = self.temp_root / "linked-output"
+        extra.unlink()
+        result = self.run_tool("--check")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("manifest", result.stderr)
+
+    def test_inactive_rule_item_is_omitted_and_rationale_does_not_leak(self) -> None:
+        self.add_fixture_item(
+            "1.32",
+            "FIXTURE_INACTIVE_SENTINEL_6821",
+            active=False,
+        )
+        self.add_fixture_item(
+            "1.33",
+            "FIXTURE_ACTIVE_SENTINEL_6821",
+            active=True,
+        )
+        rationale = self.item("QAU031")
+        marker = "PILOT_RATIONALE_MUST_NOT_LEAK_7F3A"
+        self.save_item(rationale, text=f"{rationale.text}\n{marker}")
+
+        self.generate()
+        rule = (self.root / RULE_SOURCE).read_bytes()
+        rationale_view = (self.root / RATIONALE_SOURCE).read_bytes()
+        self.assertNotIn(b"FIXTURE_INACTIVE_SENTINEL_6821", rule)
+        self.assertIn(b"FIXTURE_ACTIVE_SENTINEL_6821", rule)
+        self.assertNotIn(marker.encode("utf-8"), rule)
+        self.assertIn(marker.encode("utf-8"), rationale_view)
+
+    def test_unsafe_module_paths_fail_before_any_output_write(self) -> None:
+        self.clear_outputs()
+        invalid_values = (
+            "",
+            "../escape.md",
+            "rules/../escape.md",
+            "rules\\domains\\education\\question-authoring.md",
+            "/absolute.md",
+            "C:/absolute.md",
+        )
+        for invalid in invalid_values:
+            with self.subTest(invalid=invalid):
+                item = self.item("QAU001")
+                self.save_item(item, module=invalid)
+                with self.assertRaises(projection.ProjectionError):
+                    projection.project(self.root)
+                self.assertFalse((self.root / MANIFEST).exists())
+                self.assertFalse((self.root / RULE_SOURCE).exists())
+                item = self.item("QAU001")
+                self.save_item(item, module=RULE_SOURCE)
+
+    def test_link_and_collision_paths_are_rejected(self) -> None:
+        self.clear_outputs()
         with mock.patch.object(
             projection,
             "_is_link",
-            side_effect=lambda path: Path(path) == output_root,
+            side_effect=lambda path: Path(path) == self.root.parent,
         ):
             with self.assertRaisesRegex(projection.ProjectionError, "symlink or junction"):
-                projection.project(self.root, MODULE, output_root, check=False)
-        self.assertFalse(output_root.exists())
+                projection.project(self.root)
+        self.assertFalse((self.root / RULE_SOURCE).exists())
 
+        requirement_link = self.root / "requirements" / "QAU001.yml"
         with mock.patch.object(
             projection,
             "_is_link",
-            side_effect=lambda path: Path(path) == self.root / RULE_SOURCE,
+            side_effect=lambda path: Path(path) == requirement_link,
         ):
-            with self.assertRaisesRegex(projection.ProjectionError, "source reference.*symlink or junction"):
-                projection.project(self.root, MODULE, output_root, check=False)
-        self.assertFalse(output_root.exists())
+            with self.assertRaisesRegex(projection.ProjectionError, "symlink or junction"):
+                projection.project(self.root)
+        self.assertFalse((self.root / RULE_SOURCE).exists())
 
-    def test_doorstop_review_fingerprint_covers_text_module_and_rationale(self) -> None:
-        document = self.document()
-        item = document.find_item("QAU024")
-        with contextlib.chdir(self.root):
-            item.review()
-        self.assertEqual(item.is_reviewed(), item.stamp(links=True))
-        self.set_item(item, "text", f"{item.text} changed")
-        self.assertNotEqual(item.is_reviewed(), item.stamp(links=True))
+        output_link = self.root / RULE_SOURCE
+        with mock.patch.object(
+            projection,
+            "_is_link",
+            side_effect=lambda path: Path(path) == output_link,
+        ):
+            with self.assertRaisesRegex(projection.ProjectionError, "symlink or junction"):
+                projection.project(self.root)
+        self.assertFalse(output_link.exists())
 
-        item = document.find_item("QAU024")
-        with contextlib.chdir(self.root):
-            item.review()
-        self.set_item(item, "module", "domains/education/other.md")
-        self.assertNotEqual(item.is_reviewed(), item.stamp(links=True))
+        item = self.item("QAU002")
+        self.save_item(item, module="rules/domains/Education/question-authoring.md")
+        with self.assertRaisesRegex(projection.ProjectionError, "collision"):
+            projection.project(self.root)
+        self.assertFalse((self.root / MANIFEST).exists())
 
-        item = document.find_item("QAU024")
-        self.set_item(item, "module", MODULE)
-        self.set_item(item, "rationale", "QAU031")
-        with contextlib.chdir(self.root):
-            item.review()
-        self.assertEqual(item.is_reviewed(), item.stamp(links=True))
-        self.set_item(item, "rationale", None)
-        self.assertNotEqual(item.is_reviewed(), item.stamp(links=True))
+    def test_non_utf8_requirement_file_is_rejected_before_writing(self) -> None:
+        self.generate()
+        before = {
+            relative: (self.root / relative).read_bytes()
+            for relative in (RULE_SOURCE, RATIONALE_SOURCE, MANIFEST)
+        }
+        malformed = self.root / "requirements" / "notes" / "invalid.txt"
+        malformed.parent.mkdir(parents=True)
+        malformed.write_bytes(b"not UTF-8: \xff\n")
 
-    def test_invalid_rationale_targets_and_rationale_source_links_fail_closed(self) -> None:
-        document = self.document()
-        target = document.find_item("QAU031")
-        rationale_text = canonical_bytes(self.root / RATIONALE_SOURCE).decode("utf-8").rstrip("\n")
-        output_root = self.temp_root / "invalid-rationale-output"
-        invalid_targets = (
+        with self.assertRaisesRegex(projection.ProjectionError, "not UTF-8 text"):
+            projection.project(self.root)
+        self.assertEqual(
+            {
+                relative: (self.root / relative).read_bytes()
+                for relative in (RULE_SOURCE, RATIONALE_SOURCE, MANIFEST)
+            },
+            before,
+        )
+
+    def test_rationale_targets_must_be_same_module_active_nonnormative_and_nonempty(self) -> None:
+        cases = (
+            ("QAU024", "rationale", "MISSING031", "stable Doorstop UID"),
+            ("QAU024", "rationale", "QAU024", "must target rationale/"),
+        )
+        for uid, attribute, value, message in cases:
+            with self.subTest(uid=uid, value=value):
+                item = self.item(uid)
+                old_value = item.get(attribute)
+                self.save_item(item, **{attribute: value})
+                with self.assertRaisesRegex(projection.ProjectionError, message):
+                    projection.project(self.root)
+                item = self.item(uid)
+                self.save_item(item, **{attribute: old_value})
+
+        target_checks = (
             ("active", False, "must be active"),
             ("normative", True, "must be non-normative"),
-            ("text", "", "must have nonempty text"),
-            (
-                "references",
-                [{"path": "rationale/domains/education/other.md", "type": "file"}],
-                "must be exactly",
-            ),
+            ("text", "", ""),
+            ("module", "rationale/domains/education/other.md", "must target rationale/"),
+            ("rationale", "QAU024", "cannot point to another rationale item"),
         )
-        valid_values = {
-            "active": True,
-            "normative": False,
-            "text": rationale_text,
-            "references": [{"path": RATIONALE_SOURCE, "type": "file"}],
-        }
-        wrong_rationale = self.root / "rationale/domains/education/other.md"
-        wrong_rationale.parent.mkdir(parents=True, exist_ok=True)
-        wrong_rationale.write_text("Fixture decoy rationale.\n", encoding="utf-8", newline="\n")
-
-        for attribute, invalid_value, expected_message in invalid_targets:
+        for attribute, value, message in target_checks:
             with self.subTest(attribute=attribute):
-                self.set_item(target, attribute, invalid_value)
-                self.save_item(target)
-                with self.assertRaisesRegex(projection.ProjectionError, expected_message):
-                    projection.project(self.root, MODULE, output_root, check=False)
-                self.set_item(target, attribute, valid_values[attribute])
-                self.save_item(target)
+                item = self.item("QAU031")
+                if attribute in {"module", "rationale"}:
+                    old_value = item.get(attribute)
+                elif attribute == "text":
+                    old_value = str(item.text)
+                else:
+                    old_value = getattr(item, attribute)
+                self.save_item(item, **{attribute: value})
+                if message:
+                    with self.assertRaisesRegex(projection.ProjectionError, message):
+                        projection.project(self.root)
+                else:
+                    with self.assertRaises(projection.ProjectionError):
+                        projection.project(self.root)
+                item = self.item("QAU031")
+                self.save_item(item, **{attribute: old_value})
 
-        alternate = self.root / "rationale/domains/education/course-purpose.md"
-        alternate.parent.mkdir(parents=True, exist_ok=True)
-        alternate.write_text("Fixture rationale record.\n", encoding="utf-8", newline="\n")
-        self.set_item(target, "module", "domains/education/course-purpose.md")
-        self.set_item(target, "references", [{"path": "rationale/domains/education/course-purpose.md", "type": "file"}])
-        self.save_item(target)
-        with self.assertRaisesRegex(projection.ProjectionError, "different module"):
-            projection.project(self.root, MODULE, output_root, check=False)
+    def test_doorstop_links_and_invalid_uids_fail_standard_validation(self) -> None:
+        item = self.item("QAU001")
+        self.save_item(item, links=["MISSING001"])
+        with self.assertRaises(projection.ProjectionError):
+            projection.project(self.root)
+        item = self.item("QAU001")
+        self.save_item(item, links=[])
 
-        self.set_item(target, "module", MODULE)
-        self.set_item(target, "references", [{"path": RATIONALE_SOURCE, "type": "file"}])
-        self.set_item(target, "rationale", "QAU031")
-        self.save_item(target)
-        with self.assertRaisesRegex(projection.ProjectionError, "cannot point to another rationale item"):
-            projection.project(self.root, MODULE, output_root, check=False)
-        self.assertFalse(output_root.exists())
+        with self.assertRaises(doorstop.DoorstopError):
+            UID("bad").check()
 
-    def test_nonselected_module_source_mismatch_fails_closed(self) -> None:
-        self.add_other_module_item()
-        wrong_source = self.root / "rules/domains/education/wrong.md"
-        wrong_source.write_text("Fixture decoy source.\n", encoding="utf-8", newline="\n")
-        item = next(
-            item
-            for item in self.document()
-            if item.get("module") == "domains/education/course-purpose.md"
-        )
-        self.set_item(item, "references", [{"path": "rules/domains/education/wrong.md", "type": "file"}])
-        self.save_item(item)
-        output_root = self.temp_root / "nonselected-mismatch-output"
-        with self.assertRaisesRegex(projection.ProjectionError, "must be exactly"):
-            projection.project(self.root, MODULE, output_root, check=False)
-        self.assertFalse(output_root.exists())
-
-    def test_doorstop_cli_validates_duplicate_ids_invalid_ids_and_links(self) -> None:
         doorstop_cli = Path(sys.executable).with_name("doorstop.exe")
         self.assertTrue(doorstop_cli.is_file())
-
         duplicate = self.root / "requirements" / "QAU001.yaml"
         shutil.copy2(self.root / "requirements" / "QAU001.yml", duplicate)
         result = subprocess.run(
@@ -406,21 +587,14 @@ class QuestionRequirementsTests(unittest.TestCase):
         self.assertIn("QAU001", result.stdout + result.stderr)
         duplicate.unlink()
 
-        with self.assertRaises(doorstop.DoorstopError):
-            UID("bad").check()
-
-        item = self.document().find_item("QAU001")
-        with contextlib.chdir(self.root):
-            item.set_attributes({"links": ["MISSING001"]})
-        result = subprocess.run(
-            [str(doorstop_cli), "-e", "-j", str(self.root), "-F"],
-            cwd=self.root,
-            capture_output=True,
-            text=True,
-            check=False,
+    def test_nonmigrated_rule_file_remains_unchanged(self) -> None:
+        before = (self.root / "rules/domains/education/course-purpose.md").read_bytes()
+        self.generate()
+        self.assertEqual(
+            (self.root / "rules/domains/education/course-purpose.md").read_bytes(),
+            before,
         )
-        self.assertNotEqual(result.returncode, 0)
-        self.assertIn("MISSING", result.stdout + result.stderr)
+        self.assertNotIn("rules/domains/education/course-purpose.md", self.manifest_entries())
 
 
 if __name__ == "__main__":
