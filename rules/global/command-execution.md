@@ -7,6 +7,9 @@
   access or report blocker and stop dependent work. Third-party failures:
   check latest stable when relevant, document persistent limits, use
   deterministic workarounds.
+  For transient connection or pre-execution check failures, confirm
+  non-execution, then retry through the same prescribed route. Reconcile
+  uncertain outcomes before retrying; avoid duplicate execution.
 - Before dependent commands check dependencies/cache against manifest/lockfile;
   prepare missing ones in-task, prefer repo installers. On failure identify
   cause; try permitted compatible dependencies/cache or approved host retry
@@ -36,8 +39,9 @@
 
 ## Windows
 
-- Native PowerShell, pwsh or powershell -File; preserve failures. Console
-  children headless. Verify final absolute targets
+- Prefer native PowerShell (pwsh or powershell -File); use cmd.exe when
+  required by command syntax or launch method. Preserve exit codes and failure
+  propagation. Console children headless. Verify final absolute targets
   before destructive operations. Name browser sessions where supported; close
   owned sessions. Follow command-execution skill for launch/encoding/browser
   recovery/deletion/Git prompts; if unavailable, verify procedures without
@@ -45,7 +49,7 @@
 
 ## Sandbox
 
-- Default MXC. Pre-escalate only with evidence of same scoped operation or
+- Pre-escalate only with evidence of same scoped operation or
   required child of original full suite failing under same backend/version/
   OS/environment. Auth/network/timeout/lock/config errors alone aren't MXC or
   OS permission signatures. No blanket escalation.

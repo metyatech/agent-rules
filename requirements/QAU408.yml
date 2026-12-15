@@ -5,11 +5,11 @@ level: 1.408
 links: []
 module: rules/global/command-execution.md
 normative: true
-rationale: null
+rationale: QAU530
 ref: ''
-reviewed: QhxH1ZtNgYdMVMU-Kitx_scKWLN2wG2abyHsxxbVYLY=
+reviewed: VJXd4dmboQMt64kirfjKnX2_oB-VUSmW8Zk68gvGgro=
 text: |
-  - Default MXC. Pre-escalate only with evidence of same scoped operation or
+  - Pre-escalate only with evidence of same scoped operation or
     required child of original full suite failing under same backend/version/
     OS/environment. Auth/network/timeout/lock/config errors alone aren't MXC or
     OS permission signatures. No blanket escalation.
