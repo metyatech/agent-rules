@@ -3,13 +3,11 @@ derived: false
 header: ''
 level: 1.1
 links: []
-module: domains/education/question-authoring.md
+module: rules/domains/education/question-authoring.md
 normative: false
 rationale: null
 ref: ''
-references:
-- path: rules/domains/education/question-authoring.md
-  type: file
-reviewed: Cq_eao5mvbm-TYnjAgID_x2gmckzxtqDPq7U1EwN64Y=
+references: []
+reviewed: Vjr03cAvSE8-G-XXpLaJ-Uq7T2NABQgzZ7mcsDCHBuI=
 text: |
   # Educational Question Authoring

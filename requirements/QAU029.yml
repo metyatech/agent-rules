@@ -3,14 +3,12 @@ derived: false
 header: ''
 level: 1.29
 links: []
-module: domains/education/question-authoring.md
+module: rules/domains/education/question-authoring.md
 normative: true
 rationale: null
 ref: ''
-references:
-- path: rules/domains/education/question-authoring.md
-  type: file
-reviewed: HsbVlJnkvxmXlXKrmf08UZXm6IQlEz-z58g_0-SeeMQ=
+references: []
+reviewed: BERafAttf9XD35F-TeBtvGXgfd1NJT-ODhg9HcYRHss=
 text: |
   - When a starter is provided, assume learners have only
     the starter and the question text. Clearly identify the

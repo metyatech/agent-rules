@@ -3,14 +3,12 @@ derived: false
 header: ''
 level: 1.15
 links: []
-module: domains/education/question-authoring.md
+module: rules/domains/education/question-authoring.md
 normative: true
 rationale: null
 ref: ''
-references:
-- path: rules/domains/education/question-authoring.md
-  type: file
-reviewed: EPs1tKGk4xDqJAMMZdod5pSeZowdHMxt37ZntAKaHao=
+references: []
+reviewed: vZDRjl-z5czItTHSrgYLoGjpgaxJXhAZxLr8o6VR_Xc=
 text: |
   - Questions, prompts, options, answers, scoring criteria, and explanations MUST
     NOT introduce, require, or casually reference untaught concepts, features,

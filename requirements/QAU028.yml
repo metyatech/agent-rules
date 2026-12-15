@@ -3,14 +3,12 @@ derived: false
 header: ''
 level: 1.28
 links: []
-module: domains/education/question-authoring.md
+module: rules/domains/education/question-authoring.md
 normative: false
 rationale: null
 ref: ''
-references:
-- path: rules/domains/education/question-authoring.md
-  type: file
-reviewed: jQyFexk0Em60kcxuFqUoE5xihdoMPPly80Be_Oi3a0U=
+references: []
+reviewed: PpbzNOxAPRP5zlv9np5iciOiMk9a2_AhFW60YSgMwr8=
 text: |
   - For hands-on or creation tasks involving multiple steps,
     order the steps so learners can implement a small part,

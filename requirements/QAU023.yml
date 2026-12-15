@@ -3,14 +3,12 @@ derived: false
 header: ''
 level: 1.23
 links: []
-module: domains/education/question-authoring.md
+module: rules/domains/education/question-authoring.md
 normative: true
 rationale: null
 ref: ''
-references:
-- path: rules/domains/education/question-authoring.md
-  type: file
-reviewed: DabBbD-A1fJWuNEJaUrIaTODOwYGIQB8Migj51R2Yhc=
+references: []
+reviewed: n4WQBoW4x2so99OV6QElDq506cuqbcSBGDj1nZb1Z9o=
 text: |
   - Fill-in questions MUST specify the expected answer format and any forbidden or
     equivalent answers when ambiguity is likely.

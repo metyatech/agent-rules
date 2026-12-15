@@ -3,14 +3,12 @@ derived: false
 header: ''
 level: 1.17
 links: []
-module: domains/education/question-authoring.md
+module: rules/domains/education/question-authoring.md
 normative: true
 rationale: null
 ref: ''
-references:
-- path: rules/domains/education/question-authoring.md
-  type: file
-reviewed: cJUxIJwHQwdUGurUEzz7FYo8Ai624lHJpPN2d0RuCnM=
+references: []
+reviewed: NqAISXPMjxVQneCXnOFJqqZZZaURx8zJTsFpwLDaPvw=
 text: |
   - For technical execution or appearance claims, actively seek a plausible
     counterexample that satisfies all stated conditions but makes the marked

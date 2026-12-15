@@ -3,14 +3,12 @@ derived: false
 header: ''
 level: 1.9
 links: []
-module: domains/education/question-authoring.md
+module: rules/domains/education/question-authoring.md
 normative: true
 rationale: null
 ref: ''
-references:
-- path: rules/domains/education/question-authoring.md
-  type: file
-reviewed: Q3UVKmDe2YtYN4WgPcGtJRss2QJZp16lK9TYkyjJ988=
+references: []
+reviewed: ztRcXDT9kXwYDOftGIkeuCWfhASqsd0nafeJrP7klJQ=
 text: |
   - Prompts MUST be answerable from the question context without relying on
     hidden classroom-event memory.

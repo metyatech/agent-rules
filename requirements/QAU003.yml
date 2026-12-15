@@ -3,14 +3,12 @@ derived: false
 header: ''
 level: 1.3
 links: []
-module: domains/education/question-authoring.md
+module: rules/domains/education/question-authoring.md
 normative: false
 rationale: null
 ref: ''
-references:
-- path: rules/domains/education/question-authoring.md
-  type: file
-reviewed: pH-2jEH5H48q2tmGuHbwERgUARXPfO14ZHT7Gv42wxY=
+references: []
+reviewed: sZ_GsjfBTiaNnPy3KKzBHRJp8jIJLfdsheiJocgBqns=
 text: |
   - Apply Cognitive Load Theory: reduce extraneous load by making prompts
     self-contained, explicit, and free of source-document references.

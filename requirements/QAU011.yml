@@ -3,14 +3,12 @@ derived: false
 header: ''
 level: 1.11
 links: []
-module: domains/education/question-authoring.md
+module: rules/domains/education/question-authoring.md
 normative: true
 rationale: null
 ref: ''
-references:
-- path: rules/domains/education/question-authoring.md
-  type: file
-reviewed: dYcUpvPmRy63j0xiO5Blgz9XVxUspXA0oI7xJpAwr5o=
+references: []
+reviewed: OGE7LYkty9BdLgdsT5OOuuaWeOIFUr0N_Js6fiy0l3I=
 text: |
   - For every factual claim about an assessed target, its initial state, or its
     result in prompts, choices, answers, or explanations, verify that the claim

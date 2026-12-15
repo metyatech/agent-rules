@@ -3,14 +3,12 @@ derived: false
 header: ''
 level: 1.22
 links: []
-module: domains/education/question-authoring.md
+module: rules/domains/education/question-authoring.md
 normative: true
 rationale: null
 ref: ''
-references:
-- path: rules/domains/education/question-authoring.md
-  type: file
-reviewed: I38bFKYav1SllfUGn1EjlcLjaCSruR2zT8AMtL8oOWA=
+references: []
+reviewed: 6YFTalP0ClgYZrwZn_PEtCjDfELTSNwBo6GPFqofevM=
 text: |
   - Multiple-choice distractors MAY be obviously wrong only when the learning
     objective is basic vocabulary recognition for first exposure.
