@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.528
+links: []
+module: rules/global/posture-and-delivery.md
+normative: true
+rationale: QAU529
+ref: ''
+reviewed: 0sSVtVNYrJ8dOIJXT9wSWfgQid1MxZwOh5cy2t-9bFM=
+text: |
+  - Before execution, determine the concrete targets, actions,
+    deliverables, and completion criteria. Resolve actionable
+    uncertainties through investigation and judgment. Reassess
+    the plan when material premises change.

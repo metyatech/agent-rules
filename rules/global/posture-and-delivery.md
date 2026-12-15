@@ -43,3 +43,7 @@
 - Failing PRs with known automated fixes: apply, reverify, commit, push.
   PR feedback pre-approved; loop until no actionable feedback or irreducible
   blocker requires user input. See pr-review-workflow.
+- Before execution, determine the concrete targets, actions,
+  deliverables, and completion criteria. Resolve actionable
+  uncertainties through investigation and judgment. Reassess
+  the plan when material premises change.
