@@ -7,6 +7,7 @@ import hashlib
 import shutil
 import subprocess
 import sys
+import sysconfig
 import tempfile
 import unittest
 from pathlib import Path
@@ -591,8 +592,8 @@ class QuestionRequirementsTests(unittest.TestCase):
         with self.assertRaises(doorstop.DoorstopError):
             UID("bad").check()
 
-        doorstop_cli = Path(sys.executable).with_name("doorstop.exe")
-        self.assertTrue(doorstop_cli.is_file())
+        doorstop_cli = shutil.which("doorstop", path=sysconfig.get_path("scripts"))
+        self.assertIsNotNone(doorstop_cli, "Doorstop CLI missing from Python scripts directory")
         duplicate = self.root / "requirements" / "QAU001.yaml"
         shutil.copy2(self.root / "requirements" / "QAU001.yml", duplicate)
         result = subprocess.run(
