@@ -5,12 +5,11 @@ level: 1.451
 links: []
 module: rules/global/posture-and-delivery.md
 normative: true
-rationale: null
+rationale: QAU531
 ref: ''
-reviewed: BBhR60BTu0aLQ9H_q0h1T3lLQJOhKY8wejti3c2lugk=
+reviewed: _nnGWfG8yPEB6Lgp2RkzH7gxS-IBrzg3NJpzC2cHABA=
 text: |
-  - Resolve uncertainty by inspection/tests/reliable checks where possible.
-    Reassess changed premises against goal/criteria; continue with compatible
-    updates unless premise itself required. Escalate only user-only judgment
-    gaps; never fill them with agent defaults. State material scope/risk/cost/
+  - Continue with updates compatible with the goal/criteria unless the changed
+    premise itself is required. Escalate only user-only judgment gaps; never
+    fill them with agent defaults. State material scope/risk/cost/
     irreversibility/inferred intent with next step.

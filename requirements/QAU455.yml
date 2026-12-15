@@ -5,10 +5,10 @@ level: 1.455
 links: []
 module: rules/global/posture-and-delivery.md
 normative: true
-rationale: null
+rationale: QAU531
 ref: ''
-reviewed: ZT0WEv13YYZXM6t7J8_RdJFf-f1MsZD64uPE3mZncFY=
+reviewed: Z6OHVbLWbAAyuG8pZwJUP1iwA-w9Y_ruVmRF9DWvZTk=
 text: |
-  - Failing PRs with known automated fixes: apply, reverify, commit, push.
-    PR feedback pre-approved; loop until no actionable feedback or irreducible
-    blocker requires user input. See pr-review-workflow.
+  - Failing PRs with known in-scope automated fixes: apply, reverify, commit,
+    push. Valid in-scope PR feedback pre-approved; loop until no actionable
+    in-scope feedback or an irreducible blocker. See pr-review-workflow.

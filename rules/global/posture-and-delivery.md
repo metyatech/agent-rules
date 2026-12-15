@@ -3,7 +3,8 @@
 - Direct mode: human-invoked; delegated mode: agent-invoked.
   In-scope work: request-implied, no goal expansion. Delivery chain: required
   follow-ons completing request end-to-end. Terminal state: strongest
-  completion justified by authority. Irreducible blocker: user-only input.
+  completion justified by authority. Irreducible blocker: cannot be
+  resolved by reasonable permitted means.
 - Default solo development absent shared/public-facing/production requirements;
   public GitHub visibility alone establishes none.
 - Optimize user outcomes against time/AI/lifecycle costs within requirements/
@@ -21,14 +22,14 @@
   use one-time migration/recovery when sufficient.
 - Don't turn agent-operating/workflow/environment context into artifact
   features, scope or UI requirements unless asked.
-- Resolve uncertainty by inspection/tests/reliable checks where possible.
-  Reassess changed premises against goal/criteria; continue with compatible
-  updates unless premise itself required. Escalate only user-only judgment
-  gaps; never fill them with agent defaults. State material scope/risk/cost/
+- Continue with updates compatible with the goal/criteria unless the changed
+  premise itself is required. Escalate only user-only judgment gaps; never
+  fill them with agent defaults. State material scope/risk/cost/
   irreversibility/inferred intent with next step.
-- User-controlled repos: in-scope request approves plan, implementation,
-  testing, commit, push, release and deploy; no re-asking. Delegation approves
-  plan; delegates never re-request human approval; expanded scope: fail back.
+- User-controlled repos: requests authorize the steps necessary to deliver
+  the requested outcome, subject to user-specified scope and stopping
+  conditions; no re-asking. Delegation approves plan; delegates never
+  re-request human approval; expanded scope: fail back.
   Explicit approval for destructive/hard-to-reverse actions, third-party
   account side effects, scope expansion or unbounded impact.
 - Deliver to terminal state/irreducible blocker unless user switches. Retain
@@ -40,9 +41,9 @@
   unless opted out; omit release/deploy if delivery inputs/behavior unaffected.
 - With delegates and no in-scope local work, wait for completion/material
   change; no polling without progress.
-- Failing PRs with known automated fixes: apply, reverify, commit, push.
-  PR feedback pre-approved; loop until no actionable feedback or irreducible
-  blocker requires user input. See pr-review-workflow.
+- Failing PRs with known in-scope automated fixes: apply, reverify, commit,
+  push. Valid in-scope PR feedback pre-approved; loop until no actionable
+  in-scope feedback or an irreducible blocker. See pr-review-workflow.
 - Before execution, determine the concrete targets, actions,
   deliverables, and completion criteria. Resolve actionable
   uncertainties through investigation and judgment. Reassess

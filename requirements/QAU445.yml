@@ -5,11 +5,12 @@ level: 1.445
 links: []
 module: rules/global/posture-and-delivery.md
 normative: true
-rationale: null
+rationale: QAU531
 ref: ''
-reviewed: mmbP5jOEZ6h0uaxzB4-z2poZikN-X-Buczy5BbPs2iM=
+reviewed: dtqovUkcbSviwNyhmLwKyv-yMe00OUfE_DbwFATxqfk=
 text: |
   - Direct mode: human-invoked; delegated mode: agent-invoked.
     In-scope work: request-implied, no goal expansion. Delivery chain: required
     follow-ons completing request end-to-end. Terminal state: strongest
-    completion justified by authority. Irreducible blocker: user-only input.
+    completion justified by authority. Irreducible blocker: cannot be
+    resolved by reasonable permitted means.
