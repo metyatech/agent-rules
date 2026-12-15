@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.161
+links: []
+module: rules/domains/course-exams/repository-structure.md
+normative: true
+rationale: null
+ref: ''
+reviewed: -lN1rRaPmH7ZEcrs8DFbleGOPMLrmeQrsweIg5HsDaE=
+text: |
+  - Course assessment source files MUST use the common migrated Markdown/QTI
+    assessment format.

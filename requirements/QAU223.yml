@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.223
+links: []
+module: rules/domains/markdown-to-qti/project.md
+normative: false
+rationale: null
+ref: ''
+reviewed: wKW6SXC2f4z-XwwFJw15RoWXlqjvzyWty9vRFYI81HQ=
+text: |
+  ## Markdown and HTML presentation conversion

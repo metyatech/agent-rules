@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.74
+links: []
+module: rules/domains/course-docs/repository-and-site.md
+normative: true
+rationale: null
+ref: ''
+reviewed: AKQx_vJzgvuXBFkAqhB1OGkPk0kACkw9sGFvCtPmqaY=
+text: |
+  - Site/platform cross-boundary changes MUST be committed and verified atomically
+    in the same repository. Platform, site, course build, and end-to-end
+    verification MUST run together for changes crossing this boundary.

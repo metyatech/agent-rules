@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.194
+links: []
+module: rules/domains/dotfiles/agent-dotfiles.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 5QIWctsEJL_067-Om7ZXaaLo7uqIZqBCg85HqshdEi0=
+text: |
+  - Keep repo-managed versus locally preserved boundaries aligned with `README.md`.

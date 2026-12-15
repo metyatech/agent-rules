@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.337
+links: []
+module: rules/domains/unreal/fab-publishing.md
+normative: true
+rationale: null
+ref: ''
+reviewed: roiVcn277RU1njCQFAyUPgUnrW8Hpjxz33Nd59_VGVg=
+text: |
+  - Technical validation or media-design PASS MUST NOT be represented as evidence
+    that a listing is sales-optimal.
+  - A sales-optimization PASS represents the best-supported current pre-launch
+    treatment, not proven sales lift or guaranteed optimality.

@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.163
+links: []
+module: rules/domains/course-exams/repository-structure.md
+normative: true
+rationale: null
+ref: ''
+reviewed: VycgwhB571tv6AWDUw5iXXnaTMS6whgP5f9w1dzJR-A=
+text: |
+  - Weekly quiz, exam, and preparation-set behavior MUST be distinguished by
+    workflow context, not by adding legacy manifest `type` fields.

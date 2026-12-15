@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.281
+links: []
+module: rules/domains/skill/repository.md
+normative: true
+rationale: null
+ref: ''
+reviewed: 27d2UyeBlkc-vh4-42HMCE9yih_wR1f8QDimtRK_Ink=
+text: |
+  - `description` MUST explain trigger conditions.

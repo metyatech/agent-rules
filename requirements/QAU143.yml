@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.143
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: 5yS-pd_8WGtGk6OntUK2ZlD4EHuNjQzPrBrxiNw-zIA=
+text: |
+  - Submission questions MUST NOT contain `## Scoring`, and submission manifest
+    items MUST NOT contain `points`.

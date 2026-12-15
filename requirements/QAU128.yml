@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: 1.128
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: wxk9vAcVl-S4eDII7BRybkjlX-Iygehsx5oNAB9WksQ=
+text: |
+  - Scoring criterion IDs are FORBIDDEN. Scoring criterion text is NOT a key.
+    Correspondence between a `## Scoring` bullet and its `points` entry is by array
+    index only.
+  - The manifest `id` of an item is the QTI item XML filename and the QTI item
+    identifier.
+  - Item order in the manifest is the assessment-test order.

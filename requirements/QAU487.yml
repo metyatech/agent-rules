@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.487
+links: []
+module: rules/global/rule-system.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 3UPYVEBFFesQ8sp1U2CUFEoutq5liSxav9yGyewP1FI=
+text: |
+  - Never edit generated AGENTS.md or CLAUDE.md directly.

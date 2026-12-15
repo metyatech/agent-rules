@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.63
+links: []
+module: rules/domains/course-docs/authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: QUWfa5fF5yPNt86ZSmqpdkb3clw327GYXUfK0qirbKI=
+text: |
+  - Exercise headings SHOULD identify the task; numbering is optional, for
+    example `### 演習1：価格だけ色を変える`. Extension headings MUST make the
+    extension task explicit. Exercise statements MUST give the expected result,
+    success criteria, and enough context to start without guessing. Extension
+    exercises MUST be optional and not required for base lesson completion.

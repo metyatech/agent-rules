@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.99
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: MmM7pdFE6-xyWFqjiw_8c7Ckl1BipSZdqlJ-MU6M8I4=
+text: |
+  - `${...}` MUST NOT be used for cloze answers or any other answer placeholder.
+  - Cloze answer markers are active only in `question_type: cloze`.

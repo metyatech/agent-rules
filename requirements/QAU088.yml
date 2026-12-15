@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.88
+links: []
+module: rules/domains/course-docs/repository-and-site.md
+normative: true
+rationale: null
+ref: ''
+reviewed: knXAz8DJbWq7VC3NPWpbydVYOH2dE2r2f8mdpDKHQAc=
+text: |
+  - `_meta.ts` MUST be used for grouping-only folder labels, not for overriding
+    ordinary page titles.

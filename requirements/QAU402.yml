@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: 1.402
+links: []
+module: rules/global/command-execution.md
+normative: false
+rationale: null
+ref: ''
+reviewed: e9hv42fIx3LAlMICxvhkQeknEsBeOUzhCSZFT9e4Tzg=
+text: |
+  - Expired external auth: try bounded safe recovery via existing sessions or
+    provider-standard flows before requesting only necessary user input; confirm
+    recovery before resuming. Not every 403 means expiry. Blocked Google/Apple/
+    Microsoft/GitHub login: hand off only IdP step to real browser; resume after
+    redirect. Never bypass authorization, anti-automation or embedded-browser
+    restrictions.

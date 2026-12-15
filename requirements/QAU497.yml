@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.497
+links: []
+module: rules/global/runtime-reliability.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 8nCca4NC08B02naAus209DxdnWl5EXWt_7izVY83Dvc=
+text: |
+  - Never block async APIs or use sync I/O where responsiveness expected, nor
+    rely on timing luck, partial staging, nondeterministic ordering or loosely
+    bounded waits when deterministic design available.

@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.76
+links: []
+module: rules/domains/course-docs/repository-and-site.md
+normative: true
+rationale: null
+ref: ''
+reviewed: ynwXW7ekXA_qWdf2AV-DtvCm6SUnO_OID44d96jV87I=
+text: |
+  - The archived `metyatech/course-docs-platform` repository is historical only.
+    Active code MUST NOT depend on it through Git, GitHub SHA dependencies,
+    submodules, or subtree synchronization.

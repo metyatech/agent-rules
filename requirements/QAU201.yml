@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.201
+links: []
+module: rules/domains/education/course-purpose.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 0E7gE-qcECLOHJyoUXvtlM2WD5k42JQDo-hDmwaB2CY=
+text: |
+  - Evaluate content, sequencing, learning activities, and assessments against
+    the purpose and intended outcomes, even when course time is insufficient to
+    fully reach them.

@@ -1,0 +1,21 @@
+active: true
+derived: false
+header: ''
+level: 1.226
+links: []
+module: rules/domains/markdown-to-qti/project.md
+normative: true
+rationale: null
+ref: ''
+reviewed: uQod8vskoFExGUf7_ou_nYn3sKxcaeciObVe40k-yZk=
+text: |
+  - Retired qti-prefixed presentation aliases are FORBIDDEN: `qti-p`,
+    `qti-h1`–`qti-h6`, `qti-div`, `qti-em`, `qti-strong`, `qti-del`, `qti-a`,
+    `qti-blockquote`, `qti-ul`, `qti-ol`, `qti-li`, `qti-pre`, `qti-code`,
+    `qti-table`, `qti-thead`, `qti-tbody`, `qti-tfoot`, `qti-tr`, `qti-th`,
+    `qti-td`, `qti-img`, `qti-br`, and `qti-hr`. Do not restore or support
+    compatibility shims for these retired aliases; `qti-*` remains reserved for
+    actual QTI-specific elements and interactions.
+  - Preserve representable authored hierarchy, nesting, whitespace, and
+    attributes, including `style`, `class`, `id`, `title`, `aria-*`, and `data-*`,
+    subject to QTI/XML/content-model constraints.

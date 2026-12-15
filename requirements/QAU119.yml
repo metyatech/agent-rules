@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.119
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: VbZET_MyXhQE0K82p1ez_oas92YjjV4oX6IVy17zyd0=
+text: |
+  - Each item MUST contain `id` and `ref`, and MAY contain `points`.

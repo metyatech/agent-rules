@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.342
+links: []
+module: rules/domains/unreal/fab-publishing.md
+normative: true
+rationale: null
+ref: ''
+reviewed: HrpbyjMxItJk_ZEK-6VdpW7pFpn-jV_aK7x3EnEjsrg=
+text: |
+  - If approval-bound artifact bytes, hash, path, or order changes, prior Human
+    Approval MUST NOT be treated as valid.

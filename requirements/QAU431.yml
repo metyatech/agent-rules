@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.431
+links: []
+module: rules/global/gui-standards.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 1OHLGHwdjhkFPgbF6Y0aDCtLdzRIoyR-ETM-Q3krSy8=
+text: |
+  - For new/major flows, layout changes or high-consequence paths, walk through
+    the visible UI, review whole-screen screenshots at relevant viewport sizes
+    (including reduced width where applicable), and check keyboard/focus.
+    For isolated changes verify affected controls, flow or layout only.

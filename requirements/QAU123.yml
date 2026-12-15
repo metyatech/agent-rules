@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.123
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: DOp4FSBRnUs3axUeiDQu-XSsQicTPVnenLYSlpy9wpo=
+text: |
+  - `ref` MUST resolve to an existing file.

@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: '1.460'
+links: []
+module: rules/global/quality-and-verification.md
+normative: false
+rationale: null
+ref: ''
+reviewed: FA2DayesbdIcftR9syvY_TTlPSM_xLPk1ft6NQ6zbns=
+text: |
+  - Reuse sufficient passing evidence across local/CI/release checks, agents/
+    reviews/investigations with unchanged relevant inputs/dependencies/conditions.
+    Repeat only for unmet criteria, invalidated evidence, distinct material risks
+    or mandatory gates; revalidate affected claims only; stop when satisfied.

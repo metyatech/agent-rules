@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.113
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: rxNr0O0kgdrWSOkHsH5FPBkArC3VOp7nqT5J-gRokAc=
+text: |
+  - The manifest is `assessment.yaml`.
+  - Manifests MUST contain `items` and `time_limit_seconds`; they MAY contain `score_cap`.

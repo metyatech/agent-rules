@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.59
+links: []
+module: rules/domains/course-docs/authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: JSCsc7ARFju7pUcaPySi1Zpqab4QXMIKN1bvU50Ncdw=
+text: |
+  - Answers MUST provide feedback that lets learners understand correctness.
+    Answers MAY be concise for simple, self-explanatory tasks when additional
+    explanation adds no learning value. Explain the reasoning or address a likely
+    misconception when it helps the learner; do not invent a misconception.

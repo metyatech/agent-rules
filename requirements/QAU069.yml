@@ -1,0 +1,21 @@
+active: true
+derived: false
+header: ''
+level: 1.69
+links: []
+module: rules/domains/course-docs/repository-and-site.md
+normative: true
+rationale: null
+ref: ''
+reviewed: SI9y5BlOETuNBuE8-Zdy1var3vGBEUJR6_ZKTZ_GDC4=
+text: |
+  - `metyatech/course-docs-site` is the Course Docs monorepo and the only runnable
+    Next.js/Nextra course site app. The runnable site remains at the repository
+    root.
+  - `packages/platform` is the internal workspace package named
+    `@metyatech/course-docs-platform`.
+  - The monorepo MUST keep a single root `package-lock.json`; workspace packages
+    MUST NOT contain their own lockfiles.
+  - `packages/platform` owns shared MDX components, remark/rehype configuration,
+    webpack asset rules, reusable Next app factories/routes, and shared
+    course-site behavior.

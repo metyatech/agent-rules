@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.71
+links: []
+module: rules/domains/course-docs/repository-and-site.md
+normative: true
+rationale: null
+ref: ''
+reviewed: -XCky5K5YDGHPMRq7YAuYvkTZh6xzrOf6THPFr7RtGY=
+text: |
+  - Shared Course Docs runtime/components MUST NOT derive domain-specific learner-facing
+    prompts, labels, explanations, or feedback from generic response/evaluator kinds.
+    Required instructional meaning belongs in validated authored content; generic
+    platform/accessibility fallbacks must remain neutral and never misstate the task.

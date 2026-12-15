@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.103
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: 3ROQKvBvBO89jOH2Xk7-VEEIo4H2-aP91wAarhkBaXQ=
+text: |
+  - Markdown and normal raw HTML MAY be mixed in `## Prompt`, `## Options`,
+    `## Scoring`, and `## Explanation`. Raw HTML is the generic first-class
+    mechanism for authored presentation; do not invent special one-off markup
+    syntax where ordinary HTML can express it.

@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.192
+links: []
+module: rules/domains/dotfiles/agent-dotfiles.md
+normative: false
+rationale: null
+ref: ''
+reviewed: pl4kG_99hIrY7iwZ_1ZI_dfkvbLoh_l85PSUCfYHULg=
+text: |
+  - Prefer `pwsh -File .\apply.ps1` for real chezmoi deployment checks.

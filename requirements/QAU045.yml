@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.45
+links: []
+module: rules/domains/course-docs/authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: bPo1CAiVbOLGUlEuLfTAQYONYolYgIGBTm_8rNSzzIU=
+text: |
+  - Learner-facing HTML examples MUST use normal HTML void elements without
+    XHTML-style trailing slashes, such as `<input>` rather than `<input />`. This
+    applies to HTML code fences and sample/complete files, not MDX/JSX components.

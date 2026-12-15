@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.333
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: nEGI-iaPLi-3e1Bn1IZFzgDEqiwtnuzxBw8BDE1QuHM=
+text: |
+  - Tests should avoid Engine internal/private headers/APIs; prefer public `U*`
+    APIs. If internals are unavoidable, isolate and document why.

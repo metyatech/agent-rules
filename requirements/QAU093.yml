@@ -1,0 +1,33 @@
+active: true
+derived: false
+header: ''
+level: 1.93
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: false
+rationale: null
+ref: ''
+reviewed: Mig3Es--spK_610duL10_OpkTM2wiNwnFAlEgqhKh7k=
+text: |
+  ```md
+  ---
+  question_type: descriptive
+  time_budget_seconds: 180
+  ---
+
+  # Title
+
+  ## Prompt
+
+  ...
+
+  ## Explanation
+
+  ...
+
+  ## Scoring
+
+  - ブラケット記法を使う場面を説明している
+  - 2つの記法でプロパティを参照する関係を説明している
+  - キーの指定方法の違いを説明している
+  ```

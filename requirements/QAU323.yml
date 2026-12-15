@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.323
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: OoaOURzTQl3NX99wqfqfjYND4st4B_fLjR7IuOl-zGg=
+text: |
+  - Minimize Tick; prefer timers/delegates; avoid blocking I/O on the game thread.

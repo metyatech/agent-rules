@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: 1.472
+links: []
+module: rules/global/release-and-publication.md
+normative: true
+rationale: null
+ref: ''
+reviewed: 9UeeyvXCSF8RDF11furCCUhvl0uJiAQvmeuSMyaCm7Q=
+text: |
+  - Every published artifact MUST include a LICENSE file with
+    `metyatech` as the copyright holder.
+  - Exclude non-deliverable build/test outputs and local config.
+    Verify published artifacts against their delivery contract.
+  - For versioned releases, document the versioning policy and breaking changes;
+    align the release version with its Git tag.

@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.92
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: false
+rationale: null
+ref: ''
+reviewed: aDo94f4i9eMjJcXhvIpKN8DsjbDw2Nn8slwn0WjEzhY=
+text: |
+  - When creating or editing Markdown questions, quizzes, exams, or preparation
+    question sets, use the common Markdown question format below. Small quizzes,
+    exams, and preparation question collections share this format.

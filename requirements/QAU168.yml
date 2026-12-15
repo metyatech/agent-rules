@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.168
+links: []
+module: rules/domains/course-exams/repository-structure.md
+normative: true
+rationale: null
+ref: ''
+reviewed: cy3yxze_FdnoKp102QjpMmW5bCrp738gVDX-Opr2iAs=
+text: |
+  - Validation MUST refuse cross-kind refs: quizzes may reference only
+    `question-bank/quizzes/`, exams only `question-bank/exams/`, and submissions
+    only `question-bank/submissions/`.

@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.395
+links: []
+module: rules/global/ci-and-billing.md
+normative: false
+rationale: null
+ref: ''
+reviewed: qI6wlRterCQxCwQjOfRKIRvGGcnMsSUDUa8d9yhoAws=
+text: |
+  Procedures: code-quality-setup.

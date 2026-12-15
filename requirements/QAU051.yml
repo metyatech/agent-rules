@@ -1,0 +1,18 @@
+active: true
+derived: false
+header: ''
+level: 1.51
+links: []
+module: rules/domains/course-docs/authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: XCFJc3YFAu8oFcRUvAWlPhyJNq5sS2pDcHt2_Aj5ffQ=
+text: |
+  - A Learning Unit is a canonical objective or capability with a stable ID.
+    Define each Unit exactly once in the course-root `learning-units.yaml`; do not
+    duplicate its `objective` in MDX.
+  - Units MAY have parent-child hierarchy. The platform derives Composite status
+    for Units with children and Leaf status for Units without children. A
+    Composite MAY have no direct Event; each Leaf MUST have Learning Event
+    coverage.

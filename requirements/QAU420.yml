@@ -1,0 +1,18 @@
+active: true
+derived: false
+header: ''
+level: '1.420'
+links: []
+module: rules/global/engineering-standards.md
+normative: false
+rationale: null
+ref: ''
+reviewed: --YIs1IQpPetSRw-pHeuwrdQyJ7t4G-RFSo5hKKtW3M=
+text: |
+  - Justify feature/restriction changes/retention by concrete need, reachable
+    failures, existing guarantees, cost/benefit, valid-flow harm. Prohibit only
+    plausible/selectable concretely harmful paths not already prevented.
+    Inspect constraints; prefer sufficient removal/generalization over special
+    cases; remove obsolete restrictions/redundant checks. Validate appropriate
+    boundaries; preserve specified behavior and input-shape/authorization/
+    state-transition validation. Explain behavior/purpose/removal impact to users.

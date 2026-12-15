@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: 1.406
+links: []
+module: rules/global/command-execution.md
+normative: false
+rationale: null
+ref: ''
+reviewed: Ou8v02ulxQcWRkzwzLCW6CtQiY17NYSClGTIGWVx47w=
+text: |
+  - Native PowerShell, pwsh or powershell -File; preserve failures. Console
+    children headless. Verify final absolute targets
+    before destructive operations. Name browser sessions where supported; close
+    owned sessions. Follow command-execution skill for launch/encoding/browser
+    recovery/deletion/Git prompts; if unavailable, verify procedures without
+    bypassing gates.

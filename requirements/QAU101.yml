@@ -1,0 +1,20 @@
+active: true
+derived: false
+header: ''
+level: 1.101
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: RitFsynLytlVSFOyDbCLvdzm8aVJ4k41hLh9OApnDC0=
+text: |
+  - `## Scoring`, when present, MUST contain top-level `- <criterion>` bullets.
+    A criterion MAY have one `- Examples:` child indented two spaces, with one
+    or more non-empty `- <example>` children indented four spaces; no other or
+    deeper nesting is allowed. Examples
+    are ordered, illustrative, non-exhaustive, and never scored. Only criteria
+    count against manifest item `points`; an empty section or malformed example
+    block is an error.
+  - Keep educational quality rules in the education domain separate from this
+    operational Markdown/QTI format rule.

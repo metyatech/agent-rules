@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.262
+links: []
+module: rules/domains/opencode/repository.md
+normative: false
+rationale: null
+ref: ''
+reviewed: Z5zFbs_7lA0MMZXekcGQk3PPaM2F3WDmvSPCjKl8KGc=
+text: |
+  - Avoid unnecessary destructuring; use dot notation to preserve context.

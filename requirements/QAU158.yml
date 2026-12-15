@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.158
+links: []
+module: rules/domains/course-exams/repository-structure.md
+normative: true
+rationale: null
+ref: ''
+reviewed: _HIctsmZ8vmXzAPkJVTXg8Cs6fIvHVq2itludwp6FC4=
+text: |
+  - Course directories under `courses/<slug>/` MUST contain source data and
+    course-specific assessment content only.

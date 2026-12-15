@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.212
+links: []
+module: rules/domains/markdown-to-qti/project.md
+normative: true
+rationale: null
+ref: ''
+reviewed: eCWTSY8aBI15tpTaYAn2Z6W8Fc4rRoXVO1RWGEDyqyw=
+text: |
+  - This repository MUST implement an npm-installable TypeScript CLI that converts
+    Markdown content into IMS QTI 3.0.
+  - Prioritize correctness of QTI 3.0 output and a clean internal data model.

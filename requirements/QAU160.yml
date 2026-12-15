@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: '1.160'
+links: []
+module: rules/domains/course-exams/repository-structure.md
+normative: true
+rationale: null
+ref: ''
+reviewed: oDnw3DU8aBPK0OLQ0tlOJme3KM91BSObhVWKIJb4xEI=
+text: |
+  - Assessment workflow logic MUST live in root `scripts/`, root `docs/`, or `packages/assessment-tools/`.

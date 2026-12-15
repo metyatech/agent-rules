@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.502
+links: []
+module: rules/global/runtime-reliability.md
+normative: false
+rationale: null
+ref: ''
+reviewed: WW9z0l7nLDJjU_M0jxG6iAXkeNaSBI-o5K3ePW_yT3g=
+text: |
+  - User-facing multi-client/environment or persisted-state systems: claim only
+    verified environments/paths. Verify auth, billing, authorization, persistence
+    and other high-consequence journeys E2E in live/production-like conditions:
+    interruption, retry, reload, invalid input, stale state.

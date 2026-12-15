@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.391
+links: []
+module: rules/domains/xroidverse/workflow.md
+normative: false
+rationale: null
+ref: ''
+reviewed: eUjPcFpot0uI9440ACns-fOS9pJpRLg__EBye3jFUZg=
+text: |
+  - Direct commits and pushes to `develop` are permitted.

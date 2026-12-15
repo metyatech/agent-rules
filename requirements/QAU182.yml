@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.182
+links: []
+module: rules/domains/course-exams/teams-sharepoint.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 33VqNGbaChBHfX2OYCaYWd3IgI3I0rj7prfPR7DehaQ=
+text: |
+  - Consider Teams UI automation only when API-based operation is unavailable.

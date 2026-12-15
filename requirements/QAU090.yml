@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: '1.90'
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: false
+rationale: null
+ref: ''
+reviewed: qocWA017J6om7zSkUUSaDbXd3jdi7E7Em0-CZIRf5Bo=
+text: |
+  # Course Exam Markdown and QTI Format

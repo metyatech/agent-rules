@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.78
+links: []
+module: rules/domains/course-docs/repository-and-site.md
+normative: true
+rationale: null
+ref: ''
+reviewed: w1JnRGSfuX3HXi3ecxW7F05KhpPL_n12GQqXyjQCGOA=
+text: |
+  - Course content repositories are content-only. They MAY contain `content/**`,
+    static assets such as `public/img/**`, `site.config.ts`, and course-specific
+    data such as `learning-units.yaml`.

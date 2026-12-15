@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.282
+links: []
+module: rules/domains/skill/repository.md
+normative: true
+rationale: null
+ref: ''
+reviewed: MGdKJGfcCpqQXXufAiGG4JQHlxA8Rh__BthtbbldadQ=
+text: |
+  - `SKILL.md` MUST be platform-agnostic and use intent-level wording.

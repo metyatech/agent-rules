@@ -1,4 +1,4 @@
-"""Generate the migrated question-authoring rule and rationale views."""
+"""Generate Markdown views from the validated Doorstop rule requirements."""
 
 from __future__ import annotations
 
@@ -14,14 +14,28 @@ import doorstop
 
 DOORSTOP_VERSION = "3.2"
 DOCUMENT_PREFIX = "QAU"
-RULE_MODULE = PurePosixPath("rules/domains/education/question-authoring.md")
-RATIONALE_MODULE = PurePosixPath("rationale/domains/education/question-authoring.md")
+DOCUMENT_DIGITS = 3
 MANIFEST_PATH = PurePosixPath("generated-rules.sha256")
 REQUIREMENTS_PATH = PurePosixPath("requirements")
+DOORSTOP_CONFIG = PurePosixPath("requirements/.doorstop.yml")
 GENERATOR_PATH = PurePosixPath("tools/publish_question_requirements.py")
 DEPENDENCIES_PATH = PurePosixPath("tools/requirements-doorstop.txt")
-MANAGED_MODULES = (RULE_MODULE, RATIONALE_MODULE)
+_ITEM_FILENAME = re.compile(r"QAU[0-9]{3}\Z")
 _SHA256_LINE = re.compile(r"([0-9a-f]{64})  (.+)\Z")
+_WINDOWS_RESERVED_NAMES = {
+    "con",
+    "prn",
+    "aux",
+    "nul",
+    *(f"com{number}" for number in range(1, 10)),
+    *(f"lpt{number}" for number in range(1, 10)),
+    "com¹",
+    "com²",
+    "com³",
+    "lpt¹",
+    "lpt²",
+    "lpt³",
+}
 
 
 class ProjectionError(ValueError):
@@ -40,16 +54,48 @@ def _safe_relative(value: object, *, name: str) -> PurePosixPath:
     path = PurePosixPath(value)
     if path.is_absolute() or any(part in {"", ".", ".."} for part in path.parts):
         raise ProjectionError(f"{name} escapes its allowed root: {value!r}")
-    if path.as_posix() != value or len(path.parts) < 2 or path.suffix != ".md":
-        raise ProjectionError(f"{name} is not a canonical Markdown path: {value!r}")
+    if path.as_posix() != value:
+        raise ProjectionError(f"{name} is not a canonical path: {value!r}")
+    for part in path.parts:
+        if part.endswith((" ", ".")) or any(
+            ord(character) < 32 or character in '<>:"|?*' for character in part
+        ):
+            raise ProjectionError(f"{name} contains a non-portable path component: {value!r}")
+        device_name = part.split(".", 1)[0].rstrip(" .").casefold()
+        if device_name in _WINDOWS_RESERVED_NAMES:
+            raise ProjectionError(f"{name} contains a reserved Windows device name: {value!r}")
+    return path
+
+
+def _safe_manifest_path(value: str) -> PurePosixPath:
+    path = _safe_relative(value, name="manifest path")
+    if not path.parts:
+        raise ProjectionError(f"manifest path is empty: {value!r}")
     return path
 
 
 def _module_path(value: object) -> PurePosixPath:
     path = _safe_relative(value, name="module")
-    if path.parts[0] not in {"rules", "rationale"}:
-        raise ProjectionError(f"module must be underneath rules/ or rationale/: {value!r}")
-    return path
+    if path.suffix != ".md":
+        raise ProjectionError(f"module must be a Markdown path: {value!r}")
+    if path.parts[:2] == ("rules", "global") and len(path.parts) == 3:
+        return path
+    if path.parts[:2] == ("rules", "domains") and len(path.parts) >= 4:
+        return path
+    if path.parts[:1] == ("rationale",) and len(path.parts) >= 3:
+        return path
+    raise ProjectionError(
+        "module must use rules/global/<file>.md, rules/domains/<domain>/.../<file>.md, "
+        f"or a corresponding rationale path: {value!r}"
+    )
+
+
+def _rationale_path(rule_module: PurePosixPath) -> PurePosixPath:
+    return PurePosixPath("rationale", *rule_module.parts[1:])
+
+
+def _rule_path(rationale_module: PurePosixPath) -> PurePosixPath:
+    return PurePosixPath("rules", *rationale_module.parts[1:])
 
 
 def _path_under(root: Path, relative: PurePosixPath, *, name: str) -> Path:
@@ -96,6 +142,11 @@ def _build_document(root: Path):
         document = tree.find_document(DOCUMENT_PREFIX)
         if document is None:
             raise ProjectionError(f"Doorstop document {DOCUMENT_PREFIX} was not found under {root}")
+        if str(document.prefix) != DOCUMENT_PREFIX or document.digits != DOCUMENT_DIGITS:
+            raise ProjectionError(
+                f"Doorstop document must retain prefix {DOCUMENT_PREFIX} and "
+                f"{DOCUMENT_DIGITS}-digit UIDs"
+            )
         if not tree.validate():
             raise ProjectionError("Doorstop validation failed")
         return document, list(document)
@@ -104,8 +155,66 @@ def _build_document(root: Path):
         doorstop.settings.ADDREMOVE_FILES = previous_addremove
 
 
+def _item_relative_path(root: Path, item) -> PurePosixPath:
+    path = Path(item.path)
+    try:
+        relative = path.relative_to(root)
+    except ValueError as error:
+        raise ProjectionError(f"Doorstop item path escapes the repository: {path}") from error
+    return PurePosixPath(relative.as_posix())
+
+
+def _validate_document_files(root: Path, items, requirement_files) -> None:
+    if DOORSTOP_CONFIG not in requirement_files:
+        raise ProjectionError("requirements/.doorstop.yml is missing")
+
+    candidates = []
+    for relative in requirement_files:
+        if relative == DOORSTOP_CONFIG:
+            continue
+        if relative.suffix.lower() not in {".yml", ".yaml"}:
+            continue
+        if (
+            len(relative.parts) != 2
+            or relative.parts[0] != "requirements"
+            or relative.suffix != ".yml"
+            or not _ITEM_FILENAME.fullmatch(relative.stem)
+        ):
+            raise ProjectionError(
+                f"unrecognized Doorstop item file: {relative.as_posix()}"
+            )
+        candidates.append(relative)
+
+    loaded = {}
+    for item in items:
+        uid = str(item.uid)
+        if not _ITEM_FILENAME.fullmatch(uid):
+            raise ProjectionError(f"Doorstop UID must use {DOCUMENT_PREFIX} plus three digits: {uid}")
+        relative = _item_relative_path(root, item)
+        if relative not in candidates:
+            raise ProjectionError(
+                f"Doorstop loaded an item from an unrecognized file: {relative.as_posix()}"
+            )
+        if relative in loaded:
+            raise ProjectionError(f"multiple Doorstop items loaded from {relative.as_posix()}")
+        if relative.stem != uid:
+            raise ProjectionError(
+                f"Doorstop item filename and UID do not match: {relative.as_posix()} contains {uid}"
+            )
+        loaded[relative] = uid
+
+    missing = sorted(set(candidates) - set(loaded), key=lambda path: path.as_posix())
+    if missing:
+        raise ProjectionError(
+            "Doorstop item files were not loaded and validated: "
+            + ", ".join(path.as_posix() for path in missing)
+        )
+    if not loaded:
+        raise ProjectionError("requirements/ contains no Doorstop item files")
+
+
 def _validate_items(document, items=None):
-    items = list(document) if items is None else items
+    items = list(document) if items is None else list(items)
     if not items:
         raise ProjectionError("Doorstop document is empty")
 
@@ -113,6 +222,9 @@ def _validate_items(document, items=None):
     module_spellings = {}
     levels = set()
     modules = {}
+    module_items = {}
+    inbound_rationales = set()
+
     for item in items:
         uid = str(item.uid)
         if uid in by_uid:
@@ -124,16 +236,13 @@ def _validate_items(document, items=None):
             raise ProjectionError(f"unsupported custom attributes on {uid}: {sorted(unexpected)}")
 
         module = _module_for(item)
-        if module not in MANAGED_MODULES:
-            raise ProjectionError(
-                f"{uid} uses unsupported module path: {module.as_posix()}"
-            )
-        modules[uid] = module
         spelling = module.as_posix()
         folded = spelling.casefold()
         prior = module_spellings.setdefault(folded, spelling)
         if prior != spelling:
             raise ProjectionError(f"module path collision: {prior!r} and {spelling!r}")
+        modules[uid] = module
+        module_items.setdefault(module, []).append(item)
 
         level = str(item.level)
         if level in levels:
@@ -151,6 +260,14 @@ def _validate_items(document, items=None):
             if item.get("rationale") is not None:
                 raise ProjectionError(f"rationale item {uid} cannot point to another rationale item")
 
+    for module in module_items:
+        if module.parts[0] == "rationale":
+            rule_module = _rule_path(module)
+            if rule_module not in module_items:
+                raise ProjectionError(
+                    f"rationale module has no matching rule module: {module.as_posix()}"
+                )
+
     for item in items:
         uid = str(item.uid)
         module = modules[uid]
@@ -162,9 +279,7 @@ def _validate_items(document, items=None):
 
         target = by_uid[rationale]
         target_module = modules[rationale]
-        expected_target = PurePosixPath("rationale", *module.parts[1:])
-        if module.parts[0] != "rules":
-            raise ProjectionError(f"only a rule item may have a rationale reference: {uid}")
+        expected_target = _rationale_path(module)
         if target_module != expected_target:
             raise ProjectionError(
                 f"rationale reference on {uid} must target {expected_target.as_posix()}"
@@ -175,81 +290,45 @@ def _validate_items(document, items=None):
             raise ProjectionError(f"rationale target {rationale} must be non-normative")
         if not str(target.text).strip():
             raise ProjectionError(f"rationale target {rationale} must have nonempty text")
+        inbound_rationales.add(rationale)
 
-    for module in MANAGED_MODULES:
-        module_items = [item for item in items if modules[str(item.uid)] == module]
-        active = [item for item in module_items if item.active]
+    for module, grouped_items in module_items.items():
+        if module.parts[0] == "rationale":
+            for item in grouped_items:
+                if str(item.uid) not in inbound_rationales:
+                    raise ProjectionError(
+                        f"orphan rationale item {item.uid} in {module.as_posix()}"
+                    )
+        active = [item for item in grouped_items if item.active]
         if not active:
             raise ProjectionError(f"module has no active items: {module.as_posix()}")
         for item in active:
             if not str(item.text).strip():
                 raise ProjectionError(f"active item has empty text: {item.uid}")
 
-    return items, modules
+    return items, modules, module_items
 
 
-def _separator(previous, current) -> str:
-    previous_text = str(previous.text)
-    current_text = str(current.text)
-    if previous_text.startswith("- ") and current_text.startswith("- "):
-        if previous.normative == current.normative:
-            return "\n"
-    return "\n\n"
-
-
-def _render(items) -> bytes:
-    ordered = sorted(items, key=lambda item: item.level)
-    active = [item for item in ordered if item.active]
-    if not active:
-        raise ProjectionError("cannot render a module without active items")
-
-    positions = {str(item.uid): index for index, item in enumerate(ordered)}
-    output = ""
-    previous = None
-    for item in active:
-        body = str(item.text)
-        if not body:
-            raise ProjectionError(f"active item has empty text: {item.uid}")
-        if previous is not None:
-            previous_index = positions[str(previous.uid)]
-            current_index = positions[str(item.uid)]
-            inactive_between = any(
-                not entry.active for entry in ordered[previous_index + 1 : current_index]
-            )
-            output += "\n\n" if inactive_between else _separator(previous, item)
-        output += body
-        previous = item
-
-    rendered = _canonical_lf((output + "\n").encode("utf-8"))
-    if rendered.startswith(b"\xef\xbb\xbf") or b"\r" in rendered:
-        raise ProjectionError("generated Markdown must use UTF-8 without a BOM and LF line endings")
-    return rendered
-
-
-def _safe_manifest_path(value: str) -> PurePosixPath:
-    if not value or "\\" in value or ":" in value:
-        raise ProjectionError(f"manifest path is not canonical: {value!r}")
-    path = PurePosixPath(value)
-    if (
-        path.is_absolute()
-        or path.as_posix() != value
-        or any(part in {"", ".", ".."} for part in path.parts)
-    ):
-        raise ProjectionError(f"manifest path escapes the repository: {value!r}")
-    return path
-
-
-def _walk_requirement_files(root: Path) -> list[PurePosixPath]:
-    directory = _path_under(root, REQUIREMENTS_PATH, name="requirements")
+def _walk_files(root: Path, relative_root: PurePosixPath, *, name: str) -> list[PurePosixPath]:
+    directory = _path_under(root, relative_root, name=name)
+    if not directory.exists():
+        return []
     if not directory.is_dir():
-        raise ProjectionError("requirements/ is missing or is not a directory")
+        raise ProjectionError(f"{name} root is missing or is not a directory")
 
     files = []
 
     def visit(current: Path) -> None:
-        for entry in sorted(current.iterdir(), key=lambda path: path.name):
+        sibling_spellings = {}
+        for entry in sorted(current.iterdir(), key=lambda path: (path.name.casefold(), path.name)):
             if _is_link(entry):
-                raise ProjectionError(f"requirements contains a symlink or junction: {entry}")
+                raise ProjectionError(f"{name} contains a symlink or junction: {entry}")
+            folded = entry.name.casefold()
+            prior = sibling_spellings.setdefault(folded, entry.name)
+            if prior != entry.name:
+                raise ProjectionError(
+                    f"case-insensitive path collision under {current}: {prior!r} and {entry.name!r}"
+                )
             if entry.is_dir():
                 visit(entry)
             elif entry.is_file():
@@ -257,10 +336,23 @@ def _walk_requirement_files(root: Path) -> list[PurePosixPath]:
                 _safe_manifest_path(relative.as_posix())
                 files.append(relative)
             else:
-                raise ProjectionError(f"requirements contains a non-regular entry: {entry}")
+                raise ProjectionError(f"{name} contains a non-regular entry: {entry}")
 
     visit(directory)
+    return files
+
+
+def _walk_requirement_files(root: Path) -> list[PurePosixPath]:
+    files = _walk_files(root, REQUIREMENTS_PATH, name="requirements")
     return sorted(files, key=lambda path: path.as_posix())
+
+
+def _walk_markdown_files(root: Path, relative_root: PurePosixPath) -> list[PurePosixPath]:
+    files = _walk_files(root, relative_root, name=relative_root.as_posix())
+    return sorted(
+        (path for path in files if path.suffix.casefold() == ".md"),
+        key=lambda path: path.as_posix(),
+    )
 
 
 def _read_regular_file(root: Path, relative: PurePosixPath) -> bytes:
@@ -272,7 +364,7 @@ def _read_regular_file(root: Path, relative: PurePosixPath) -> bytes:
 
 def _manifest_bytes(root: Path, generated: dict[PurePosixPath, bytes]) -> bytes:
     paths = _walk_requirement_files(root)
-    paths.extend((GENERATOR_PATH, DEPENDENCIES_PATH, *MANAGED_MODULES))
+    paths.extend((GENERATOR_PATH, DEPENDENCIES_PATH, *generated))
     path_spellings = {}
     contents = {}
 
@@ -282,7 +374,9 @@ def _manifest_bytes(root: Path, generated: dict[PurePosixPath, bytes]) -> bytes:
         folded = spelling.casefold()
         prior = path_spellings.setdefault(folded, spelling)
         if prior != spelling:
-            raise ProjectionError(f"case-insensitive manifest path collision: {prior!r} and {spelling!r}")
+            raise ProjectionError(
+                f"case-insensitive manifest path collision: {prior!r} and {spelling!r}"
+            )
         if relative in generated:
             contents[relative] = generated[relative]
         else:
@@ -294,7 +388,9 @@ def _manifest_bytes(root: Path, generated: dict[PurePosixPath, bytes]) -> bytes:
         try:
             canonical.decode("utf-8")
         except UnicodeDecodeError as error:
-            raise ProjectionError(f"manifest input is not UTF-8 text: {relative.as_posix()}") from error
+            raise ProjectionError(
+                f"manifest input is not UTF-8 text: {relative.as_posix()}"
+            ) from error
         digest = hashlib.sha256(canonical).hexdigest()
         lines.append(f"{digest}  {relative.as_posix()}\n")
     return "".join(lines).encode("utf-8")
@@ -323,7 +419,9 @@ def _validate_manifest(data: bytes, expected: bytes) -> None:
         folded = spelling.casefold()
         prior = seen.setdefault(folded, spelling)
         if prior != spelling:
-            raise ProjectionError(f"case-insensitive manifest path collision: {prior!r} and {spelling!r}")
+            raise ProjectionError(
+                f"case-insensitive manifest path collision: {prior!r} and {spelling!r}"
+            )
         parsed_paths.append(spelling)
     if parsed_paths != sorted(parsed_paths) or len(set(parsed_paths)) != len(parsed_paths):
         raise ProjectionError("manifest paths must be unique and lexicographically sorted")
@@ -373,26 +471,86 @@ def _write_atomic(target: Path, data: bytes) -> None:
             os.unlink(temp_name)
 
 
+def _separator(previous, current) -> str:
+    previous_text = str(previous.text)
+    current_text = str(current.text)
+    if previous_text.startswith("- ") and current_text.startswith("- "):
+        if previous.normative == current.normative:
+            return "\n"
+    return "\n\n"
+
+
+def _render(items) -> bytes:
+    ordered = sorted(items, key=lambda item: item.level)
+    active = [item for item in ordered if item.active]
+    if not active:
+        raise ProjectionError("cannot render a module without active items")
+
+    positions = {str(item.uid): index for index, item in enumerate(ordered)}
+    output = ""
+    previous = None
+    for item in active:
+        body = str(item.text)
+        if not body:
+            raise ProjectionError(f"active item has empty text: {item.uid}")
+        if previous is not None:
+            previous_index = positions[str(previous.uid)]
+            current_index = positions[str(item.uid)]
+            inactive_between = any(
+                not entry.active for entry in ordered[previous_index + 1 : current_index]
+            )
+            output += "\n\n" if inactive_between else _separator(previous, item)
+        output += body
+        previous = item
+
+    rendered = _canonical_lf((output + "\n").encode("utf-8"))
+    if rendered.startswith(b"\xef\xbb\xbf") or b"\r" in rendered:
+        raise ProjectionError("generated Markdown must use UTF-8 without a BOM and LF line endings")
+    return rendered
+
+
 def project(root: Path, check: bool = False) -> bool:
     if doorstop.__version__ != DOORSTOP_VERSION:
-        raise ProjectionError(f"Doorstop {DOORSTOP_VERSION} is required; found {doorstop.__version__}")
+        raise ProjectionError(
+            f"Doorstop {DOORSTOP_VERSION} is required; found {doorstop.__version__}"
+        )
     root = Path(root).absolute()
     if not root.is_dir() or _is_link(root):
         raise ProjectionError(f"repository root is missing or is a symlink or junction: {root}")
     _assert_no_link_ancestors(root)
 
-    # Reject links before Doorstop enumerates inputs, then use its standard model validation.
     requirement_files = _walk_requirement_files(root)
     if not requirement_files:
         raise ProjectionError("requirements/ contains no regular files")
     document, items = _build_document(root)
-    items, modules = _validate_items(document, items)
+    _validate_document_files(root, items, requirement_files)
+    items, modules, module_items = _validate_items(document, items)
 
-    generated = {}
-    for module in MANAGED_MODULES:
-        module_items = [item for item in items if modules[str(item.uid)] == module]
-        generated[module] = _render(module_items)
+    existing_markdown = set()
+    for directory in (PurePosixPath("rules"), PurePosixPath("rationale")):
+        existing_markdown.update(_walk_markdown_files(root, directory))
 
+    expected_modules = set(module_items)
+    expected_spellings = {}
+    for module in expected_modules:
+        spelling = module.as_posix()
+        folded = spelling.casefold()
+        prior = expected_spellings.setdefault(folded, spelling)
+        if prior != spelling:
+            raise ProjectionError(f"case-insensitive module path collision: {prior!r} and {spelling!r}")
+
+    extra_markdown = sorted(existing_markdown - expected_modules, key=lambda path: path.as_posix())
+    if extra_markdown:
+        raise ProjectionError(
+            "unmanaged Markdown exists under rules/ or rationale/: "
+            + ", ".join(path.as_posix() for path in extra_markdown)
+            + "; remove an obsolete generated view as part of a coordinated module move/removal"
+        )
+
+    generated = {
+        module: _render(module_items[module])
+        for module in sorted(module_items, key=lambda path: path.as_posix())
+    }
     manifest = _manifest_bytes(root, generated)
     expected = {**generated, MANIFEST_PATH: manifest}
     targets = {
@@ -412,8 +570,7 @@ def project(root: Path, check: bool = False) -> bool:
                 raise ProjectionError(f"generated output is stale: {relative.as_posix()}")
         return False
 
-    # Keep byte-identical views in place; update the manifest only after both views.
-    for relative in MANAGED_MODULES:
+    for relative in generated:
         target = targets[relative]
         if not target.is_file() or _canonical_lf(target.read_bytes()) != generated[relative]:
             _write_atomic(target, generated[relative])
@@ -426,7 +583,7 @@ def project(root: Path, check: bool = False) -> bool:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         description=(
-            "Generate the question-authoring rule and rationale views plus their "
+            "Generate Doorstop-authored rule and rationale Markdown views plus their "
             "checksum manifest. Requires Doorstop 3.2 in the active Python environment."
         ),
         epilog=(
@@ -440,7 +597,11 @@ def main(argv: list[str] | None = None) -> int:
         default=Path(__file__).resolve().parents[1],
         help="repository root containing requirements/, tools/, rules/, and rationale/",
     )
-    parser.add_argument("--check", action="store_true", help="verify both views and the manifest without writing")
+    parser.add_argument(
+        "--check",
+        action="store_true",
+        help="verify all generated rule and rationale views and the manifest without writing",
+    )
     args = parser.parse_args(argv)
 
     try:
@@ -450,9 +611,9 @@ def main(argv: list[str] | None = None) -> int:
         return 1
 
     if args.check:
-        print("current: both question-authoring views and generated-rules.sha256")
+        print("current: all generated rule and rationale views and generated-rules.sha256")
     else:
-        print("generated: both question-authoring views and generated-rules.sha256")
+        print("generated: all rule and rationale views and generated-rules.sha256")
     return 0
 
 

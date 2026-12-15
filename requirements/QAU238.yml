@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.238
+links: []
+module: rules/domains/node/module-system.md
+normative: false
+rationale: null
+ref: ''
+reviewed: AVLRgnerg3IX3hXDbG-CQg0tRu-P2v5N0FPxKjCsXgg=
+text: |
+  # Node module system (ESM)

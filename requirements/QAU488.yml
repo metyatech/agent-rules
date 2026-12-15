@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.488
+links: []
+module: rules/global/rule-system.md
+normative: false
+rationale: null
+ref: ''
+reviewed: pY_ayEocEX0qh-767vlVQvXhCVfW4kKxnxT0p-g1Jsw=
+text: |
+  - Consumers use current agent-ruleset.json schema, complete ordered sources
+    and required profile; source-side agent-profiles.json selects domains.

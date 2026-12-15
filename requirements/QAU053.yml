@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.53
+links: []
+module: rules/domains/course-docs/authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: KtU0R3VUOuP1FKh62yZA2BgfelZG2m2ZWbot8G3LY08=
+text: |
+  - Valid `phase` values are `initial`, `practice`, `retrieval`, and `transfer`.
+    Initial Events MUST set `pattern` to `instruction-first` or
+    `problem-solving-first`; non-initial Events MUST NOT set `pattern`.

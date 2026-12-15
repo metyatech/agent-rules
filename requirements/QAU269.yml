@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: 1.269
+links: []
+module: rules/domains/opencode/repository.md
+normative: true
+rationale: null
+ref: ''
+reviewed: YCy91SyhbgSgKHSYvXOAD0er7wpIwfrgVlWvbsPTcQ0=
+text: |
+  - Avoid mocks as much as possible.
+  - Test the actual implementation; do not duplicate logic into tests.
+  - Tests MUST NOT run from the repository root.
+  - Run tests from package directories such as `packages/opencode`.
+  - Always run `bun typecheck` from package directories such as `packages/opencode`.
+  - Do not run `tsc` directly for this repository's package type checking.

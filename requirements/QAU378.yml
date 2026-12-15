@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.378
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: fRitA9gVQ-7p9w_zbVXJZPT361iMgThCSfmyA-4grk8=
+text: |
+  - Multiple-choice quiz bundles MUST vary the correct option position when item
+    constraints allow it.

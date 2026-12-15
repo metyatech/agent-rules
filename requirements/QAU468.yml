@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.468
+links: []
+module: rules/global/quality-and-verification.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 0KesxrnKTSGTMdcSI7qEePVqYalHuk1khEoJVj_zPiI=
+text: |
+  - Separate incident recovery/leftover cleanup/prevention. Check current state;
+    never repeat completed user/agent actions. On user direction take safe
+    interim measures without awaiting permanent fixes.

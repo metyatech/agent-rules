@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.287
+links: []
+module: rules/domains/skill/repository.md
+normative: true
+rationale: null
+ref: ''
+reviewed: h2l5u9kWlZeRdXPGllIni7jpi6wuTHm8wvuVLgxHT68=
+text: |
+  - Each skill MUST live in its own `metyatech/skill-<name>` repository with
+    `SKILL.md` at the root.

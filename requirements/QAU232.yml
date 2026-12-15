@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.232
+links: []
+module: rules/domains/markdown-to-qti/project.md
+normative: true
+rationale: null
+ref: ''
+reviewed: wu9Wy8WzXKY5gDV4sITGpDE5xtgsUP4iPpiYErtBzwk=
+text: |
+  - A scoring rubric MUST serialize as `qti-rubric-block view="scorer"` containing
+    ordinary standard HTML `p` criteria; `qti-p` is FORBIDDEN.

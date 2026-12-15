@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.176
+links: []
+module: rules/domains/course-exams/retake-authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: xqbaHbIe84k8ZxqkD9s1bltFC4w5X7ZxdIA2m1GXjyA=
+text: |
+  - Retake questions MUST preserve the original exam's learning target, question
+    type, and expected difficulty band.

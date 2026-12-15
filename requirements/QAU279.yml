@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.279
+links: []
+module: rules/domains/skill/repository.md
+normative: true
+rationale: null
+ref: ''
+reviewed: SRo1XU4JINFLCdL4DhZQqTiM_SgfiW5IGTuxlozSZH4=
+text: |
+  - `SKILL.md` frontmatter MUST contain only `name` and `description`.

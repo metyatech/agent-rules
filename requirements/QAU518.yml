@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.518
+links: []
+module: rules/global/writing-and-documentation.md
+normative: false
+rationale: null
+ref: ''
+reviewed: cyxLe3lg5PdkL0D-QgJdgxETLo9uVygCqkyDTi8Lzmo=
+text: |
+  - Reply in Japanese unless requested otherwise. Report commits/pushes only
+    when this turn changed files. Explain new tools/features/artifacts' purpose,
+    use, key capabilities.

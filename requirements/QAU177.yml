@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.177
+links: []
+module: rules/domains/course-exams/retake-authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: mna-v9kmzBV5DBfxM6SM4fIE0tC_7kgAz1s2RAHGuRo=
+text: |
+  - Retake questions MUST be materially different from both the original exam
+    question and any preparation question while remaining gradable by the same
+    criteria.

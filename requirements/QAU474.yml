@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.474
+links: []
+module: rules/global/release-and-publication.md
+normative: true
+rationale: null
+ref: ''
+reviewed: fN3ePmzGgDttAvGvJvrjBlyy0VHBO5PD1ZLixkz2zks=
+text: |
+  - For public npm packages published from GitHub Actions, use
+    npm trusted publishing (OIDC) instead of long-lived npm
+    tokens whenever the package's npm registry supports it. The
+    publish workflow MUST run on a Node and npm runtime version
+    that satisfies trusted-publishing requirements.

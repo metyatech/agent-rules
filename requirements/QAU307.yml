@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.307
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: Bc7_tEHrIOXhvA-ADEFcD0erYrRbl2WDaiqm65rqNKU=
+text: |
+  - Use explicit return types; avoid template/macro overuse.

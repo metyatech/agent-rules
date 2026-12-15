@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.142
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: lnbxLaZixMlAE-iPzwCzZJLzENc98rbFf-p2V30zCho=
+text: |
+  - Submission question-bank and assessment validation MAY allow omitted
+    `## Explanation`; when present, it MUST be non-empty.

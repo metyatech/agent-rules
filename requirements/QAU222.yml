@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.222
+links: []
+module: rules/domains/markdown-to-qti/project.md
+normative: false
+rationale: null
+ref: ''
+reviewed: Eumkh9rPJb07BgSgOpo2Aaw5RCFoulbGP2IC7Fx-GQ4=
+text: |
+  - When behavior is ambiguous, prefer standards-compliant conservative output and
+    document the decision.

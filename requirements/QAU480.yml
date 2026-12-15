@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: '1.480'
+links: []
+module: rules/global/release-and-publication.md
+normative: false
+rationale: null
+ref: ''
+reviewed: VkbFFb3r_wIqq9MKiqV3MVLosmoVfW64F_mmdZGr1dU=
+text: |
+  - When work is intentionally isolated into a new user-owned
+    repository because that repository is the canonical home for
+    the work, bootstrap it as a real Git repository, create the
+    GitHub remote, and push the initial history before reporting
+    completion. Skip this only when the user explicitly opts out.

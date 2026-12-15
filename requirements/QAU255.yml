@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.255
+links: []
+module: rules/domains/opencode/repository.md
+normative: false
+rationale: null
+ref: ''
+reviewed: JU2dp-WaCgNEdK556W7SD2NHXWSuIA0it5ZP30dyEEY=
+text: |
+  - Avoid the `any` type.

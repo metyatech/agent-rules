@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.301
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: zPYYlB3o_-dwjhINnOGbyh3U7KkBTKV8og-qdQ2am0Y=
+text: |
+  - Prefer components over deep inheritance; avoid dynamic-cast heavy designs; use
+    UInterface.

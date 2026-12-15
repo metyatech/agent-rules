@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.285
+links: []
+module: rules/domains/skill/repository.md
+normative: true
+rationale: null
+ref: ''
+reviewed: IvfxTvkJjKNJq5R-qeHSVwE5gl6VHhNaO6o_iFitPPk=
+text: |
+  - Skill instructions MUST be concise and action-oriented.

@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.303
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: pgj-AEseCWLxHMAOjPVb-2kzMSxU9D0vJ4BMIQfmuHU=
+text: |
+  - Choose Gameplay Tags, GAS, UDeveloperSettings and USaveGame when they fit
+    the relevant extensibility, gameplay, configuration or persistence needs.
+    Namespace cvars and preserve persisted-data compatibility as applicable.

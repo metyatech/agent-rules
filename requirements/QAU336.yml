@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.336
+links: []
+module: rules/domains/unreal/fab-publishing.md
+normative: true
+rationale: null
+ref: ''
+reviewed: EEOnpI3f23ibAviyj6OwSeWrNSNJ2WLQgITAB8Gie8I=
+text: |
+  - When the user's goal includes sales, revenue, conversion, discovery, or
+    competitive optimization for a Fab Unreal product, the agent MUST consult the
+    current `fab-unreal-publishing` sales-optimization guidance and inspect
+    current relevant Fab alternatives before finalizing listing or media.

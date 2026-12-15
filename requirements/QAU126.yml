@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.126
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: r92er8Ah2_4fUCv0ZCZ2JV5pw7xzZeJihNrnujxh5AU=
+text: |
+  - `points` is REQUIRED when the referenced question has a `## Scoring` section.

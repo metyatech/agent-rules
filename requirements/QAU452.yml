@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.452
+links: []
+module: rules/global/posture-and-delivery.md
+normative: false
+rationale: null
+ref: ''
+reviewed: hlrDTzgLDgdhpbDETk8seOd99W85yTzA1a3YOJGL-7U=
+text: |
+  - User-controlled repos: in-scope request approves plan, implementation,
+    testing, commit, push, release and deploy; no re-asking. Delegation approves
+    plan; delegates never re-request human approval; expanded scope: fail back.
+    Explicit approval for destructive/hard-to-reverse actions, third-party
+    account side effects, scope expansion or unbounded impact.

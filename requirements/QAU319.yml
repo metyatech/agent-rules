@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.319
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: FCmazBJSlBvxPg0f3h_BHYWr-dW1N8lCp7HWCoujwAk=
+text: |
+  - Server authoritative: validate client inputs; do not trust client state.

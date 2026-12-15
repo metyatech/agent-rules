@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.229
+links: []
+module: rules/domains/markdown-to-qti/project.md
+normative: true
+rationale: null
+ref: ''
+reviewed: cNaMx3y1ZZk-v74QVUaLHQKuHYgomFYLSbvgH8QPsYw=
+text: |
+  - Authored raw `<pre><code>` MAY contain intentional nested rich HTML. Preserve
+    that structure and preformatted whitespace through QTI conversion.

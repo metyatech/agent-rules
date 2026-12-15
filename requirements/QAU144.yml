@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.144
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: false
+rationale: null
+ref: ''
+reviewed: yd4wEJF1niqvldkCdQAhS0EHZkzxQwmCIfpH9vVbSyc=
+text: |
+  ## Backward compatibility

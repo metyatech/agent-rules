@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.137
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: AIsbBpTPbL0hD2whBS730wsk23iD9IxC0k8slVe6drk=
+text: |
+  - When `資料` is present, `資料.path` MUST identify the actual material
+    location and MUST pass the existing safe repository-relative,
+    slash-separated path validation; it is not limited to a particular file
+    extension.

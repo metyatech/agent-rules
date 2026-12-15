@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.506
+links: []
+module: rules/global/sub-agent-delegation.md
+normative: false
+rationale: null
+ref: ''
+reviewed: gz4PdGTwgx7UIQg_P_NT4FQBIz3kOn0hOkBgwr6wMiw=
+text: |
+  # Sub-agent delegation and dispatch

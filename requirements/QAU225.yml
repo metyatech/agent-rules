@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.225
+links: []
+module: rules/domains/markdown-to-qti/project.md
+normative: true
+rationale: null
+ref: ''
+reviewed: zO2GGVrJ-L1vBbl6_DjsQuuALEvg8bpW7LY2dbmWoHM=
+text: |
+  - Ordinary presentation MUST use standard HTML element names where representable
+    by the QTI 3 content model. Reserve `qti-*` names for actual QTI-specific
+    structures and interactions.

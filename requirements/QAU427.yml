@@ -1,0 +1,18 @@
+active: true
+derived: false
+header: ''
+level: 1.427
+links: []
+module: rules/global/gui-standards.md
+normative: false
+rationale: null
+ref: ''
+reviewed: FpVi4EUz-byze3XTfbHvKATSDMWtMDxAyGpLY6X0mDs=
+text: |
+  - At each stage make context, target, next action, expected effect and result
+    identifiable. Selection flows distinguish selection/source/target/result
+    without tooltip or status-bar dependence. Give immediate, localized feedback
+    for meaningful actions and consequential state changes; keep indications
+    persistent where needed for subsequent decisions or recovery. Do not use
+    persistent explanatory prose to compensate for unclear UI or require recall
+    of hidden prior-screen state.

@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.288
+links: []
+module: rules/domains/skill/repository.md
+normative: true
+rationale: null
+ref: ''
+reviewed: Fdk5nosb4VkUm75308P9RLGBefY9j98mX0JsLY1jMng=
+text: |
+  - Each skill repository MUST include a LICENSE file.

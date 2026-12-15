@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.329
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: seOrMXh-uAYhMD1x6cKxqiBtqQR1xI0e6nnw8fWelTQ=
+text: |
+  - When dynamically creating components/layers and binding delegates, ensure
+    teardown runs on all failure paths and on EndPlay/cancel.

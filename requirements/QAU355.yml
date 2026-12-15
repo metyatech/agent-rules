@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.355
+links: []
+module: rules/domains/web/web-ui-and-testing.md
+normative: false
+rationale: null
+ref: ''
+reviewed: qWDLiaCllH15chwfsljgHxrZlgsSYlaqhZ2O9mpbzYc=
+text: |
+  - For cross-system flows, use proportionate boundary checks; manual checks suit
+    low-risk personal paths. Use integration/E2E for material boundary risk and
+    report unverified high-risk gaps.

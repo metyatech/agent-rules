@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.162
+links: []
+module: rules/domains/course-exams/repository-structure.md
+normative: true
+rationale: null
+ref: ''
+reviewed: noUoLuiqTHwTXz9i0H5DEhEic1xy6qf5YGVo6id1NW8=
+text: |
+  - An assessment directory MUST contain only `assessment.yaml`, `result/`, and
+    optionally `track-map.yaml` when Track-published.
+  - The question-bank `ref` referenced by each manifest item is the only source of
+    truth for question content.

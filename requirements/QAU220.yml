@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: '1.220'
+links: []
+module: rules/domains/markdown-to-qti/project.md
+normative: false
+rationale: null
+ref: ''
+reviewed: PtZkuTDIHIH2CRGM9cZz7qIOMnGDAOZ4Le5BRf5fuTE=
+text: |
+  - Keep identifiers stable and deterministic.

@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: 1.167
+links: []
+module: rules/domains/course-exams/repository-structure.md
+normative: true
+rationale: null
+ref: ''
+reviewed: LRS56Tluu6g1gPkemfovtnPLUclzCdfNYQ1xJfQ4_EU=
+text: |
+  - `.q.md` files MUST live directly under
+    `courses/<slug>/question-bank/quizzes/<group>/`,
+    `courses/<slug>/question-bank/exams/<group>/`, or
+    `courses/<slug>/question-bank/submissions/<group>/` — no nested
+    subdirectories under a `<group>` folder, no flat `<question>.q.md` directly
+    under a kind directory, no `imported/` or other intermediate directories.

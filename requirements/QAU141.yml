@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.141
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: wzWQbQ3SlGgYuDvyu5QyJ8tzNY6GE-Bc4CVv9Tj7pzE=
+text: |
+  - Exam validation MUST continue to require `## Scoring` and the corresponding
+    manifest item `points` array.

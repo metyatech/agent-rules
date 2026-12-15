@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.459
+links: []
+module: rules/global/quality-and-verification.md
+normative: false
+rationale: null
+ref: ''
+reviewed: M54W1lpZpAMMSY1-H03hc97Vcle-qWKACaTsZLCV8ws=
+text: |
+  - Run applicable repo/CI/branch-protection/release gates using smallest
+    sufficient commands. Omit unaffected/low-value optional checks; report
+    material omissions NOT RUN with reason/gap. Never bypass gates or weaken
+    tests/assertions. Verify silent results; preserve timeouts/billing/failure
+    propagation. Failed/unrun mandatory gates block completion.

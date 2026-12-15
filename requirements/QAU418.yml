@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.418
+links: []
+module: rules/global/engineering-standards.md
+normative: false
+rationale: null
+ref: ''
+reviewed: cqbQcT1FsuwckLd10BKxXU6XhN5qV5I71OW1mhF4KYE=
+text: |
+  - Preserve last-known-good until replacement validates. Reconcile effects on
+    failure; tear down resources, verify cleanup/recoverability; no partial state.
+    Risky updates/syncs/migrations/self-updates/generated-runtime replacements:
+    off-path validation only if direct staged verification insufficient; narrow
+    cutover. Recovery: runtime-reliability.

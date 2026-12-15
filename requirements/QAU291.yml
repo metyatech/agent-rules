@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.291
+links: []
+module: rules/domains/skill/repository.md
+normative: true
+rationale: null
+ref: ''
+reviewed: 3finB5IGi0HarKOYaVjC7n4jptWVBlImQnWkjRJwBaU=
+text: |
+  - The agent MUST NOT edit installed copies under `~/.agents/skills/<name>`.

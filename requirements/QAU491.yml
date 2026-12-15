@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.491
+links: []
+module: rules/global/rule-system.md
+normative: false
+rationale: null
+ref: ''
+reviewed: sT1u06SmQY4nuagasL1srqs3xuDmD4HDSilHw-bQAwY=
+text: |
+  - Any-workspace: `rules/global/`; selective: `rules/domains/<domain>/`.
+    Encode principles, not surface examples.

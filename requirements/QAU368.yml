@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.368
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: -AeRWdW91y1jXjoFOo5OaN-0WfrHyQzAggKPYI3Z3E8=
+text: |
+  - Quiz items MUST NOT depend on later-lesson content, untaught vocabulary,
+    external general knowledge, or one-off classroom events.

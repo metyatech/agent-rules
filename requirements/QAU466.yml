@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.466
+links: []
+module: rules/global/quality-and-verification.md
+normative: false
+rationale: null
+ref: ''
+reviewed: dncjppgpObz67oKltnq0txQkOTsSshUFkfb_acJ9pQs=
+text: |
+  - Visually verify affected rendered outputs before concluding;
+    GUI/accessibility:
+    follow gui-standards.

@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.235
+links: []
+module: rules/domains/markdown-to-qti/project.md
+normative: true
+rationale: null
+ref: ''
+reviewed: OjygjPT5SOxbBeb2pV1xvKXlASPCmhOTylcwwQj9LvU=
+text: |
+  - Add unit tests for parsing and mapping rules.
+  - Add golden tests for QTI XML output using normalized XML comparison.
+  - Include end-to-end fixtures for Markdown input to QTI output under a dedicated
+    test folder.
+  - Golden tests MUST protect the current canonical presentation contract.

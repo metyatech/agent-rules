@@ -1,0 +1,18 @@
+active: true
+derived: false
+header: ''
+level: 1.404
+links: []
+module: rules/global/command-execution.md
+normative: true
+rationale: null
+ref: ''
+reviewed: yCiVjbiA5edv6gCv1LizUWlhSCg4_2128lgnpqygOEg=
+text: |
+  - Check admin necessity; no elevation for optional low-risk tests/probes.
+    In-scope admin-required operations MAY use scoped sudo without per-command
+    approval; Windows: narrowest admin execution. Narrow commands/targets; no
+    authorization for destructive/hard-to-reverse/prohibited work or broad
+    security changes. Failed/unavailable elevation or user interaction: retry
+    only with materially changed prerequisites; use safe alternatives, report
+    user-approved optional checks NOT RUN with reason/scope, or blocker.

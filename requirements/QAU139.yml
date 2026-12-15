@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: 1.139
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: V-9wTfganubsqC1r8WjnJN_filpYbGB0hXTeQH9FowI=
+text: |
+  - The supported assessment kinds are `quizzes`, `exams`, and `submissions`.
+  - All kinds support only the `descriptive`, `choice`, and `cloze`
+    `question_type` values.
+  - Quiz, exam, and submission validation MUST require a valid
+    `time_budget_seconds` as defined above. Quiz and exam validation MUST also
+    require a non-empty `## Explanation` section.

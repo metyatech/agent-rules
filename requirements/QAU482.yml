@@ -1,0 +1,40 @@
+active: true
+derived: false
+header: ''
+level: 1.482
+links: []
+module: rules/global/resource-lifecycle.md
+normative: true
+rationale: null
+ref: ''
+reviewed: 2cp-28DCL49qqm9hKmzXgc2d8qFXLa9z6oLPCQJLs_w=
+text: |
+  - Diagnostics default read-only. Never disrupt pre-existing processes/shared
+    services without explicit action-specific user authorization. Discovery/start
+    doesn't authorize disposal. Official lifecycle for authorized stops/restarts;
+    separate explicit force-termination approval after managed shutdown fails.
+  - Clean agent-started isolated temp test fixtures without approval only with
+    retained handle or verified executable identity and creation time. PID alone
+    insufficient; no broad process-name matches, unverified PIDs or process-tree
+    kills for diagnostics. Uncertain ownership/identity: leave running, report
+    why.
+  - Autostart/scheduled/background processes: no console/GUI unless user
+    interaction required. Verify actual launch, not visibility settings; preserve
+    startup/stop/monitoring/recovery/updates.
+  - Repo-scoped Git commands explicitly select repo regardless of cwd; avoid
+    prompts. Omitted branch means current; direct main/master commits MAY be made
+    in user-controlled repos.
+  - Git/gh auth failures: distinguish credentials, permissions, helpers, process
+    startup. Sandbox: read-only host auth check, then one approved same-operation
+    host retry with repo/safety checks or stop/report. No credential exposure.
+  - Before git worktree add/move verify resolved canonical destination is an
+    external sibling outside all existing Git working-tree roots; otherwise stop.
+  - At completion remove owned temp worktrees, local/remote task branches and
+    temp/prompt files only after verifying ownership, unused/clean state (no
+    uncommitted/unmerged work), applicable integration/commit/push, no active
+    worker/PR/process references. Use the owning tool for managed cleanup;
+    clean integrated resources awaiting its GC are not unfinished. Verify removed
+    worktree directory and Git registration gone. Unlink only verified task-owned
+    node_modules junctions/symlinks, never targets; remove empty remnants.
+    Preserve/report dirty/unmerged/shared/unowned/active/unexpected resources
+    and why; unsafe leftovers block completion.

@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.228
+links: []
+module: rules/domains/markdown-to-qti/project.md
+normative: true
+rationale: null
+ref: ''
+reviewed: 9PboBYihL3sGbNMtXLUXfrAJUUnvNwXipLqd1CyCS0U=
+text: |
+  - Markdown fenced code MUST retain literal Markdown-code semantics: HTML-looking
+    source is escaped, not interpreted as raw HTML.

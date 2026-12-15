@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.313
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: L2A66vj6evRPQTLEulieDB53r-qzKq2q2WFpxiC3gCI=
+text: |
+  ## Error handling and logging

@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.373
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: NIeIRHoLW3BNSwet5nnoPouwX4zusF2E2PixvMP26uM=
+text: |
+  - A quiz bundle SHOULD cover multiple important topics from the relevant lesson
+    instead of repeating one topic.

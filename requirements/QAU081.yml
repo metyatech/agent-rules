@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.81
+links: []
+module: rules/domains/course-docs/repository-and-site.md
+normative: true
+rationale: null
+ref: ''
+reviewed: PvUYgSFmvAprJN71Eyk15qIsEeQdCKriOywnMytwztY=
+text: |
+  - `public/img/favicon.ico` is expected by `site.config.ts` when `faviconHref`
+    references it. Framework boilerplate assets MUST NOT be kept unless referenced
+    by content.

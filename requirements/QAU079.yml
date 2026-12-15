@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.79
+links: []
+module: rules/domains/course-docs/repository-and-site.md
+normative: true
+rationale: null
+ref: ''
+reviewed: fbS0_p_xHD8CZPwsZ96EugfGC8jFhLjIBxwo1xzx4-U=
+text: |
+  - `learning-units.yaml` MUST be at the course root when used. It is the
+    canonical course-specific Learning Unit/objective model, not site or runtime
+    implementation. Require it when MDX uses Learning System Event metadata or
+    components such as `<Evidence>`; do not require it for legacy content that has
+    not adopted the Learning System.

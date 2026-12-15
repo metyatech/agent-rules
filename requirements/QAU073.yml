@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.73
+links: []
+module: rules/domains/course-docs/repository-and-site.md
+normative: true
+rationale: null
+ref: ''
+reviewed: zsPWrOVUTgVNYKzNmGZ2P1GpbuxaGWoFQf8gOpTkORc=
+text: |
+  - Shared comparison renderers MUST NOT force one layout on every controlled
+    contrast. When viewport/container width, scale, clipping, or another
+    presentation condition affects the observed behavior, preserve that
+    environment across compared states; use stacking or another layout when
+    columns would invalidate the comparison.

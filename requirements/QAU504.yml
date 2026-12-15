@@ -1,0 +1,21 @@
+active: true
+derived: false
+header: ''
+level: 1.504
+links: []
+module: rules/global/runtime-reliability.md
+normative: false
+rationale: null
+ref: ''
+reviewed: sWilfW5EnHHOTpZAN8n0JZ-_LTKzjp391Pf3ke99Dk0=
+text: |
+  - After runtime dependency updates rebuild dependents as needed; verify intended
+    revisions actually load/run per claimed environment with focused checks,
+    not just manifest/lockfile/package-manager/Git sync. For deployed behavior
+    changes assert observable outcomes of affected/material adjacent workflows
+    via normal user-facing entrypoints, not merely version/health checks or
+    installed suites (post-deploy). Run required live checks before completion
+    when safe, not deferred to future normal use. For bug fixes, also exercise
+    the path where the incident occurred. For process/resource shutdown or
+    release fixes, independently verify actual termination/release, not only
+    recorded status.

@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.325
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: -cqaWKlbji32cXVzGY8zEu7zpKXb4U6Uipld_acshOs=
+text: |
+  - Use asset references and loading mechanisms appropriate to asset lifetime,
+    cooking and loading requirements; avoid brittle hardcoded paths.

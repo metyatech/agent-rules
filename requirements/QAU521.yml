@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.521
+links: []
+module: rules/global/writing-and-documentation.md
+normative: false
+rationale: null
+ref: ''
+reviewed: pcZG49v9bFZvk7YZ3AyzkC23IO6EGGXOevmQUuYIoDU=
+text: |
+  - Developer docs/comments, commit messages, PR descriptions and rule modules:
+    English.

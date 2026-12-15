@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.204
+links: []
+module: rules/domains/education/grading-review.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 1xlLTmS0j61N0nTs8FZIuDD4hu95EFA1uw52b3Rx360=
+text: |
+  - For each proposed grading correction requiring human judgment,
+    identify the assessment, question number and topic, student's
+    name when available, relevant scoring criterion, submitted
+    evidence, proposed change, and reasoning.

@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.345
+links: []
+module: rules/domains/web/web-ui-and-testing.md
+normative: false
+rationale: null
+ref: ''
+reviewed: -pWUkjOaeDW6k4tS6hgZ8TwnOBaD33jtkkOIb6tlhl0=
+text: |
+  ## Browser automation

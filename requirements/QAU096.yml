@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.96
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: wR-C32T220Cmrku3yWEFOoIymz6HEPxJxJeW0pdyHIc=
+text: |
+  - Quiz, exam, and submission questions MUST contain `time_budget_seconds` as a
+    positive safe integer or exact `unlimited`.

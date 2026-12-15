@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.104
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: cF8VgyoI3l4xVNRuyYt7SKVhVNbonuEx1JLBE4jKGko=
+text: |
+  - Ordinary generated QTI presentation MUST use standard HTML element names where
+    representable by the QTI 3 content model. Reserve `qti-*` names for actual QTI
+    structures and interactions.

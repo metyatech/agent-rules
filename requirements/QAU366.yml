@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.366
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: ZG0WVZgoudjTaznzMzUqRQgZpHt4I-Pd7AYJvBoG9LI=
+text: |
+  - If the actual materials cannot be found, the agent MUST report the missing
+    source instead of fabricating a quiz from the syllabus alone.

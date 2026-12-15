@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.112
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: false
+rationale: null
+ref: ''
+reviewed: uU7RY4KTVSYoCRyKj6Do40jYfgcKVHfTYtf3wB8U8xY=
+text: |
+  ## Manifest format

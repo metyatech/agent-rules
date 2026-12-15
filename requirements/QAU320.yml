@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: '1.320'
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: Kb77UMAlwNFJ72xV6XbaOPgtXLeT5pVzTlbRUAJkl-Q=
+text: |
+  - Select RPC reliability and replication conditions for the actual contract;
+    use FastArray or dormancy optimizations where justified by measured needs.

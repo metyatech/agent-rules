@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.321
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: bmodf9N-gaqVUgZr-O28H32E0jzahE5dvdBtMDsBm74=
+text: |
+  - Never ship secrets to clients; store keys in secure storage; gate dev-only
+    features in editor/shipping guards.

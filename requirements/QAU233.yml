@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.233
+links: []
+module: rules/domains/markdown-to-qti/project.md
+normative: true
+rationale: null
+ref: ''
+reviewed: I5DLCXpsTrvsWeZKZpO_kQcPfQgYvre9CtIznYUNcFM=
+text: |
+  - This trusted internal authoring pipeline MUST NOT sanitize away authored
+    presentation HTML. Reject only content that cannot be represented as valid
+    QTI/XML/content-model output; QTI validity remains authoritative.

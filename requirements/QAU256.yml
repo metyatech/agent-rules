@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.256
+links: []
+module: rules/domains/opencode/repository.md
+normative: false
+rationale: null
+ref: ''
+reviewed: pbpqPCajcO22K8veqmMz6A4QN4z5jGBc86AbB6AbVUc=
+text: |
+  - Use Bun APIs when possible, such as `Bun.file()`.

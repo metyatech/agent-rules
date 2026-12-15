@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: 1.278
+links: []
+module: rules/domains/skill/repository.md
+normative: true
+rationale: null
+ref: ''
+reviewed: KT2k045eicJRqphR2vNa3smmsXnE2PWYy0Lkg_0Xx2M=
+text: |
+  - A skill MUST follow the Agent Skills open standard.
+  - Before delivery, locally run `skills-ref validate <skill-directory>` for each
+    created or changed skill; fix validation errors. If the repository directory
+    differs from the skill name, validate a temporary copy named for the skill.
+    Reuse passing evidence for unchanged inputs. Do not add CI or hooks solely
+    for this check. Report unavailable validation as NOT RUN, not PASS.

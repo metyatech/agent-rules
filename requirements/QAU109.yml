@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.109
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: Qs9xbR0y_cMcSnR-bT0VNnX4KBymak3ATd-e7Phw6Gg=
+text: |
+  - Scoring rubric criteria MUST use ordinary HTML `p` elements inside
+    `qti-rubric-block view="scorer"`.

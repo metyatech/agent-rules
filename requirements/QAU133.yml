@@ -1,0 +1,23 @@
+active: true
+derived: false
+header: ''
+level: 1.133
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: false
+rationale: null
+ref: ''
+reviewed: ZJhbNdJnW3YGmZi-c4qNIj6VWw3PeWUil8alq4ae-GU=
+text: |
+  ```yaml
+  time_limit_seconds: 1200
+  items:
+    - id: q1
+      ref: ../../../../question-bank/exams/variables-comments-assignment/console-log-regular.q.md
+      points: [2, 2, 1]
+    - id: q2
+      ref: ../../../../question-bank/exams/variables-comments-assignment/execution-order-regular.q.md
+      points: [3, 2, 2]
+    - id: q3
+      ref: ../../../../question-bank/exams/variables-comments-assignment/debug-error-regular.q.md
+  ```

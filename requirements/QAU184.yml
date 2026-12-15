@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.184
+links: []
+module: rules/domains/dotfiles/agent-dotfiles.md
+normative: false
+rationale: null
+ref: ''
+reviewed: d6hKtKUcd8sIZy01vE0mEzCcH9EoIo73Ur2GEEpCeCg=
+text: |
+  - Default direct-user reports to short Japanese.

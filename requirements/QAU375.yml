@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.375
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: YL4XFU7WvFsiqNB_E5tnNGPltfF6GAV_uWxhD8Fb1I0=
+text: |
+  - Multiple-choice distractors MUST be credible near-misses based on taught
+    misconceptions, likely learner mistakes, procedure-order errors, vocabulary
+    confusions, code/API mix-ups, or plausible alternatives from the covered
+    material.

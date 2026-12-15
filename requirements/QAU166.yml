@@ -1,0 +1,21 @@
+active: true
+derived: false
+header: ''
+level: 1.166
+links: []
+module: rules/domains/course-exams/repository-structure.md
+normative: true
+rationale: null
+ref: ''
+reviewed: T8hEbPNHajtCm2rFauuZ8djcYdZNlVYlsSMrgEnPHSo=
+text: |
+  - `courses/<slug>/question-bank/` is the course question bank.
+  - Reusable weekly quiz questions live under
+    `courses/<slug>/question-bank/quizzes/<group>/<question>.q.md`.
+  - Reusable exam (regular, preparation, retake) questions live under
+    `courses/<slug>/question-bank/exams/<group>/<question>.q.md`.
+  - Reusable submission questions live under
+    `courses/<slug>/question-bank/submissions/<group>/<question>.q.md`.
+  - A one-level `<group>` folder MUST be present. The group is an internal
+    `course-exams` organizational unit and is independent of `資料.repo` and
+    `資料.path`; it MUST NOT be derived from or matched against `資料.path`.

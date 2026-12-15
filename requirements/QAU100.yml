@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: '1.100'
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: UUJxqtu6gENsP5fZTuxNFsbFH-iT8HBmWqspyXDImMk=
+text: |
+  - In descriptive and choice questions, `{{...}}` is ordinary text and MAY appear
+    in language examples or code snippets.
+  - Use `question_type: cloze` when `{{...}}` is intended as a fill-in answer marker.

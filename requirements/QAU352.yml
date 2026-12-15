@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.352
+links: []
+module: rules/domains/web/web-ui-and-testing.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 7qCqPi5VCOxGcuAqV6uzwSEzU7HJkOBDtnZzyWhgr80=
+text: |
+  - Configure E2E to fail fast and avoid auto-opening browsers (headless/no-open).

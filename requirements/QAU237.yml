@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.237
+links: []
+module: rules/domains/markdown-to-qti/project.md
+normative: true
+rationale: null
+ref: ''
+reviewed: 9N-ufn-b0eTq0SRKlAMAPn7xe9G_9SPNfFan6jmZrGY=
+text: |
+  - Provide a simple CLI with input path support, output directory support,
+    validation mode, and verbose logging.
+  - Provide `--help` / `-h`, `--version` / `-V`, and `--json` for first-run
+    discoverability and machine-readable use.
+  - Error messages MUST include source location when possible: file, line, and column.

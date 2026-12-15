@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: '1.60'
+links: []
+module: rules/domains/course-docs/authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: 2Rkw5-uiKwALqMXjZbxI2cocN16CtwFooyHjZNeqhmE=
+text: |
+  - When present, Hints MUST be non-empty direct children of the task before its
+    final Answer.

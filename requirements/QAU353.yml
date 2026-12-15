@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.353
+links: []
+module: rules/domains/web/web-ui-and-testing.md
+normative: false
+rationale: null
+ref: ''
+reviewed: j-MVJCaI3C7b7EqzlPgWfTfDJAHcAw1WRpMrnV0hWYg=
+text: |
+  - For Next.js E2E, prefer next build + next start.

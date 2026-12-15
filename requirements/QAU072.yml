@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.72
+links: []
+module: rules/domains/course-docs/repository-and-site.md
+normative: true
+rationale: null
+ref: ''
+reviewed: XM5qwHewlVj9B_SSwdEoBzhWFHYcRgjUeAA1FRgL1Sc=
+text: |
+  - Shared learner-facing runtimes MUST preserve explicit semantic hierarchy for
+    lesson/page identity, meaningful activity/task headings, prompts, responses,
+    and results rather than deriving hierarchy from internal IDs or flattening all
+    roles into generic body text.

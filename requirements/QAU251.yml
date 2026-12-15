@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: 1.251
+links: []
+module: rules/domains/opencode/repository.md
+normative: true
+rationale: null
+ref: ''
+reviewed: dbNCnYjeCG0-mynL29v-rPWK9G99si8IYeqH4HZZz08=
+text: |
+  - To regenerate the JavaScript SDK, run `./packages/sdk/js/script/build.ts`.
+  - Repository-local OpenCode workflows MUST live in `.opencode/commands/`.
+  - Use the configured canonical verification command; if absent, report that
+    fact and apply global verification requirements without inventing a gate.
+  - Follow global authorization and delivery requirements; destructive deletion,
+    force-push and out-of-scope external side effects require explicit approval.

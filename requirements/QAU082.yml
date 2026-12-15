@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.82
+links: []
+module: rules/domains/course-docs/repository-and-site.md
+normative: true
+rationale: null
+ref: ''
+reviewed: SfrBsvaoN1L_wogHmdhx0q3SNqF41fa_5T5ghT4H09I=
+text: |
+  - Secrets MUST NOT be stored in course content repositories. `.env.local` is
+    local-only and belongs in `course-docs-site`, not in content repositories.
+  - Preview course content through `course-docs-site` by setting
+    `COURSE_CONTENT_SOURCE`.

@@ -1,0 +1,37 @@
+active: true
+derived: false
+header: ''
+level: 1.149
+links: []
+module: rules/domains/course-exams/question-authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: hBdz8ZCY-HD7JjGih_mZHcdx4hFUPrbpkOYg8c5AT9U=
+text: |
+  - A regular term exam MUST emphasize lessons 7 through 13 more than lessons 1
+    through 6 unless the user explicitly specifies a different weighting.
+  - A question's `time_budget_seconds` estimates answer workload. Change an
+    existing budget only for a material workload change or explicit teacher
+    instruction, not solely because the assessment kind changes.
+  - For approved assessment reuse, preserve question content,
+    scoring criteria, points, and timing except for explicitly
+    requested changes. Correct historical assessments only
+    within authorized scope.
+  - Confirm the effective maximum score and time limit.
+    Use `score_cap` when capped scoring is intended.
+  - Match the effective maximum score to the exam's full score.
+  - Default midterm limits: 20 points and 20 minutes per
+    allocated class period. Default regular-term limits:
+    80 points and 60 minutes. Explicit teacher instructions,
+    including unlimited timing, override these defaults.
+  - For beginner course exams, write questions that students can answer when they
+    can solve the course exercises for the taught scope.
+  - When the user specifies that certain skills are more important for continuing
+    later classes, assign higher scoring weight to those skills.
+  - Distribute exam points across the important taught targets and avoid
+    overrepresenting one surface pattern unless the user explicitly prioritizes
+    it.
+  - Before writing each question, decide its `出題意図`. Write the question so that it
+    tests that intent.
+  - Put `出題意図` at the beginning of `## Explanation`.

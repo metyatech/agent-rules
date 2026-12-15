@@ -1,0 +1,18 @@
+active: true
+derived: false
+header: ''
+level: 1.85
+links: []
+module: rules/domains/course-docs/repository-and-site.md
+normative: true
+rationale: null
+ref: ''
+reviewed: w4HL4o-XFkVPxeiqeREKfD4CJChNv-uRZMTyHlA-wuE=
+text: |
+  - Do not treat a page, Nextra navigation entry, or file path as a Learning
+    Unit or substitute it for Event order.
+  - Course Docs MAY use Nextra navigation order where it represents material
+    progression. If navigation order is incomplete, progression may be uncertain;
+    a path-based fallback MUST NOT be described as lesson order.
+  - Do not require a separate session plan or teacher lesson graph when Learning
+    Events already express progression.

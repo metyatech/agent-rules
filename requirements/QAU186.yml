@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.186
+links: []
+module: rules/domains/dotfiles/agent-dotfiles.md
+normative: false
+rationale: null
+ref: ''
+reviewed: VET_4Mt0rBzET-yJnWSUSwLPwwzTcKI0KNrJ5-vSoOw=
+text: |
+  - Keep routine reports limited to conclusion, issue/no issue, and next step.

@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.207
+links: []
+module: rules/domains/education/teacher-workflow.md
+normative: false
+rationale: null
+ref: ''
+reviewed: MOZUf1mjPxGlTLlOhH7MfSUY-TGmmN3yKDSpEBlYbWI=
+text: |
+  - For teaching and assessment tools, minimize per-material setup, updates,
+    and checks for teachers. Derive information from existing sources rather
+    than duplicating it; justify additional manual maintenance by its practical
+    benefit relative to the workload.

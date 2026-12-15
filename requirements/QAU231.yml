@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.231
+links: []
+module: rules/domains/markdown-to-qti/project.md
+normative: true
+rationale: null
+ref: ''
+reviewed: pxeWsXk1bwVsqIFnc6FHI2XtX36IYv3soSjwMk1TXp0=
+text: |
+  - Cloze processing MUST preserve the surrounding rich presentation tree and MUST
+    NOT flatten rich HTML to Markdown or plain text to locate blanks.

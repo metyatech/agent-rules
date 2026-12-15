@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.122
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: CtCGugxlZa3eYlh_FYpBRXFEzDqtEs9Lb4jP82wOc68=
+text: |
+  - `ref` MUST point within the same course's `question-bank/` subtree.

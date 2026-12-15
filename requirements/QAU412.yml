@@ -1,0 +1,18 @@
+active: true
+derived: false
+header: ''
+level: 1.412
+links: []
+module: rules/global/engineering-standards.md
+normative: false
+rationale: null
+ref: ''
+reviewed: M_n-9yL8uaIgTo8q5Hs8tk5lWZEPXVIn-bywRdkZtGs=
+text: |
+  - Prefer suitable established methods, maintained upstream tools and sufficient
+    defaults. Verify existing solutions first; limit custom development and
+    maintenance to unmet needs. Use deterministic checks and exact
+    path/symbol/string search. Narrow
+    12+ source candidates via semantic jev_rank (paths/globs), then
+    relevance-based
+    jev_pick within supplied list.

@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: 1.145
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: w2QW-F8F2BPFL-G5ve26hhDxg76RUCUHfkWmGg5Qhwk=
+text: |
+  - There is no backward compatibility with the old `- N: ...` inline-point
+    scoring form or the old string-item manifest format.
+  - There is no backward compatibility requirement for retired qti-prefixed
+    presentation aliases.
+  - Validation MUST hard-fail on the old `- N: ...` scoring form, on string
+    manifest items, and on a root `type` field.

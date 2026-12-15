@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.274
+links: []
+module: rules/domains/python/repository.md
+normative: false
+rationale: null
+ref: ''
+reviewed: tcwyDsBGOL2hsKY6-JXERSQy0BZzdUebu4XG_4IGb5o=
+text: |
+  - If the repository uses `pytest`, run the relevant pytest suite after
+    behavioral changes.

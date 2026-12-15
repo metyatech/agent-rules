@@ -1,0 +1,22 @@
+active: true
+derived: false
+header: ''
+level: 1.65
+links: []
+module: rules/domains/course-docs/authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: logRQq2bmrXKwr_qi0rcCMupbVhWSeDUFDLMXyC0_Eg=
+text: |
+  - For novice-facing explanations outside initial instruction, do not make later
+    material necessary to decode earlier prose.
+  - Exact literal values, identifiers, and metaphors may appear before their
+    meaning is explained; explain them before relying on the learner to know what
+    they mean.
+  - The prompt, nearby instructions, and control labels MAY establish task meaning
+    together using only context already introduced. Missing or mismatched task
+    meaning is an authoring/validation defect; see `repository-and-site.md` for
+    the runtime fallback contract.
+  - Do not replace learner responses with detached summaries merely for renderer
+    uniformity.

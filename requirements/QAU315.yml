@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.315
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: DKgzc4xxOePdky-2oL-a7pB8lN5J2FqOPhnZ_LS7Rtg=
+text: |
+  - Log errors/warnings and return early; do not use LogTemp.

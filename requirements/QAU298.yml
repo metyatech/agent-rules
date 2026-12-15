@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.298
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 2iH51c38gjvUz5bpfc-l4ZoqDZklgXrTLUMZBrRqdl0=
+text: |
+  ## Architecture and design

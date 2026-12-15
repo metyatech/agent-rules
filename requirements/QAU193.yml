@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.193
+links: []
+module: rules/domains/dotfiles/agent-dotfiles.md
+normative: false
+rationale: null
+ref: ''
+reviewed: -xK-xkR7pGSTtwz3JifQNPmmYK2Voc6_oxxyUTmRTi0=
+text: |
+  - Never commit secrets, auth/session artifacts, or machine-local trust/state values.

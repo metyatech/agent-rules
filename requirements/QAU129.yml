@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.129
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: bZKd4bYB12ZV-WP8lXlPjvj-wlat0kpj5MYqts1Y0DQ=
+text: |
+  - Every manifest MUST declare `time_limit_seconds` as a positive safe integer,
+    exact `sum`, or exact `unlimited`; omitted limits are invalid. A finite value
+    overrides item budgets; explicit unlimited remains unlimited. Sum requires
+    every question budget, safely sums finite budgets, and resolves unlimited if
+    any question budget is unlimited, regardless of item order.

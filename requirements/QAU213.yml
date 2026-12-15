@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.213
+links: []
+module: rules/domains/markdown-to-qti/project.md
+normative: false
+rationale: null
+ref: ''
+reviewed: rrG6L7sZHWyg687LlBlVpv7GAG-JHHgbTFw-zBOIz7g=
+text: |
+  ## TypeScript / npm conventions

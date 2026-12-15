@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.332
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: pa7EhFNAQb1fPuThznoZKnnGKVeX7uiEnb_84lc17mk=
+text: |
+  - Select automation, functional, editor, packaged or other applicable tests
+    by the changed behavior and risk. Preserve all required repository gates;
+    verify the intended compiled/runtime behavior and record reproducible issues.

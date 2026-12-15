@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.305
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: ZY_Z4j7Ka8M0G0Y656-tJ5VxvK-Zmc6DjLKBVpZvIjs=
+text: |
+  - Do not use C++ exceptions.

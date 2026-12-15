@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.217
+links: []
+module: rules/domains/markdown-to-qti/project.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 3xTbpIvcEWRmMqtyZL30n3UxIH9bD86Y8RCqfXo_UOU=
+text: |
+  - Favor immutable data, explicit types at boundaries, and clear error types.

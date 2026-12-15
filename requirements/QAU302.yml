@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.302
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: HI2LtZfojoXyC5f1Xzuxzst_DHqjz16yGvkI2G7HN90=
+text: |
+  - Avoid global state and service-locator patterns; inject dependencies via
+    interfaces/factories.

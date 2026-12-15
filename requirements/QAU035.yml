@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.35
+links: []
+module: rules/domains/agent-tooling/composition.md
+normative: true
+rationale: null
+ref: ''
+reviewed: RpBPnTkcMTW8AgJw3bi09amxwIxnVfkcWuvUgIxES7U=
+text: |
+  - Agent tooling repositories MUST keep generated instruction files reproducible
+    from `agent-ruleset.json` and the selected `profile`.

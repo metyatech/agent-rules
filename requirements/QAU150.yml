@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: '1.150'
+links: []
+module: rules/domains/course-exams/question-authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: pzzQmCPEuBQUClVt9zJUGl1qq7OvgQ1W0L-GPd5GSrc=
+text: |
+  - Make each question self-contained across its prompt, options, code
+    examples, and explanation: define all answer-relevant objects, variables,
+    initial states, constraints, and references; never refer to absent code or
+    figures. Remove redundant introductions, repeated conditions, and
+    restatements without losing facts needed for a unique answer. Explanations
+    MUST give the decisive reasoning, not merely repeat the answer.

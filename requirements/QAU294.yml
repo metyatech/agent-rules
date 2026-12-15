@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.294
+links: []
+module: rules/domains/syllabus/authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: b4SUOt6H_UMZ4NCNIJFQ7KEHdZ1pSi7NqPEgHXyhHwc=
+text: |
+  - Syllabus entries SHOULD describe lesson scope in stable material terms rather
+    than one-off classroom events.
+  - Do not add a separate material `type` field unless the user explicitly
+    requests one.

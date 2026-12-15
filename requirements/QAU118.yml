@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.118
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: 7xuojt4kNXZHo1eJw3sJZTV6BJLXg1oDNyQjK4T7lQA=
+text: |
+  - `items` MUST be an array of objects.

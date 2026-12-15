@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.457
+links: []
+module: rules/global/quality-and-verification.md
+normative: false
+rationale: null
+ref: ''
+reviewed: HsYj4AsQnXzTVdIF4AH0Hxa4NsYaogDhlsC7lXJTTOo=
+text: |
+  See quality-workflow, gui-standards, runtime-reliability, ci-and-billing,
+  resource-lifecycle.

@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.56
+links: []
+module: rules/domains/course-docs/authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: 3BXHEcBlLO6QyIn1YiFu4IT9-qifqRRKjv4wDyLeook=
+text: |
+  - Exercise and QuickCheck tasks MUST present the problem, then zero or more
+    `<Hint>` blocks, then exactly one `<Answer>` block.

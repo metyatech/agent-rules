@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.116
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: H0hBKxwYo8QCBsRJt45N1oUA1mLyy8xjuKhueAzv1bY=
+text: |
+  - Exam paths MAY have one or more classification directories under `exams/`.
+    Standard title matching MUST NOT restrict valid non-standard exam layouts.
+    Existing canonical root, kind, reserved-directory, question-bank reference,
+    and path safety requirements still apply.

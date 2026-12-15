@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.309
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: Ay0CuA5u8FDfldpgNDooB0Ef9WG0LRvivtptU0Dx4Yw=
+text: |
+  - Compare floats with tolerances (e.g., KINDA_SMALL_NUMBER).

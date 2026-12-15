@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: '1.410'
+links: []
+module: rules/global/command-execution.md
+normative: false
+rationale: null
+ref: ''
+reviewed: KrNyUOXEXjwlzX4tfbmVgB9fdq-PRfoTzfFBig9YTho=
+text: |
+  - Windows MXC EPERM/EACCES/WinError 5 on junctions/hard links/atomic replacement
+    incl. sandboxed/redirected %TEMP%/%LOCALAPPDATA%: capability limit, not app
+    defect/OS denial. Follow command-execution skill for junction diagnostics;
+    distinguish actual OS symlink privilege limits after approval; scope admin.
+    Never use legacy elevated, danger-full-access, disable sandbox or broadly
+    change security/config.

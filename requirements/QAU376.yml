@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.376
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: hrR6aj6d6CTLaKNd1R414bQU4lJc9v9t2beGVwLX7IU=
+text: |
+  - Multiple-choice distractors MUST NOT be joke answers, obviously unrelated
+    actions, absurd options, untaught content, or choices that can be eliminated
+    without understanding the lesson.

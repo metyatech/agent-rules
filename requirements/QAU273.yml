@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.273
+links: []
+module: rules/domains/python/repository.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 256FBeJQbnfK6HlOR_kLZb-zu8xw9Om1t9Tjn-_44sI=
+text: |
+  - Prefer existing verification commands from `pyproject.toml`, README, task
+    files, or CI.

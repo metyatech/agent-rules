@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.426
+links: []
+module: rules/global/gui-standards.md
+normative: false
+rationale: null
+ref: ''
+reviewed: PUhbx5ttYpRnL0waC_SvWgkksLQQF7faScy56T57bMQ=
+text: |
+  - Organize the primary flow around real user tasks, not the internal data
+    model; group controls by task sequence and defer secondary detail. Use task
+    language; keep domain terms only when part of users' work. For human/AI
+    systems, do not expose operator/backend-only paths in product UI unless
+    requested. Do not split beginner/expert modes unless requested.

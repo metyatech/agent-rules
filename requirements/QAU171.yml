@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.171
+links: []
+module: rules/domains/course-exams/repository-structure.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 7onVD3LrCHF0W-5X04Xo3SxaUkDf5YxKJW5G_9chVhc=
+text: |
+  - The authoritative human/AI-edited sources are the question-bank Markdown
+    question files plus the assessment manifest. The shared intermediate
+    representation is the generated QTI package.

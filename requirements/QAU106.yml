@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.106
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: 5EijmVItn4Fdxt9RzDVf8D6YtABNfScxqh2_GWjtjzs=
+text: |
+  - Preserve representable authored hierarchy, nesting, preformatted whitespace,
+    and attributes including `style`, `class`, `id`, `title`, `aria-*`, and
+    `data-*`, subject to QTI/XML/content-model constraints. HTML comments are
+    source-only notes and MUST be omitted from generated QTI.

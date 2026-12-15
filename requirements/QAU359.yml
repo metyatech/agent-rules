@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.359
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: Mx2cM0KJrmDs-V0SiPvZKcG_V7weVk0pUMdiwDQIOEc=
+text: |
+  - A weekly quiz for `wXX` MUST assess the content of lesson `XX`, where `XX` is
+    the numeric part after `w` with leading zeros ignored. For example, `w01`
+    assesses lesson 1, `w07` assesses lesson 7, and `w14` assesses lesson 14. Do
+    not apply an off-by-one mapping such as `w07` to lesson 6.

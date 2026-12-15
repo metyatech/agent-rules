@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: '1.140'
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: _LpVmiaJk7j9-NCZJkPIh_PkyZ5s6XKTKAcPhNwAKaQ=
+text: |
+  - `資料` MAY be omitted for quizzes, exams, and submissions. When present, it
+    MUST contain exactly `repo` and `path`; the existing `owner/name` repository
+    validation and safe relative-path validation apply.
+  - Quiz scoring and manifest `points` requirements remain as defined by the
+    common scoring rules above.

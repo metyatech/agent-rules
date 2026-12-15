@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: '1.260'
+links: []
+module: rules/domains/opencode/repository.md
+normative: false
+rationale: null
+ref: ''
+reviewed: lJ9-HQV-hyXdknuizoPAkwQkbCXyUaiv_emrJtWaYls=
+text: |
+  - Use type guards on `filter` to maintain downstream type inference.

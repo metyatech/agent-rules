@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.87
+links: []
+module: rules/domains/course-docs/repository-and-site.md
+normative: true
+rationale: null
+ref: ''
+reviewed: RsZIZc9tGe5BTXRrSpRpasxLS9Wjkbz3ekMrC9wt-uI=
+text: |
+  - Course docs pages MUST define page titles in frontmatter.

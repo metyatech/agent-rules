@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.306
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: v_p4KiXL0jkfq2i5bG8KCD2ckVl1rffIVkbynZtpQp0=
+text: |
+  - Prefer forward declarations and IWYU; include \*.generated.h last.

@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.365
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: _Nr0Y5MbscqJdKXAMtXrhGwG2duI-WnvOtNVu5tDa28=
+text: |
+  - Quiz prompts, answers, distractors, and explanations MUST be grounded in
+    actual taught material, not general subject knowledge.

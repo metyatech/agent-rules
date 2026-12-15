@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: '1.380'
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: p7qdJP7mSDgdCK4jQUmWTE-Tnnoty_FiTXwd3UkAfNo=
+text: |
+  - Exported quiz bundles MUST remain within the 3-7 minute duration window unless
+    the schedule marks the week as no-quiz.

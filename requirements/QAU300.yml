@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: '1.300'
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: WNOrDgzwXnhT_4i6nkl1IJpZPc9XQCrgfw-3wclulyQ=
+text: |
+  - Strictly separate Runtime vs Editor; Editor dependencies only in Editor
+    modules.

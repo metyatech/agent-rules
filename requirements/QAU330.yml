@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: '1.330'
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: ryZncXdN0XgR7WVLZHkmjOzHKCVbCVT8Q6kFzdM7ljo=
+text: |
+  ## Build and tests

@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.289
+links: []
+module: rules/domains/skill/repository.md
+normative: true
+rationale: null
+ref: ''
+reviewed: yO5m3R_AhXqlpQlja34FYJG9UFp-6msT8-6_JCOG2Ow=
+text: |
+  - Skill repositories SHOULD use the MIT license unless the user specifies otherwise.

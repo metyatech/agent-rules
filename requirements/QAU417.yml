@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.417
+links: []
+module: rules/global/engineering-standards.md
+normative: false
+rationale: null
+ref: ''
+reviewed: D2OotaOSzsffFMG_QfvqPb4hhSWO1Q9XNiB2EX7lZ48=
+text: |
+  - Unify equivalent concepts across targets; share logic, isolate differences in
+    inputs/config. Manage/distribute interdependent tool files as one reusable
+    bundle, not individually enumerated files.

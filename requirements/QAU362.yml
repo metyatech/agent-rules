@@ -1,0 +1,18 @@
+active: true
+derived: false
+header: ''
+level: 1.362
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: qpkfK_2V1cazKLjLrUg0SxBwwfGD9gGMD3mMdElHQ-0=
+text: |
+  - A tentative scope inferred from earlier confirmed progress, the syllabus,
+    or materials MUST NOT be treated as taught progress without teacher approval.
+    A syllabus describes the plan and MUST NOT be changed automatically to match
+    actual progress; do not automatically request a syllabus update when progress
+    differs.
+  - Publishing a quiz to Track requires explicit teacher approval; authoring,
+    validation, or export alone does not authorize publication.

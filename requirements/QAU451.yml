@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.451
+links: []
+module: rules/global/posture-and-delivery.md
+normative: false
+rationale: null
+ref: ''
+reviewed: BBhR60BTu0aLQ9H_q0h1T3lLQJOhKY8wejti3c2lugk=
+text: |
+  - Resolve uncertainty by inspection/tests/reliable checks where possible.
+    Reassess changed premises against goal/criteria; continue with compatible
+    updates unless premise itself required. Escalate only user-only judgment
+    gaps; never fill them with agent defaults. State material scope/risk/cost/
+    irreversibility/inferred intent with next step.

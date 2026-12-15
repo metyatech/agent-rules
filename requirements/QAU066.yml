@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.66
+links: []
+module: rules/domains/course-docs/authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: Vs8o8CzYviI_3KByn2hhdMlLmBWPbAnZYocJxZQfpPw=
+text: |
+  - Informative tutorial visuals MUST have text alternatives appropriate to their
+    role. For complex annotated screenshots or diagrams, use short `alt` text for
+    purpose/identity and put the detailed equivalent in adjacent learner-visible
+    text or another long-description mechanism.

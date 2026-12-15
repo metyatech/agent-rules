@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.331
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: uOZFw_qRftBT3TUdU2CpJ06YozLq9xwJVVMHdFUfkdc=
+text: |
+  - Use the repository's canonical build/test workflow and the target Engine
+    version. Reuse UnrealBuildRunTestScript where configured; otherwise use
+    supported Unreal build/test commands or the existing plugin workflow. For Fab
+    releases, use `fab-unreal-publishing` and `fab-plugin-release-tools`.

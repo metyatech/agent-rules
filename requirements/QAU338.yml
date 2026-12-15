@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.338
+links: []
+module: rules/domains/unreal/fab-publishing.md
+normative: true
+rationale: null
+ref: ''
+reviewed: a6POBmTi58iAOWiMHMb_wWQR7DMn3YUBXGLpsJOukvA=
+text: |
+  - Sales optimization review and Human Approval MUST remain separate states.

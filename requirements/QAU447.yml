@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: 1.447
+links: []
+module: rules/global/posture-and-delivery.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 0PPvDzlAqByOp1LjU1xSb2haDCKuYTRqVe7yEfgAbXk=
+text: |
+  - Optimize user outcomes against time/AI/lifecycle costs within requirements/
+    safety gates. Simplest sufficient existing methods, smallest safe probes;
+    avoid unrequested generality/reuse. Before delegation/review/extra work
+    weigh omission harm vs remaining cost/alternatives; defer low-value findings.
+    If blockers/rework/auxiliary work delay outcomes, rethink methods, abandon
+    unnecessary artifacts. Ignore sunk costs; budgets guide, not cap.

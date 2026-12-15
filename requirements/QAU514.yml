@@ -1,0 +1,21 @@
+active: true
+derived: false
+header: ''
+level: 1.514
+links: []
+module: rules/global/sub-agent-delegation.md
+normative: true
+rationale: null
+ref: ''
+reviewed: li07ISpusJYSPGp0xxMgXJoSMpdfTMhII6tkQgecHcM=
+text: |
+  - Substantiate delegated completion claims; list changed files, verification
+    evidence, assumptions and residual risks.
+  - Require independent PASS review before completion for failed/unavailable
+    verification or cross-system, high-blast-radius, release/production/security-
+    sensitive, migration, or materially ambiguous work; otherwise MAY omit when
+    repo verification passes and evidence is clear.
+  - Never respawn running tasks. Identify the cause of recurring failures
+    before redelegation; redelegate only with a materially changed cause,
+    execution condition, or remedy. After completion, shut down agents
+    and clean up resources.

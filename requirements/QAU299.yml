@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.299
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 4priqVYzPJExlyRCj3OPTg9Gct4BKBmp11QhcWhWPdM=
+text: |
+  - Apply global engineering design principles proportionately, including public
+    API compatibility. Keep unrelated features separate; introduce interface,
+    implementation or test modules only when a real dependency or isolation need
+    warrants the additional boundary. Exclude test-only code from shipping builds.

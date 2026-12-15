@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.86
+links: []
+module: rules/domains/course-docs/repository-and-site.md
+normative: true
+rationale: null
+ref: ''
+reviewed: Mz8lPwOIuffcz7yThKqLxRltBpacihxJRc264-jDhuI=
+text: |
+  - Generic tool-agnostic specs MUST remain in their dedicated repositories.
+    Course Docs Site-specific presentation conventions belong in
+    `course-docs-platform` or the `course-docs` domain, not generic specs.

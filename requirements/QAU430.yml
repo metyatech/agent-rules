@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: '1.430'
+links: []
+module: rules/global/gui-standards.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 99_kRFwifejK4l8IEyEjtNGCLP4BT5Trvy8YkQyZhIM=
+text: |
+  - Personal UI: accessible names, visible focus, primary-flow keyboard access
+    and non-color cues where relevant; no default full WCAG conformance, scans
+    or new accessibility harness. External-user UI or explicit accessibility
+    requirements: meet WCAG 2.1 AA contrast (4.5:1 text, 3:1 large text/UI)
+    and other applicable targets; retain visible focus or equivalent.

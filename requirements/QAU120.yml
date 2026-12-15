@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: '1.120'
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: NK9whvBMHS6inFrbHm9gvrzWVslZdz-eVjLk-Y4dkjk=
+text: |
+  - `id` MUST match `/^[A-Za-z0-9][A-Za-z0-9_.:-]*$/` and MUST be unique within
+    the manifest.

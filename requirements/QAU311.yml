@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.311
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: sWm-nOtL6sXiUqHBj7IbRQR2p_HyuRhQSx2WfweIPHc=
+text: |
+  - Create UObjects with NewObject/CreateDefaultSubobject, not direct
+    constructors.

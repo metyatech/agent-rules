@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.172
+links: []
+module: rules/domains/course-exams/repository-structure.md
+normative: false
+rationale: null
+ref: ''
+reviewed: msvuNVMLHDc62C6AvmZDvkrK3gE2-_4nfLrvtyGGzIU=
+text: |
+  - Track publish workflows should treat the QTI package as the source artifact
+    when publishing support is available.

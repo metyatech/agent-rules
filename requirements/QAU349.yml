@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.349
+links: []
+module: rules/domains/web/web-ui-and-testing.md
+normative: false
+rationale: null
+ref: ''
+reviewed: SoHr-7lG2teT455lAC-eatja6QwInHayuJQr-ERmbnU=
+text: |
+  - For user-visible UI changes, verify in a real browser; if not possible,
+    explain and provide manual steps.

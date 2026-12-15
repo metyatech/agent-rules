@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.369
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: Q5ob02ffEzYlAwMJeIn7-TX3-NPQHknUmT4A29sjEp0=
+text: |
+  - Prompts MUST NOT ask what happened in a specific lesson, such as `第N回で何をしましたか`.

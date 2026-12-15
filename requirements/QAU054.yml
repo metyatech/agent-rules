@@ -1,0 +1,21 @@
+active: true
+derived: false
+header: ''
+level: 1.54
+links: []
+module: rules/domains/course-docs/authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: dmUvTDMc9dn7aHS4FWC93hTVnBlzWOIDa40b6JRXhqA=
+text: |
+  - Initial Events MUST use `<Instruction>` and `<ProblemSolving>` as explicit
+    stage markers, each as a direct child of the Event Section. Markers MUST NOT
+    appear outside an initial Event, inside non-initial Events, or nest inside one
+    another.
+  - Order the stage markers to match `pattern`: Instruction before ProblemSolving
+    for `instruction-first`, and ProblemSolving before Instruction for
+    `problem-solving-first`.
+  - Do not treat Productive Failure as another name for problem-solving-first.
+    Follow the platform metadata contract without inventing an agent-side semantic
+    test for whether an Event qualifies.

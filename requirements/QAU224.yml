@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.224
+links: []
+module: rules/domains/markdown-to-qti/project.md
+normative: true
+rationale: null
+ref: ''
+reviewed: 8Ghj79rMgR3yqE-o6IujSW1g33MVKvhOD9-jI8r2rcE=
+text: |
+  - CommonMark/GFM and normal raw HTML MUST share one structured conversion
+    pipeline: MDAST to HAST, parsed raw HTML merged into that HAST, then XML-safe
+    QTI serialization.
+  - Raw HTML is first-class authored input, not opaque text. Do not introduce a
+    parallel string-replacement presentation pipeline.

@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.524
+links: []
+module: rules/global/writing-and-documentation.md
+normative: false
+rationale: null
+ref: ''
+reviewed: KJ-tUo1jlg1cTEaOdIbrKufeR6k00JoKcnwSIFGZmB4=
+text: |
+  - Documentation examples: repo-relative paths/placeholders; no user-specific
+    paths, fixed workspaces, drive letters or personal data.

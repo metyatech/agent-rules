@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.117
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: 6lwXAyJS-6a87VfSNbLi63v-f_R9v5Tm0ppvgSoQLak=
+text: |
+  - The manifest root MUST otherwise contain only path-appropriate `title`,
+    required `time_limit_seconds`, optional `score_cap` and `submission: zip`,
+    and `items`.

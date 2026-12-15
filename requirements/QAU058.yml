@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.58
+links: []
+module: rules/domains/course-docs/authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: dwtdglrLNqBpbynCY0gYLjQQMRIteCFKzDGZlzCy1mY=
+text: |
+  - Hints SHOULD default to material already covered in this or a guaranteed
+    earlier lesson. Hints MAY explicitly teach new information; they MUST NOT
+    require unfamiliar information as already known without explaining it.

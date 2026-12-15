@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.135
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: 7mjizjUqLf6dHO9BM5-2mBJsPIM-JmPIYba7Gx5gefo=
+text: |
+  - `資料` MAY be omitted. When present, it MUST contain exactly `repo` and
+    `path`.

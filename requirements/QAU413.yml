@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.413
+links: []
+module: rules/global/engineering-standards.md
+normative: false
+rationale: null
+ref: ''
+reviewed: GDAoCMf3ua3ADkdcV1730puhKj_mRzEZHMUVP7K7Y5M=
+text: |
+  - jev_decide only for plan-changing choices among 2–6 plausible options with
+    evidence/user priorities; retain ask_user, investigate, none. jev_verify:
+    specific claims against direct evidence; jev_navigate: supported multi-step
+    browser work.

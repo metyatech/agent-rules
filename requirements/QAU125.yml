@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.125
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: OVL8uab98n4EUE4YItnfklJ5Skb5wtLV0s3-o_nZg0A=
+text: |
+  - `points` length MUST equal the `## Scoring` bullet count in the referenced
+    question.

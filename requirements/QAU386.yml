@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.386
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: 2IOKauh36dPFCMep5tXynIbCi0ZHt8T1UMV-cJSJh74=
+text: |
+  - Before reporting a weekly quiz change as complete, the agent MUST run the
+    relevant question validation command, export the affected week, inspect the
+    export result for Track-facing issues, and apply the global
+    quality-and-verification rules.

@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: '1.360'
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: kTVNj50KqZtcf4YuGP5DLXwl5b4UPn_3s2RGHdMoV2s=
+text: |
+  - Before drafting or revising a weekly quiz, the agent MUST identify the target
+    week, matching lesson number, schedule entry, syllabus scope, and relevant
+    taught material.

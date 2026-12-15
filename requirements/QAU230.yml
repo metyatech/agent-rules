@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: '1.230'
+links: []
+module: rules/domains/markdown-to-qti/project.md
+normative: true
+rationale: null
+ref: ''
+reviewed: kOHxNCuOvLpI4UneWoRhiqhYZpZb5nJ09hy7Ke4An14=
+text: |
+  - Choice `## Options` MUST be a flat Markdown task list. Checked state
+    determines correctness, task-list checkbox syntax is structural metadata and
+    MUST NOT render inside `qti-simple-choice`, rich option content MUST remain
+    structured HTML, and list order determines choice order.

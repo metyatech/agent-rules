@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.322
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: hL865CzUB45fDd_gOPk9t_36Ybd_FVz1ZWXWzMFu9Yw=
+text: |
+  ## Performance and async

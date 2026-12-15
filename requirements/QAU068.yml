@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.68
+links: []
+module: rules/domains/course-docs/repository-and-site.md
+normative: false
+rationale: null
+ref: ''
+reviewed: UAdfFAkbJhMt8B0a26Y6uU9YYivvb5lbNhJ869aOr3I=
+text: |
+  # Course Docs Repository and Site Architecture

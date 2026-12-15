@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.525
+links: []
+module: rules/global/writing-and-documentation.md
+normative: false
+rationale: null
+ref: ''
+reviewed: o6szZckVd3w8XboWiCgJ4kRvm5DhIzC5-U-G27aHKUc=
+text: |
+  - Record durable repo-relevant conclusions/evidence/failed approaches/unknowns
+    in repo docs; omit secrets, logs and task-only evidence. Local Markdown links
+    document-relative.

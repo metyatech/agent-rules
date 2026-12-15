@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.377
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: _idosEEtXT8ikiEXeYnSyPpJNZ3mB6HI7jGFQYA00V8=
+text: |
+  - Multiple-choice prompts and choices MUST be written in parallel forms so the
+    correct answer is not revealed by wording differences.

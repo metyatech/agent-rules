@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.115
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: WH-DZVwT3ZEdAbMVqDkrsyFipJWEMO0bT9K9-6lvKx0=
+text: |
+  - All other valid assessment paths MUST contain an explicit string `title`
+    that is not empty or whitespace-only. Preserve the title text as supplied.

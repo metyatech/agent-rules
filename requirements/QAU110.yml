@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: '1.110'
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: DRTSd_vU8PD-iyb_Dl_KOgz4K9okcVRI8JAEws-oHvo=
+text: |
+  - Generated QTI is the presentation source for Track. QTI-to-Track conversion
+    MUST remain structured and HTML-native, with no Markdown intermediate or
+    Markdown reparsing; it MUST preserve rich choices, nested pre/code markup,
+    images, tables, lists, links, headings, and preformatted whitespace where
+    representable.

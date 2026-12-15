@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.105
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: Iv9Uu9x4ROaUTtOHGoeaAV8YmWvqR2mUZ6VDW0VFlxk=
+text: |
+  - Retired qti-prefixed presentation aliases are FORBIDDEN. Do not restore or add
+    backward-compatibility shims for them.

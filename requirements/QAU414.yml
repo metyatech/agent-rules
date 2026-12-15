@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.414
+links: []
+module: rules/global/engineering-standards.md
+normative: false
+rationale: null
+ref: ''
+reviewed: rIwm2atNgCyat7wkMySEqS0XrWL4sVpXf_tymXjduhg=
+text: |
+  - No Jev for generation, multi-hop reasoning, deep patch correctness review,
+    deterministic test/build/Git/version/hash/CI facts or repeated unchanged
+    decisions. Completion/generic next-step judgments optional. Low confidence/
+    invalid/escape results/service failure: stronger reasoner or ask person.

@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: '1.310'
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: Er4YtArGwm_YXAKG1efM5vMsT11aUwl1YLDdy27rbus=
+text: |
+  - Use GC-visible references for retained strong UObject ownership (normally
+    `UPROPERTY` with `TObjectPtr`), and lifetime-appropriate weak, soft or other
+    supported object references. Use ownership-appropriate smart pointers for
+    non-UObjects. Raw pointers are acceptable for bounded non-owning use with
+    guaranteed lifetime; never rely on them to keep a UObject alive.

@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: '1.280'
+links: []
+module: rules/domains/skill/repository.md
+normative: true
+rationale: null
+ref: ''
+reviewed: 0weEZa8iLF96rsAX1wPa--Pcpk2IeEBK7C4a-hKV7OA=
+text: |
+  - `name` MUST be lowercase alphanumeric with hyphens, at most 64 characters.

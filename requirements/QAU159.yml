@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.159
+links: []
+module: rules/domains/course-exams/repository-structure.md
+normative: true
+rationale: null
+ref: ''
+reviewed: yiVryKloyM5n54jMnFbUOpTi9CpEgRzQtVMd43t8nI8=
+text: |
+  - New course-local scripts, `package.json` files, lockfiles, verification
+    wrappers, or workflow implementations MUST NOT be added under
+    `courses/<slug>/`.

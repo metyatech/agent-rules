@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.399
+links: []
+module: rules/global/command-execution.md
+normative: false
+rationale: null
+ref: ''
+reviewed: HaybKkL0fIO4vmJIHdiH1I9mreqL7a-EC2zGpj7cfts=
+text: |
+  - Missing/changed tools/config: verify MCP
+    access or report blocker and stop dependent work. Third-party failures:
+    check latest stable when relevant, document persistent limits, use
+    deterministic workarounds.

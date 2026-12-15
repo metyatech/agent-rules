@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.215
+links: []
+module: rules/domains/markdown-to-qti/project.md
+normative: false
+rationale: null
+ref: ''
+reviewed: udgHz4BSWykqxh36xpJ7Q57dxP1FPor2_uXfClhPTNc=
+text: |
+  - Do not require Java, Gradle, a JDK, or JVM launchers for normal install or
+    runtime use.

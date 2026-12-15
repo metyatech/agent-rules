@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.136
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: WQzKlCFVbe52RbjoIm1TRzDRK_zm2GqSTmnN22KaG7c=
+text: |
+  - When `資料` is present, `資料.repo` MUST use the `owner/name` form.

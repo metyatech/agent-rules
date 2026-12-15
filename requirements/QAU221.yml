@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.221
+links: []
+module: rules/domains/markdown-to-qti/project.md
+normative: false
+rationale: null
+ref: ''
+reviewed: nWxbjmWE9iAe0zT8ikJxmGB0raxbm1WxJVAxVtAuP7U=
+text: |
+  - Avoid random IDs unless explicitly required.

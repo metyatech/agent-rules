@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.326
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: Js6XtRI7XWFK-0kOC5hdpQsiOcng_EHXj7D_AeU9y0E=
+text: |
+  - Prefer Enhanced Input for new input systems where applicable; preserve existing
+    supported mappings unless migration is needed.

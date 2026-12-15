@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.152
+links: []
+module: rules/domains/course-exams/question-authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: Aqax68l8XmUxhtjlrFgH7HGrP_uCqAfrBuPvn5_I-VQ=
+text: |
+  - Preparation and regular exams MUST have the same number of questions.
+    Questions with the same question number MUST assess the same knowledge or
+    skill, even when their specific content differs.

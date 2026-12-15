@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.371
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: fu5u9FGM56FIaFM5kFEpiz4rqE9xwGNVK1TL7jDDAEo=
+text: |
+  - Weekly quizzes MUST contain no more than 4 questions. Apply this cap when
+    creating or revising a quiz; do not bulk-change existing quiz data as part of
+    this authoring rule.

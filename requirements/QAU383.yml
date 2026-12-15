@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.383
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: YMkJZDFhLGXbC8iItQXyGxgeEkLtySu7t8mzcvA-EjI=
+text: |
+  - Every question SHOULD include concise feedback suitable for short Track review.

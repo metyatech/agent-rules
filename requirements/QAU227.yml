@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.227
+links: []
+module: rules/domains/markdown-to-qti/project.md
+normative: true
+rationale: null
+ref: ''
+reviewed: GexsFAgrpsw85A5f4H0bAGVd-_FcXm9lcUMiFYC6Qgc=
+text: |
+  - HTML comments are source-only authoring notes and MUST be omitted from QTI output.

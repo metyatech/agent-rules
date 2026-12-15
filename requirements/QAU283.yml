@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.283
+links: []
+module: rules/domains/skill/repository.md
+normative: true
+rationale: null
+ref: ''
+reviewed: bqM6t4yf-NqakdEroYiI8u4xSmJCbxt1BiG9WuzDgvY=
+text: |
+  - Platform-specific examples MUST live in `README.md`.

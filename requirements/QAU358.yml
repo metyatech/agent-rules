@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.358
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: NarWPBmiWrT82v4Bh_JLCAR9dD2QxqGqOQhMpM_MhTo=
+text: |
+  - Weekly quizzes MUST help students retrieve taught lesson content, check
+    whether they understand it, and identify knowledge gaps.
+  - Select quiz content by the taught lesson's learning objectives, not merely
+    the material used. Do not require recall of facts specific to teaching
+    materials, examples, or topics unless those facts are learning objectives.

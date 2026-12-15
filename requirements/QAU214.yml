@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.214
+links: []
+module: rules/domains/markdown-to-qti/project.md
+normative: false
+rationale: null
+ref: ''
+reviewed: pMNcM_vP-N-vNSSU433GHRyJG4VmYj5HLkDXGfoYDLQ=
+text: |
+  - Use TypeScript with a Node.js ESM npm package and expose the `markdown-to-qti`
+    bin through `package.json`.

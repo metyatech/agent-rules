@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.461
+links: []
+module: rules/global/quality-and-verification.md
+normative: false
+rationale: null
+ref: ''
+reviewed: uP0OBlpAt-G6yua7gv1wcEB40SOPt7tq1sTxafn5uwM=
+text: |
+  - Retained behavior changes (incl. executable code/config in text):
+    risk-proportionate tests. Disposable probes: safe direct execution/
+    independent observation. Content-only: verify affected accuracy/requirements/
+    format/references/conversion/rendering; omit unaffected optional system tests.
+    Bug fixes: red/green regression where feasible; else document evidence/gaps.

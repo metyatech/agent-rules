@@ -1,0 +1,21 @@
+active: true
+derived: false
+header: ''
+level: 1.61
+links: []
+module: rules/domains/course-docs/authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: y10K_MLDVTTR7FG0tfpcEYRjM9a3Xhaw9mdlwVXBWBY=
+text: |
+  - Exercise is a task/container format, not a learning phase. Near-copy and
+    routine application tasks MAY use `<Exercise>`; the component name alone does
+    not make a task transfer.
+  - In Learning System content, bind objective evidence with metadata-only
+    `<Evidence>` around an existing learner-facing surface when an explicit
+    evidence mapping is needed. Allowed surfaces are `<Verify>`, `<QuickCheck>`,
+    `<Checkpoint>`, and `<Exercise>`; `demonstrates` is `application`,
+    `retrieval`, or `transfer`.
+  - Do not infer evidence kind from a component name. `<Recovery>` is not an
+    Evidence surface. `<Evidence>` supplies a binding; it is not assessment UI.

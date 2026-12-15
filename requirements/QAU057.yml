@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.57
+links: []
+module: rules/domains/course-docs/authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: HsDrSt5Dsmo94-2BAR0fPTGGSyOVYu8HXOmriYgbu8w=
+text: |
+  - The first Hint SHOULD avoid unnecessarily revealing the answer immediately.
+    Multiple Hints MAY become progressively stronger or more explicit.

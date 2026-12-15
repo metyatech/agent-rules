@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.516
+links: []
+module: rules/global/unreal-game-creation.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 9Z1vMpdVhkxjngakS5uqomMb-4dNAgWxgbxzuqdHL4k=
+text: |
+  Only active `.uproject` game creation tagged `$unreal-mcp`.
+  Use `unreal-game-director`, `router`, and official `unreal-mcp`.
+  Prefer Epic MCP; discover schemas and read-only check.

@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.519
+links: []
+module: rules/global/writing-and-documentation.md
+normative: false
+rationale: null
+ref: ''
+reviewed: P1G_-O40DcbtwRiigjH-RpASOg79GWZOJE0lKsTW3Ug=
+text: |
+  - Brief user-outcome progress; prefer long uninterrupted execution blocks.
+    Internals/command transcripts only on request. Report unresolved technical/
+    environment issues at task end.

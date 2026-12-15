@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.348
+links: []
+module: rules/domains/web/web-ui-and-testing.md
+normative: false
+rationale: null
+ref: ''
+reviewed: VK6YlFC-vW3-C6QeddcG6ZRFVsB1SLmptDMj3-y5YeI=
+text: |
+  ## UI verification and E2E

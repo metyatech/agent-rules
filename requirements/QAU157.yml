@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.157
+links: []
+module: rules/domains/course-exams/repository-structure.md
+normative: true
+rationale: null
+ref: ''
+reviewed: 3k8OJkce94mmpBPh1KUhRp8u_tYupqba_uBQwgcQlBY=
+text: |
+  - Course data MUST live under `courses/<slug>/`.

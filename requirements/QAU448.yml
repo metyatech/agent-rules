@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.448
+links: []
+module: rules/global/posture-and-delivery.md
+normative: false
+rationale: null
+ref: ''
+reviewed: FOoQYkSat33ExFPEPygoLJzVBAFq7_lueojZkii4P1M=
+text: |
+  - Before acting identify exact user-visible effect and producing
+    surface; never substitute proxies for authoritative state change.

@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.272
+links: []
+module: rules/domains/python/repository.md
+normative: false
+rationale: null
+ref: ''
+reviewed: oPykiL4WpA8jfqdjZWo1SfRRI-yA_8DIBAGpj3mr28E=
+text: |
+  - Use the repository's configured Python version and tooling instead of
+    introducing a new package manager.

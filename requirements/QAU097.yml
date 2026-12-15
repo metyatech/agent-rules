@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.97
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: rPIUA3LxWPdodnahmjrZQqZ1WHXIA-8yBc6zcgnbvX4=
+text: |
+  - `## Type` MUST NOT be used. Put the type in `question_type` frontmatter
+    instead.

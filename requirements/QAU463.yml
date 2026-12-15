@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.463
+links: []
+module: rules/global/quality-and-verification.md
+normative: false
+rationale: null
+ref: ''
+reviewed: Fzxe86buzM9NQlm5sHe12HeCQc48aCFDA5ou5Kq7ifk=
+text: |
+  - Security controls based on actual exposure/impact: internet-accessible
+    services, untrusted input/code execution, credentials/sensitive data,
+    destructive operations, external users/distribution, known exploitable flaw.
+    Public visibility/dependencies alone don't trigger scanners/audits/security
+    docs.

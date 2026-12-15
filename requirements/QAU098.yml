@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.98
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: TAv2BwwiEaZl0tntOUlDMIC2bs2XUlbgHtatn98OJ5k=
+text: |
+  - Cloze answers MUST use `{{answer}}` for exact answers or `{{/regex/}}` for
+    regular-expression answers.

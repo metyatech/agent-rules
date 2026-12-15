@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.505
+links: []
+module: rules/global/runtime-reliability.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 8RtiWUyF_dG_OqnKUIq6tI9xb5rG9naTm3ZC5LnWM_A=
+text: |
+  - OS-specific script generation, process launch and autostart changes: test
+    actual OS/interpreter where feasible, not just text/mocks; cover applicable
+    first install, migration, update and failure recovery.

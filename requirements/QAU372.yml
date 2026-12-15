@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.372
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: SoEdAMXRMllwBSXCSCr0lLSjQVF09xVWRCQlpV57o9k=
+text: |
+  - Choice and cloze questions SHOULD be the default formats for weekly quizzes.
+    Descriptive questions MAY be used when they can be answered quickly, normally
+    within the existing 30-60 second per-question guideline. Questions requiring
+    extended written responses MUST NOT be used in a weekly quiz.

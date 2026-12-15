@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.257
+links: []
+module: rules/domains/opencode/repository.md
+normative: false
+rationale: null
+ref: ''
+reviewed: Q4JPO6bSa5Jek5hoJZ7eKCtfw8pb2Wqem6XWXwjUW3Q=
+text: |
+  - Rely on type inference when possible.

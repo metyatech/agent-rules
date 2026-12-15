@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.173
+links: []
+module: rules/domains/course-exams/repository-structure.md
+normative: false
+rationale: null
+ref: ''
+reviewed: zTKeq1tlrqf0EVXU-10dj9pqfTiBHIAIsk9-3wqTnEQ=
+text: |
+  - `convert-exam-md-to-html` is legacy/deprecated. Do not use it for new
+    Markdown question compilation, validation, preview, or publication flows.

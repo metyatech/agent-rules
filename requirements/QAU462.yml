@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.462
+links: []
+module: rules/global/quality-and-verification.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 1EdrmAMD3fuHxqDttJWAiYA9DrJcoehRsr53hq1lFW8=
+text: |
+  - Test behavior, schemas, limits, tool contracts, generated-artifact
+    consistency,
+    not rule/doc prose/paraphrases. Exact literals require concrete external
+    machine-identifier/protocol mandates.

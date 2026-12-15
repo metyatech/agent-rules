@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.428
+links: []
+module: rules/global/gui-standards.md
+normative: false
+rationale: null
+ref: ''
+reviewed: Jeb5pg_WXxDbCvhdOj83y1W336qHzzSsLKjI9_VeSgI=
+text: |
+  - Justify deviations from established control conventions by UX benefit
+    versus surprise cost. Justify primary-flow horizontal scrolling; place
+    primary confirmation near the artifact it commits.

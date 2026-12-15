@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.259
+links: []
+module: rules/domains/opencode/repository.md
+normative: false
+rationale: null
+ref: ''
+reviewed: takNk0qO9yoY_TpzZiSlmW0KO-NV-0xNLZG2HwFWzDk=
+text: |
+  - Prefer functional array methods such as `flatMap`, `filter`, and `map` over
+    for loops.

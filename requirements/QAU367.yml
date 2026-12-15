@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.367
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: cIFZQLEd2__-GjNxn7fZKZwrDViEFK5wubmnucgD3dQ=
+text: |
+  - Each quiz item MUST use only concepts, terms, operations, and syntax
+    explicitly taught up to and including the target lesson.

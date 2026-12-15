@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.512
+links: []
+module: rules/global/sub-agent-delegation.md
+normative: true
+rationale: null
+ref: ''
+reviewed: P2uZgjQ9lB7gyfCcqnFJIjWvk6JSgucMrjSFmaxu5DU=
+text: |
+  - Specify model/effort only when platform exposes selectors. Non-trivial
+    implementation/review MUST NOT use clearly weaker models solely to save
+    cost. Bounded lookup/read-only or trivial low-blast-radius work MAY use lower
+    effort without accuracy loss.

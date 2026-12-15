@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.264
+links: []
+module: rules/domains/opencode/repository.md
+normative: false
+rationale: null
+ref: ''
+reviewed: siLHcPqwT8LfUh91PZfDdZJtc56Jb4_sx_neLDXPso4=
+text: |
+  - Use ternaries or early returns instead of reassignment.

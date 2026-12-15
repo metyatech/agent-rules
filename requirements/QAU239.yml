@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.239
+links: []
+module: rules/domains/node/module-system.md
+normative: false
+rationale: null
+ref: ''
+reviewed: gst7lJTDS_Q6SfxRa5a_8IsofDWjuacJKu_4yCxj_mc=
+text: |
+  - Default to TypeScript (.ts/.tsx); use JavaScript only for tool-required config
+    files.

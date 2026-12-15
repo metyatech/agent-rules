@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.41
+links: []
+module: rules/domains/compose-agentsmd/self-composition.md
+normative: false
+rationale: null
+ref: ''
+reviewed: _ZOPCRQXaB0UM7l0o7FX0OC2Drvb7ArhlmAUMhiwfJw=
+text: |
+  - After changing compose behavior, run `npm run verify`.

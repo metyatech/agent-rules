@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: '1.340'
+links: []
+module: rules/domains/unreal/fab-publishing.md
+normative: true
+rationale: null
+ref: ''
+reviewed: Vgg7Z-mNslxHjOOWHM2xx_YpLiWvAR3m6I8D5A1r-RE=
+text: |
+  - An agent MUST NOT infer or create Human Approval from AI review, automated
+    validation, design review, or ambiguous/general user agreement.

@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.374
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: E-8zGEXaMcWE5oqgKEj9BuO00JywEoB95Ck7EkVaoqs=
+text: |
+  - Each multiple-choice question MUST have one defensible correct answer.

@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.312
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: RGhy1bH6lUpvP75-Hu-pFfz0-5UndhCWauhcvC23DZQ=
+text: |
+  - Avoid GWorld/GEngine direct access; use GetWorld/WorldContext.

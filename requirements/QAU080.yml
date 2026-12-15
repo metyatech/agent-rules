@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: '1.80'
+links: []
+module: rules/domains/course-docs/repository-and-site.md
+normative: true
+rationale: null
+ref: ''
+reviewed: 7iQ8Dji1ehivzjV7xOJNPtU2p2n5DaO_Ly1tTNfO4Ps=
+text: |
+  - Course content repositories MUST NOT add Next.js/Nextra app runtime files such
+    as `next.config.js`, `src/app`, app package files, or site runtime
+    implementations.

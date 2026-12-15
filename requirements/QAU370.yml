@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: '1.370'
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: fQK_-NBWV9irCc6M9FM2_rw4VMhonR3RR0HngMUYKKE=
+text: |
+  - A question based on an in-class task MUST be rewritten as a content, scenario,
+    or procedure question answerable without remembering that class event.

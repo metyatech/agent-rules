@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.178
+links: []
+module: rules/domains/course-exams/retake-authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: f7gqfTHwS87opqtaDfJ2PfLAPdywcpGmXijZxJPhm7U=
+text: |
+  - If a preparation question marks the allowed variation scope, the retake
+    question MUST vary only within that scope.

@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: '1.40'
+links: []
+module: rules/domains/compose-agentsmd/self-composition.md
+normative: false
+rationale: null
+ref: ''
+reviewed: s3kdzhImOARtIIuZQxGGf5htCozAuERoENzAleZIeBQ=
+text: |
+  - For the `compose-agentsmd` repository only, generate instruction files using
+    the repository-local `npm run compose` command.

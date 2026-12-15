@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.469
+links: []
+module: rules/global/quality-and-verification.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 75kCrTgPGs1Heq8IhPdbWHrQulImeRo5OzOhmNlKJKU=
+text: |
+  - Strengthen earliest deterministic gates when recurrence risk warrants; report
+    scope/residual risk. Parser/converter/scorer/generator
+    fixes: assess affected persisted outputs, compare source/generated artifacts
+    as warranted, identify unverified portions, decide repair/regeneration.

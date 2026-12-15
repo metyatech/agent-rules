@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.346
+links: []
+module: rules/domains/web/web-ui-and-testing.md
+normative: false
+rationale: null
+ref: ''
+reviewed: IZ5jMYRWDFNKBKhj_n93QfQ4aJ01lWzDXvDeUe8tM1U=
+text: |
+  - For web automation or UI verification, use the browser automation tooling
+    available in the current agent environment.

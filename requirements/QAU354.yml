@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.354
+links: []
+module: rules/domains/web/web-ui-and-testing.md
+normative: false
+rationale: null
+ref: ''
+reviewed: Ny6vG0ia0MpvGmh_dRvlwgt2z0JV2nU4zIs-JJBTrLk=
+text: |
+  - Verify changed links by browser/manual/direct check; automate critical or
+    generated destinations and recurring failures.

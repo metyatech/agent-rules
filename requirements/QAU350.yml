@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: '1.350'
+links: []
+module: rules/domains/web/web-ui-and-testing.md
+normative: false
+rationale: null
+ref: ''
+reviewed: JDARy5wITE7CRbw7BBuKiEvV6SJTws-HG6YiKsUPtYw=
+text: |
+  - Select existing tests or browser checks by the changed behavior, risk, and
+    uncovered contract; do not add an E2E harness or require E2E/PR CI for every
+    user-visible change. Preserve existing required gates and add automation only
+    when it provides distinct value over the current verification.

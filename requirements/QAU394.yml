@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.394
+links: []
+module: rules/global/ci-and-billing.md
+normative: false
+rationale: null
+ref: ''
+reviewed: I4VuWusHJ6mr81exJvaODbBaJveVXggYXflCYLmDK4w=
+text: |
+  # Quality tooling and CI

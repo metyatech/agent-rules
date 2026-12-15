@@ -1,0 +1,22 @@
+active: true
+derived: false
+header: ''
+level: 1.297
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: true
+rationale: null
+ref: ''
+reviewed: CfsFthD9rF74LY_1hfvgxGUhkLOBtnARdb45E0a5cyI=
+text: |
+  - Every Fab Unreal plugin MUST have a persistent manual test/demo project;
+    temporary automation host projects do not count.
+  - Choose C++ and Blueprint according to requirements, existing architecture,
+    designer-facing workflows, performance and maintainability. Prefer native C++
+    for reusable systems or demonstrated performance needs; do not prohibit
+    Blueprint Event Graphs or rewrite existing assets merely for style.
+  - Choose Slate, UMG or their combination to fit the editor/game UI and existing
+    integration. Do not require a framework migration without concrete benefit.
+  - Follow the UE coding standard and the C++ Core Guidelines:
+    - [Epic C++ Coding Standard for Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/epic-cplusplus-coding-standard-for-unreal-engine)
+    - [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)

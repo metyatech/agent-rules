@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.454
+links: []
+module: rules/global/posture-and-delivery.md
+normative: false
+rationale: null
+ref: ''
+reviewed: xZFyHg-A7QIvoyY1O6BX_LzdL--EofJjnh9tRzQh7CQ=
+text: |
+  - With delegates and no in-scope local work, wait for completion/material
+    change; no polling without progress.

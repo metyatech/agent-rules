@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: '1.180'
+links: []
+module: rules/domains/course-exams/teams-sharepoint.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 7yD3sBLd2A3OVXanEoQsy83jXmNKK4OJBcKsQYWhmPg=
+text: |
+  - For Teams student roster retrieval and SharePoint submission folder
+    operations, prefer SharePoint REST with existing authentication.

@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.498
+links: []
+module: rules/global/runtime-reliability.md
+normative: false
+rationale: null
+ref: ''
+reviewed: hx0HxZei4Cj0X4vU8rnNPd922RYDNJ8rb2IjgzpImYA=
+text: |
+  - Prefer push/event/signal synchronization; poll only without authoritative
+    events, with justification and bounded cadence/retries. Retained workflows
+    with safely resumable temporary usage limits: wait indefinitely with backoff;
+    resume only on confirmed availability; never blindly replay uncertain
+    outcomes.

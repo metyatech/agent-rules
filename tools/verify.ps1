@@ -9,10 +9,10 @@ $env:PYTHONDONTWRITEBYTECODE = '1'
 $pythonCommand = Get-Command python -ErrorAction Stop
 $doorstopCommand = Get-Command doorstop -ErrorAction Stop
 
-Write-Host 'Checking generated question-authoring views and checksum manifest.'
+Write-Host 'Checking generated rule and rationale module projections and checksum manifest.'
 & $pythonCommand.Source -B tools/publish_question_requirements.py --check
 if ($LASTEXITCODE -ne 0) {
-    Write-Host "Question-authoring projection check failed with exit code $LASTEXITCODE."
+    Write-Host "All-module Doorstop projection check failed with exit code $LASTEXITCODE."
     exit $LASTEXITCODE
 }
 
@@ -23,10 +23,10 @@ if ($LASTEXITCODE -ne 0) {
     exit $LASTEXITCODE
 }
 
-Write-Host 'Running Doorstop projection tests.'
-& $pythonCommand.Source -B -m unittest discover -s tests -p 'test_question_requirements.py' -v
+Write-Host 'Running all-module Doorstop projection tests.'
+& $pythonCommand.Source -B -m unittest discover -s tests -p 'test_rule_projection.py' -v
 if ($LASTEXITCODE -ne 0) {
-    Write-Host "Doorstop projection tests failed with exit code $LASTEXITCODE."
+    Write-Host "All-module Doorstop projection tests failed with exit code $LASTEXITCODE."
     exit $LASTEXITCODE
 }
 

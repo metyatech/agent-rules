@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: '1.290'
+links: []
+module: rules/domains/skill/repository.md
+normative: true
+rationale: null
+ref: ''
+reviewed: ipoH3CRRkvtelSXy3RG1ih5U6Q2RGmcLcD26D9ABXQ4=
+text: |
+  - Skill repositories MUST be public unless the user explicitly asks for a
+    private skill.
+  - The GitHub repository is the canonical source of truth for a skill.

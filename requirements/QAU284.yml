@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.284
+links: []
+module: rules/domains/skill/repository.md
+normative: true
+rationale: null
+ref: ''
+reviewed: nasUZBt3p6ecTircMgrhCQIlJ8tTVT8CxgU1m-fthbg=
+text: |
+  - `SKILL.md` and `README.md` SHOULD be in English.

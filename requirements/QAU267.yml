@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.267
+links: []
+module: rules/domains/opencode/repository.md
+normative: false
+rationale: null
+ref: ''
+reviewed: ytt2PJMyTuqcLWzn-1KYTOicoP_OHCAPJoc1ik3Gl4M=
+text: |
+  - Use snake_case for Drizzle field names so column names do not need to be
+    redefined as strings.

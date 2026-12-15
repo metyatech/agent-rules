@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.382
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: 2ZlRCZNGFDhpabKOSqPe9x7YRyC6uaoDdpcdBUe0vJM=
+text: |
+  - The same current quality standards MUST apply to new and revised questions.
+    A question that has appeared before MAY be reused. Do not check past use,
+    learner attempts, or answer history, and do not make past assessment impact a
+    condition of reuse or revision.

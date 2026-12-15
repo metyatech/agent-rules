@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.216
+links: []
+module: rules/domains/markdown-to-qti/project.md
+normative: false
+rationale: null
+ref: ''
+reviewed: OXNryyOZKFDl-fCg5Ai-yVwSRiDwibNW8DH1aBNtXP8=
+text: |
+  - Keep the CLI entrypoint small; put conversion logic into testable modules.

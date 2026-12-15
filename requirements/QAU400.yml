@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: '1.400'
+links: []
+module: rules/global/command-execution.md
+normative: false
+rationale: null
+ref: ''
+reviewed: iORTiAch7wHMan06tCA0Qrx8gBKGdonEtGDvmJjL_xU=
+text: |
+  - Before dependent commands check dependencies/cache against manifest/lockfile;
+    prepare missing ones in-task, prefer repo installers. On failure identify
+    cause; try permitted compatible dependencies/cache or approved host retry
+    for sandbox restrictions in the same execution. Stop only if alternatives
+    fail or are forbidden. No unsafe shared-dependency changes, approval bypass
+    or weakened verification.

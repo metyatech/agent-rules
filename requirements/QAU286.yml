@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.286
+links: []
+module: rules/domains/skill/repository.md
+normative: true
+rationale: null
+ref: ''
+reviewed: zE0UwbFX4_yOrI-1jAGiTDULuIAZivoungV-PYtmTko=
+text: |
+  - A skill MUST NOT duplicate AGENTS.md global rules.

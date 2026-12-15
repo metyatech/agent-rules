@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: 1.107
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: ChkArwcTtUB7NHQPcVBfc1Q3_XZ2zLdaGyBS-svHcpQ=
+text: |
+  - Markdown fenced code remains literal: HTML-looking source inside a fence is
+    escaped and is not interpreted as raw HTML. Use raw `<pre><code>` when
+    intentionally authoring nested rich markup inside displayed code; literal
+    source markup inside that raw code MUST be entity-escaped while intentional
+    nested presentation elements remain real HTML structure, and preformatted
+    whitespace MUST remain exact.

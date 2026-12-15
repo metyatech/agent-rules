@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.46
+links: []
+module: rules/domains/course-docs/authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: EOCwehJu4NXHy74HMPNFdJKYV5HMgf9zw4ysjhJNAN8=
+text: |
+  - Course docs MUST NOT use `<Solution>` or `authoringMode`.

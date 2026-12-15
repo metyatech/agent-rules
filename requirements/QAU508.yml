@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.508
+links: []
+module: rules/global/sub-agent-delegation.md
+normative: true
+rationale: null
+ref: ''
+reviewed: 8OPJRO4h-m0a8e-x3op0IODXayo3oZkxjGAevnm8F40=
+text: |
+  - Use platform-native delegation; never install external dispatchers. If
+    unavailable, proceed without it where possible or report.
+  - Prompts state delegated mode, scope, approval state, acceptance criteria,
+    verification requirements, task context; MUST NOT restate AGENTS.md rules.

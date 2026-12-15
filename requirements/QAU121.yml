@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.121
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: Eagr0biaEHkSTEW7nKlyNrjhVTWeiiYBcgoVYNltjuc=
+text: |
+  - `ref` MUST be a relative path from the manifest file's directory.

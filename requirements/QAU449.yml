@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.449
+links: []
+module: rules/global/posture-and-delivery.md
+normative: false
+rationale: null
+ref: ''
+reviewed: YoId2rA1VG_suyLtFKRMInr17Z20LQ5QWpgjavGCr8A=
+text: |
+  - Unless requested, no backward-compatibility shims, legacy aliases or
+    temporary fallbacks; remove discovered legacy paths at source in same
+    change set. Assess ongoing need/maintenance cost before proposing
+    compatibility;
+    use one-time migration/recovery when sufficient.

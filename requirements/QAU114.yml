@@ -1,0 +1,18 @@
+active: true
+derived: false
+header: ''
+level: 1.114
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: I2HZmJBUHUt3K_Z2NQStoiG3TBFlMwoBbKB3VZWt08o=
+text: |
+  - Standard assessment titles MUST be derived from course metadata only for
+    exact standard paths under the canonical course/year/semester root:
+    `quizzes/wNN/assessment.yaml` (two digits), or
+    `exams/<exam>/<attempt>/assessment.yaml`, with `<exam>` matching
+    `^\d*(midterm-exam|final-exam)$` and `<attempt>` matching
+    `^\d*(preparation|regular|retake)(?:-(.+))?$`. Matching manifests MUST NOT
+    contain `title`.

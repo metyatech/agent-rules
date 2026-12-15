@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: 1.154
+links: []
+module: rules/domains/course-exams/question-authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: C--YcqCXD4A-nZZr4Ue2Cp1VVNqEVT4gAmVd1brfkdE=
+text: |
+  - When `## Scoring` is disclosed to examinees, each bullet MUST name one concise,
+    independently gradeable achievement. It MUST NOT reveal the concrete correct
+    answer by itself, such as the correct option, code, property or value,
+    identifier, or specific expected output. Prefer abstract, observable wording
+    such as `適切なセレクタを選んでいる`, `位置の基準となる要素を特定できている`,
+    or `位置関係を正しく説明している`.

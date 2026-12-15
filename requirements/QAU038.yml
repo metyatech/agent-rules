@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.38
+links: []
+module: rules/domains/agent-tooling/composition.md
+normative: true
+rationale: null
+ref: ''
+reviewed: T8S2SWREgaSdK13e5mbUAA-AvNaT-nYd9_IhZxdF4LM=
+text: |
+  - Generated `AGENTS.md` and `CLAUDE.md` diffs MUST be reviewed as generated
+    instruction diffs.
+  - If a generated instruction file is stale, regenerate it with
+    `compose-agentsmd` or the repository's canonical compose command before
+    reporting completion.

@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.205
+links: []
+module: rules/domains/education/grading-review.md
+normative: false
+rationale: null
+ref: ''
+reviewed: FoLmUon94L2X7U4SNNNhlMxAQ5T3PgrgGAvRqi2EP20=
+text: |
+  - Do not identify grading cases solely by student IDs, item IDs,
+    or criterion numbers. Present enough concrete information for
+    the user to make an informed decision.

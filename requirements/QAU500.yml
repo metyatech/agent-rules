@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: '1.500'
+links: []
+module: rules/global/runtime-reliability.md
+normative: false
+rationale: null
+ref: ''
+reviewed: KATrLcvgGgyUZ6-lSs9GO6ElC8zWpQr3hw9oct-oWro=
+text: |
+  - Where continued operation warrants, implement/verify automatic recovery.
+    Retained workflows default to no human stops unless continuing risks
+    concrete harm and no feasible
+    recovery; respect user-approved stops.

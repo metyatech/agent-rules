@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.341
+links: []
+module: rules/domains/unreal/fab-publishing.md
+normative: true
+rationale: null
+ref: ''
+reviewed: v4OtJDeViGQhmMvsTCz3URXJM684AK_QevsI0D9_1gk=
+text: |
+  - Human Approval MUST require explicit user approval of the identified artifacts
+    or media set.

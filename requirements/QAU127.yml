@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.127
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: XK7oVy9C7BpodfGwhT01UndyTAPzpE95nKZoTOlADFM=
+text: |
+  - `points` is FORBIDDEN when the referenced question does NOT have a `## Scoring`
+    section.

@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.489
+links: []
+module: rules/global/rule-system.md
+normative: false
+rationale: null
+ref: ''
+reviewed: UrcMIfLNBs67TjOqyzEltOe1eVOMOWWXfFP8ttsbkLI=
+text: |
+  - Reusable rules in appropriate shared sources, truly private rules in private
+    sources. Procedures: compose-agentsmd/tools/tool-rules.md.

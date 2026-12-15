@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.486
+links: []
+module: rules/global/rule-system.md
+normative: true
+rationale: null
+ref: ''
+reviewed: JisYJoGo6wwUUseyoHc2cFRXfWDpanG7HDgi5JOZ9wA=
+text: |
+  RFC 2119 / RFC 8174 keywords carry RFC meanings; omitted compliance keywords
+  mean MUST.

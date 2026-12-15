@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.83
+links: []
+module: rules/domains/course-docs/repository-and-site.md
+normative: true
+rationale: null
+ref: ''
+reviewed: YJSFFnPhq1RA96ZoTbEXb9fQEE5XXtIluSpfiE5BJxM=
+text: |
+  - Vercel deployment for course sites MUST use GitHub Actions with the Vercel
+    CLI, not Vercel's GitHub integration.

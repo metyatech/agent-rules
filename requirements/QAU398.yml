@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.398
+links: []
+module: rules/global/command-execution.md
+normative: false
+rationale: null
+ref: ''
+reviewed: i5LxZqpVdzCrhXdo6WdxHrd1G87WFBV5OpuHa3YkYUw=
+text: |
+  - Prefer repo scripts; run required checks directly unless wrapping/redirection
+    is necessary or requested. Preserve behavior/failures. Nonzero exits fail
+    unless documented and checked in code; unknown codes fail.

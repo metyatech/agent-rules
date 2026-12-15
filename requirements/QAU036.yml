@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.36
+links: []
+module: rules/domains/agent-tooling/composition.md
+normative: true
+rationale: null
+ref: ''
+reviewed: 6r61tpGBEGXBKW59k02RIKzNYrSgx40mvop5DGeKi94=
+text: |
+  - Profiles in `agent-profiles.json` MUST select the complete set of
+    `rules/domains/*` domains needed by each repository type.

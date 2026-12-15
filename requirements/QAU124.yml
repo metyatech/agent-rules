@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.124
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: wKXGhSUDfPRNaWzbfMLm0WFXIQ3tCK11V_iQVkPcqXo=
+text: |
+  - `points`, when present, MUST be an array of positive integers.

@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.392
+links: []
+module: rules/domains/xroidverse/workflow.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 6WPlv3fOZKJauN34AyXV-bsRrQ64SP37UC4-HkuEOq0=
+text: |
+  - When using feature branches, they can be merged directly into `develop`
+    without a pull request.

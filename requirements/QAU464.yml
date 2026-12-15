@@ -1,0 +1,21 @@
+active: true
+derived: false
+header: ''
+level: 1.464
+links: []
+module: rules/global/quality-and-verification.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 7vPdKYjDFM-BSGNqD2Bb40OToX7g8Jl9prXrtskC-Fo=
+text: |
+  - Before fixes minimally reproduce failure (or closest equivalent) and localize
+    it from observed evidence. For external integrations isolate each boundary
+    to determine whether code changes are needed. Before
+    reliance/dependent delegation verify uncertain external-tool commands/options/
+    outputs/transitions/side effects/environment capabilities via authoritative
+    docs or smallest safe observation. Environment-dependent defects: read-only
+    affected-runtime observations; encode sanitized observed differences in
+    test-owned fixtures, not assumptions. Reproduce prior state (SHA/pre-bump
+    seed) before attributing dependency/environment regressions. Validate
+    inputs/config; fail fast, never swallow errors.

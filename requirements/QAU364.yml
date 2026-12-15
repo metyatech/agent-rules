@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.364
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: vDv7lkxeNoyxkDmaC16LS1wPlgN1s7v3aFJUZURYKhg=
+text: |
+  - Syllabus entries MUST be used only to identify the lesson scope.

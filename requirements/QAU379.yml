@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.379
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: z5IadJYBVjIRGG-hFMQabVTgHDhmRHBbtL5oG4aAN4M=
+text: |
+  - Individual questions SHOULD normally take 30-60 seconds for Track-familiar learners.

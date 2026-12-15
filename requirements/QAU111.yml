@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.111
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: QTr3q80TBaWFuK14k5sKGcSY8M_s7a4sL5uRXLpqHbo=
+text: |
+  - QTI-to-Track entity handling MUST decode XML entities once to semantic text
+    and escape once for Track HTML. It MUST NOT double-escape code text.

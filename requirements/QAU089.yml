@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.89
+links: []
+module: rules/domains/course-docs/repository-and-site.md
+normative: true
+rationale: null
+ref: ''
+reviewed: UmLVV8n-X18FxbQ63Cl59VtaZRXoX0iPgdWCi1qejtk=
+text: |
+  - Default sidebar collapse behavior MUST be controlled through
+    `theme.config.tsx` sidebar settings. `theme.collapsed` MUST be used only for
+    true exceptions.

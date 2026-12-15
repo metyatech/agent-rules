@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: 1.131
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: DNX4o9lwLmdTt_BSVyEpJSAdaTvGqTymaup53nOq5NU=
+text: |
+  - `score_cap`, when present, MUST be a positive safe integer no greater than
+    the safe sum of all manifest criterion points; at least one scored criterion
+    is required. It limits the effective maximum without adding a criterion.
+  - Do not apply weekly quiz-specific fixed-window rules such as
+    `DEFAULT_WINDOW_SECONDS` checks to the common format. Keep weekly quiz
+    scheduling/publication policy in weekly quiz-specific rules only.

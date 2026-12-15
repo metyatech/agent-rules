@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.254
+links: []
+module: rules/domains/opencode/repository.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 5mCVD870GmOKV9_JmCS6EwHyzykSvuDFlp9m9W79sNA=
+text: |
+  - Avoid `try` / `catch` where possible.

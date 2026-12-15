@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.415
+links: []
+module: rules/global/engineering-standards.md
+normative: false
+rationale: null
+ref: ''
+reviewed: wc5SJZ9b6gvTN5ZhzRuziisMAjAl-H4i3usu7Z72FXI=
+text: |
+  - Use ue-graph-capture first for supported Blueprint graph images; follow skill
+    for current support/workflow. Never reimplement supported capture; fallback
+    only for unsupported surfaces.

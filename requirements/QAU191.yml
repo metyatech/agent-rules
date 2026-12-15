@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.191
+links: []
+module: rules/domains/dotfiles/agent-dotfiles.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 0VVEwFIZRWi28QpBQSzhLkz8AydOAWVIlinZbJhRi_I=
+text: |
+  - Prefer `pwsh -File .\verify.ps1` for repository verification.

@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.401
+links: []
+module: rules/global/command-execution.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 7Y6ELm9LRxPAdjnTp11YdIYQEKDQDVINf7cMoIMGBT4=
+text: |
+  - EPERM/EACCES/access denied or denied file/Git operations: verify target,
+    ownership, conflicts, side effects. Ambiguous denial: one approved
+    sandbox/host retry. Admin only for clear OS-admin-only failures. Preserve
+    approval gates; report failed/refused/unavailable retries.

@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.343
+links: []
+module: rules/domains/unreal/fab-publishing.md
+normative: true
+rationale: null
+ref: ''
+reviewed: uyIXUxJLdfYADAxcSa3buiguUSoN5bYeryAC3gb0cKY=
+text: |
+  - An agent MUST use confirmation flags such as
+    `Approve-FabMedia.ps1 -ConfirmHumanApproval` only after the explicit human
+    approval precondition has actually been satisfied.

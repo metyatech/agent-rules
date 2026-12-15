@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.347
+links: []
+module: rules/domains/web/web-ui-and-testing.md
+normative: false
+rationale: null
+ref: ''
+reviewed: -f2NlP3SP00IYt7zEopC-U_U1ov8MjiX_-WDCJFw8f8=
+text: |
+  - If a required Playwright browser is missing, install it using the repository's
+    configured Playwright version and supported browser-install command; retry.

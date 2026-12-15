@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: '1.70'
+links: []
+module: rules/domains/course-docs/repository-and-site.md
+normative: true
+rationale: null
+ref: ''
+reviewed: gcJR0g6WlStfredpiP1Rz7zUePHcj5-vsuRYKlL34YE=
+text: |
+  - The root site owns content synchronization, site composition, deployment
+    wiring, development tooling, and end-to-end tests. Root site code MUST remain
+    composition/wiring for platform-owned behavior.
+  - Shared behavior that applies to multiple courses belongs in
+    `packages/platform`.

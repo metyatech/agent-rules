@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.429
+links: []
+module: rules/global/gui-standards.md
+normative: false
+rationale: null
+ref: ''
+reviewed: dFXzwv2MLb1fHbDatUaNkoel0iLjHL5RbeXb2QiAQTU=
+text: |
+  - Distinguish destructive/irreversible actions and make them confirmable or
+    undoable. Prevent invalid states at input boundaries where possible; show
+    validation next to the offending control. Provide visible recovery where
+    mistakes are plausible. Preserve costly Web GUI drafts across reloads and
+    accidental closes, or provide equally safe recovery; never silently discard.

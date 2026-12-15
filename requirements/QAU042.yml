@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.42
+links: []
+module: rules/domains/compose-agentsmd/self-composition.md
+normative: false
+rationale: null
+ref: ''
+reviewed: lNN1c3pOQxuye6Tsbuqr_WA8vHm31D2Kh4u9YHPsTik=
+text: |
+  - After changing ruleset schema behavior, update tests and README examples in
+    the same change set.

@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: 1.108
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: WhpfZzIu_T-fCQ0qn43g6G7rLkUXxbhh4Yb_UH-tu1c=
+text: |
+  - For choice questions, `## Options` task-list order determines choice order and
+    checked state determines correctness. Do not manually prefix option text with
+    display ordinals solely for numbering. Rich choice content MUST remain
+    structured HTML.
+  - Use ordinary HTML, such as `span`, for styled inline markers or blanks instead
+    of custom syntax.

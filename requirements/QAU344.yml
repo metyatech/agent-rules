@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.344
+links: []
+module: rules/domains/web/web-ui-and-testing.md
+normative: false
+rationale: null
+ref: ''
+reviewed: K6WRuTFsJxev2P7oCRGJfMWAHHf-IplAr6hzlkWsWWw=
+text: |
+  # Web UI and automation

@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.261
+links: []
+module: rules/domains/opencode/repository.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 4rXb4dr2dA-UaBgVfMaSnOle_DxzkXO513szyNGVhuM=
+text: |
+  - Reduce total variable count by inlining a value when it is only used once.

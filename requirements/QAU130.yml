@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: '1.130'
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: DK94Q-AMkUJDPZP-vqwN0fjAwov9mBEvTUfjnx0U90o=
+text: |
+  - Assessment validation MUST resolve the limit and reject invalid budgets or
+    finite overflow. Staged manifests MUST contain the resolved value.

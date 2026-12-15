@@ -1,0 +1,21 @@
+active: true
+derived: false
+header: ''
+level: 1.52
+links: []
+module: rules/domains/course-docs/authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: oSCzZgmSPj6DpcbBm6qJZ6oDl6ifHt9MX01nFMljY8s=
+text: |
+  - A Learning Event is one occurrence of how the learner learns targeted Units.
+    Represent it with metadata on an existing `<Section>`. One Event MUST be
+    contained in one MDX page; do not reuse an Event ID across pages or nest
+    Event-bearing Sections.
+  - A Page is a display/distribution unit, not a Learning Unit. Derive course
+    progression from the ordered Learning Events; do not maintain a separate
+    Learning Plan or teacher lesson graph.
+  - Event metadata uses `eventId`, `targets`, and `phase`; `pattern` is required
+    only for an initial Event. `strategy="productive-failure"` is optional and
+    valid only for an initial, problem-solving-first Event.

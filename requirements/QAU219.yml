@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.219
+links: []
+module: rules/domains/markdown-to-qti/project.md
+normative: false
+rationale: null
+ref: ''
+reviewed: y9W2p4rftAVePnKwNRa4gm8uTkt7RElCoIj9397xfW8=
+text: |
+  - Output must be valid QTI 3.0 XML: well-formed and schema-aligned.

@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.425
+links: []
+module: rules/global/gui-standards.md
+normative: false
+rationale: null
+ref: ''
+reviewed: e1zbrA9gB6OeRgPtSe0wC4Q5i8tI0rmD-h7_sBrJ09Q=
+text: |
+  For new/major GUI designs and explicit GUI review, use `guided-gui-design`.

@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.476
+links: []
+module: rules/global/release-and-publication.md
+normative: true
+rationale: null
+ref: ''
+reviewed: mv72p4Zk2pMBjng5lpJ0jb527mCD9wPHN9Vq73iod-M=
+text: |
+  - Set public-repo Description/Topics when they materially aid identification,
+    discovery, or management; set Homepage only for a real, useful destination.
+  - Topics MUST be relevant, stable, lowercase GitHub topics that describe the
+    repository's language, platform, domain, and artifact type.

@@ -1,0 +1,18 @@
+active: true
+derived: false
+header: ''
+level: 1.147
+links: []
+module: rules/domains/course-exams/question-authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: LDgF9bueXjN_HnJbMIltq1pYO8_66uMc_jH4P2A8xv0=
+text: |
+  - Before creating a new weekly quiz question, search the owning course's
+    existing `question-bank/quizzes/` for questions that assess the same taught
+    target.
+  - The system-derived title of a weekly quiz stored under `quizzes/wXX/`
+    MUST be `<year> <official course name> 第XX回小テスト`, with the quiz number
+    matching `wXX` (for example, `w01` uses `第1回小テスト`). Do not use an
+    off-by-one quiz number in the title.

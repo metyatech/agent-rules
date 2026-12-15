@@ -1,0 +1,18 @@
+active: true
+derived: false
+header: ''
+level: 1.47
+links: []
+module: rules/domains/course-docs/authoring.md
+normative: true
+rationale: null
+ref: ''
+reviewed: jzppnKEz4idvG2gW6fsufsiCmV2X3YQ4AePjPRGgg7Q=
+text: |
+  - Treat learner-visible content as Course Docs content regardless of storage
+    format or path.
+    Prompts, labels, code context, feedback, explanations, and visible state text
+    in JSON/YAML/TypeScript fixtures, Bundle source, test fixtures, or generated
+    source MUST follow the same learner-facing authoring rules as
+    MDX. A file under a test directory is not exempt merely because it is also
+    used as fixture data.

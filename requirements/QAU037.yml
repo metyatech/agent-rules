@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.37
+links: []
+module: rules/domains/agent-tooling/composition.md
+normative: true
+rationale: null
+ref: ''
+reviewed: Bwh1dmHMS9TGzfGJHntEwjDDUWHeq9QYRIXo8v1gteM=
+text: |
+  - Rule source changes MUST be made in `rules/global/`, `rules/domains/`,
+    `agent-profiles.json`, or other canonical source files selected by the rules
+    source.

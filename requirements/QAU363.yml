@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.363
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: kDVdFhrD326nYZA79KYL1T_hLgwLfxzPfUknERhbGlY=
+text: |
+  - The agent MUST check both the syllabus and the actual lesson materials,
+    textbook pages, worked examples, exercises, or instructor notes for the target
+    lesson.

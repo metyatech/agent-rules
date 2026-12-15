@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.95
+links: []
+module: rules/domains/course-exams/markdown-qti-format.md
+normative: true
+rationale: null
+ref: ''
+reviewed: 2UNj0ijNjiVKMB3nyGvgHKJncRWN0hrqXVdhJqb8mMA=
+text: |
+  - `question_type` MUST be one of `descriptive`, `choice`, or `cloze`.

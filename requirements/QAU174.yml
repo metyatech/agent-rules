@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.174
+links: []
+module: rules/domains/course-exams/repository-structure.md
+normative: false
+rationale: null
+ref: ''
+reviewed: UfjcbZ3UwBdinPUFejeZZjvYEY1g6Qterw0q8mtq8qs=
+text: |
+  - Migrate existing workflows toward `markdown-to-qti` output and QTI packages
+    instead of HTML generated from exam Markdown.

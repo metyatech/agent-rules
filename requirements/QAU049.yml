@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.49
+links: []
+module: rules/domains/course-docs/authoring.md
+normative: false
+rationale: null
+ref: ''
+reviewed: VwTPrW5abqa1tGYqIR4lM2ggkGRBKzF9K18-LvLhkI0=
+text: |
+  - Before making pedagogical rules, use `tutorial-authoring`'s `R`/`S`/`L`/`U`
+    provenance and research foundation, including its evidence and inference-chain
+    requirements. Keep local contracts explicit; unresolved research does not
+    justify empirical prescriptions. Gather evidence or label choices local or
+    experimental.

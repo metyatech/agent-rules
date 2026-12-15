@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.423
+links: []
+module: rules/global/engineering-standards.md
+normative: false
+rationale: null
+ref: ''
+reviewed: VMFHkC3lHSn-QnOHboFFJgT3MhDvXm6XPWeGhNE7HJs=
+text: |
+  - No machine-specific environments; relative paths/config. Lifecycle hooks
+    succeed on clean machines; regenerate lockfiles on manifest changes.
+    Agent-owned temp files: OS temp unless explicitly approved.

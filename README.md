@@ -36,8 +36,8 @@ use `extra` or `agent-rules-local`.
 Run `compose-agentsmd edit-rules --root <consumer repo>` to locate the writable
 source workspace and review the effective token budget and remaining margin.
 Edit source modules or `agent-profiles.json`, never generated `AGENTS.md` or
-`CLAUDE.md`. For the migrated question-authoring module, edit its Doorstop YAML
-items as described below; the checked-in Markdown views are generated-only.
+`CLAUDE.md`. All checked-in rule and rationale Markdown files are generated
+views; edit their Doorstop YAML items as described below.
 
 Use `compose-agentsmd check-budget --root <agent-rules repo> --json` for
 read-only measurements during edits; it does not clone, fetch, push, or write.
@@ -52,21 +52,41 @@ obligations. This is an authoring practice, not an additional CI gate.
 Run the verifier below before `compose-agentsmd apply-rules`, which independently
 enforces the hard limit before pushing or regenerating outputs.
 
-## Question-authoring requirements
+## Doorstop rule requirements
 
-The `requirements/QAU*.yml` items are the only editable source for
-`rules/domains/education/question-authoring.md` and its shared rationale at
-`rationale/domains/education/question-authoring.md`. Do not edit those Markdown
-views or `generated-rules.sha256` directly. The `module` attribute is the
-repository-relative output path: rule items use `rules/...`, and the rationale
-record uses the matching `rationale/...` path. Rationale links remain relative
-to the generated rationale file, so keep their targets valid from that location.
-The two explanation requirements point to the rationale by Doorstop UID
-`QAU031`; inspect the `rationale` value in the requirement item to follow that
-UID to the shared rationale record.
+`requirements/QAU*.yml` and `requirements/.doorstop.yml` are the authoritative
+source for every module under `rules/` and `rationale/`. Treat all of those
+Markdown files and `generated-rules.sha256` as generated views; do not edit
+them directly. `QAU` is the document's legacy stable UID prefix, not a domain
+classification. Never renumber an existing UID. Find the items for a module by
+searching its repository-relative `module` value, such as
+`module: rules/domains/course-docs/authoring.md`; follow an item's `rationale`
+UID to find its rationale record. An absent rationale means no rationale has
+been recorded or verified. Do not invent one. Preserve Markdown structure and
+relative links from the generated file's location.
+
+Use the pinned Doorstop 3.2 API or CLI to add items and review changes. The CLI
+creates the next available UID; then set a unique level and the required
+`module` path (and `rationale` UID only when applicable) in the new YAML item.
+Keep levels sequential after the existing items, with each module's items
+grouped in deterministic module-path order.
+For example, from the `edit-rules` workspace:
+
+```powershell
+doorstop add QAU --noreorder -f -j .
+# Edit the new requirements/QAU*.yml item: set level, module and text.
+doorstop review -i QAU526 -j .
+```
+
+Use the UID reported by `doorstop add` in place of `QAU526`. Preserve the
+existing module path when editing an item. Rationale items must remain
+non-normative, active, nonempty, linked from a rule item in the corresponding
+module, and contain only evidence and reasoning that has actually been
+recorded. The existing shared rationale stays a single generated view.
 
 From the workspace located by `edit-rules`, create and activate an authoring
-environment, install the pinned dependency, then generate, verify, and apply:
+environment, install the pinned dependency, then generate, verify, commit, and
+apply:
 
 ```powershell
 python -m venv .venv
@@ -74,28 +94,32 @@ python -m venv .venv
 python -m pip install -r tools/requirements-doorstop.txt
 python tools/publish_question_requirements.py
 pwsh -NoProfile -File tools/verify.ps1
+git add requirements/ rules/ rationale/ generated-rules.sha256
+git commit -m "Update Doorstop-authored agent rules"
 compose-agentsmd apply-rules
 ```
 
 Use Python 3.13 or later. The verifier does not install Python dependencies;
-activate the environment that contains Doorstop 3.2 first. To check the two
-Markdown views and manifest without writing, run
-`python tools/publish_question_requirements.py --check`. Other rule modules
-remain edited as Markdown. The manifest covers all regular files under
-`requirements/`, the pinned generator and dependency file, and both views; it
-detects accidental staleness and is not an authenticity signature. The
-automatic `compose-agentsmd` preflight for this manifest is not available yet,
-so run the verifier manually before `apply-rules`.
+activate the environment that contains Doorstop 3.2 first. To check every
+generated Markdown view and the manifest without writing, run
+`python tools/publish_question_requirements.py --check`. The manifest covers
+all regular files under `requirements/`, the pinned generator and dependency
+file, every rule module, and every existing rationale view; it detects
+accidental staleness and is not an authenticity signature. `compose-agentsmd`
+8.1.0 and later verifies this manifest before pushing or generating consumer
+outputs and again after source synchronization. That preflight does not run the
+Doorstop generator, so run the source verifier before committing and applying
+the rules.
 
 ## Verification
 
 Run `pwsh -NoProfile -File tools/verify.ps1`, also used by CI and
 [.mwt/config.toml](.mwt/config.toml). With Python 3.13+ and the pinned Doorstop
-dependency installed in the active environment, it checks the question-
-authoring projection and checksum manifest, strict Doorstop validity, the
-isolated Python projection tests, Node regression tests, profile data, the
-canonical ruleset, the effective global token budget and read-only measurement,
-Markdown lint (`markdownlint-cli@0.49.1`), and generated instruction freshness
+dependency installed in the active environment, it checks the all-module
+Doorstop projection and checksum manifest, strict Doorstop validity, isolated
+Python projection tests, Node regression tests, profile data, the canonical
+ruleset, the effective global token budget and read-only measurement, Markdown
+lint (`markdownlint-cli@0.49.1`), and generated instruction freshness
 (`compose-agentsmd check`).
 
 CI runs the full verifier in the required pinned `compose-agentsmd` job. The

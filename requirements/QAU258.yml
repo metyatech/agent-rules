@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.258
+links: []
+module: rules/domains/opencode/repository.md
+normative: false
+rationale: null
+ref: ''
+reviewed: RZ3BSzKKQh_a5lJqQT8UrUULgSQS4iheoOai9sjkwHA=
+text: |
+  - Avoid explicit type annotations or interfaces unless necessary for exports or
+    clarity.

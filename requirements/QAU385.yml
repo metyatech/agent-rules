@@ -1,0 +1,15 @@
+active: true
+derived: false
+header: ''
+level: 1.385
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: v98T5C0zJ-p1iW-Xm61ijTP66leKlBfiZDYjHQPzmcQ=
+text: |
+  - Validation, Track export, and CI check structure, not educational correctness.
+    The agent MUST NOT report educational-quality PASS without a semantic review
+    of the affected questions. Identify any environment-dependent behavior that
+    was not verified rather than implying it was.

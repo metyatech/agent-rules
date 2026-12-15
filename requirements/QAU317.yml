@@ -1,0 +1,13 @@
+active: true
+derived: false
+header: ''
+level: 1.317
+links: []
+module: rules/domains/unreal/core-guidelines.md
+normative: false
+rationale: null
+ref: ''
+reviewed: swOskUw5p-u-v7qyEUqaaALu7L6WaQ-kRC7vlUXmiD0=
+text: |
+  - Failure logs must include actionable context (e.g., url/path/status).
+    Debug-only noise goes to `VeryVerbose`.

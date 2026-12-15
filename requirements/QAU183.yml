@@ -1,0 +1,12 @@
+active: true
+derived: false
+header: ''
+level: 1.183
+links: []
+module: rules/domains/dotfiles/agent-dotfiles.md
+normative: false
+rationale: null
+ref: ''
+reviewed: ft0VhBo7XfcRcB4FE86X4GE9d1aTMrgzZWkIs62aeXQ=
+text: |
+  # Agent Dotfiles Workflow

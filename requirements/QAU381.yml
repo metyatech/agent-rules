@@ -1,0 +1,21 @@
+active: true
+derived: false
+header: ''
+level: 1.381
+links: []
+module: rules/domains/weekly-quiz/quality.md
+normative: true
+rationale: null
+ref: ''
+reviewed: sxUmdpfzvDLm5Fa_UDpNl6CiQY1rZPXGBhPQaeW1K2w=
+text: |
+  - Current quiz quality standards MUST take priority over past quiz practice.
+    Past trends, formats, question counts, and difficulty levels do not need to be
+    followed.
+  - Apply this reuse order when creating or revising a weekly quiz:
+    1. Reuse an existing question unchanged when it meets the current quality
+       standards and fits the taught scope.
+    2. Directly revise a suitable existing question when revision can make it
+       meet the current quality standards.
+    3. Create a new question when no suitable existing question exists or
+       revision would not make it suitable.

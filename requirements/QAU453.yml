@@ -1,0 +1,18 @@
+active: true
+derived: false
+header: ''
+level: 1.453
+links: []
+module: rules/global/posture-and-delivery.md
+normative: false
+rationale: null
+ref: ''
+reviewed: SIwcuXpD-m8RRWvHvGUrzI8hMYauT56jShV0R-FAIV4=
+text: |
+  - Deliver to terminal state/irreducible blocker unless user switches. Retain
+    remaining scope despite unrelated blockers or work assigned to others. Advance
+    independent work; complete follow-ons once prerequisites are met. Justify
+    shared prerequisites by safety/correctness. Never present partial work as
+    complete or switch merely because other tasks visible. User-owned publishable
+    packages: normal release/publish even for commit/push or fix completion
+    unless opted out; omit release/deploy if delivery inputs/behavior unaffected.

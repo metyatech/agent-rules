@@ -1,0 +1,14 @@
+active: true
+derived: false
+header: ''
+level: 1.419
+links: []
+module: rules/global/engineering-standards.md
+normative: false
+rationale: null
+ref: ''
+reviewed: iWiWv0hjSIRVLjCeNYGGMASSqVsyz7nuBpBhwO-q1rA=
+text: |
+  - Prefer native SDKs/stable APIs; isolate unavoidable unstable APIs; externalize
+    large strings/templates. Design agent-compatible tools/services via standard
+    interfaces (cli-design for CLI).

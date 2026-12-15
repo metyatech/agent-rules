@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.458
+links: []
+module: rules/global/quality-and-verification.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 81ZyEbVqkCJkTLTsRMX--4w62KBvGLXe44JrnBX3SW8=
+text: |
+  - Before changes define binary acceptance criteria and independent oracle;
+    state outcomes. Prefer sufficient direct evidence to plans/harnesses. Select
+    normal/boundary/failure/integration/E2E/repo-wide checks by contract, risk,
+    detection value and total cost; expand for shared components/
+    dependencies/runtime/broad workflows/uncertainty as warranted.
