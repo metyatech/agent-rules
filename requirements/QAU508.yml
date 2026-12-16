@@ -5,11 +5,13 @@ level: 1.508
 links: []
 module: rules/global/sub-agent-delegation.md
 normative: true
-rationale: null
+rationale: QAU534
 ref: ''
-reviewed: 8OPJRO4h-m0a8e-x3op0IODXayo3oZkxjGAevnm8F40=
+reviewed: RI2_jJSabzMtGrnPDdSvgTDDZHblftImuJDifpGVsGE=
 text: |
   - Use platform-native delegation; never install external dispatchers. If
     unavailable, proceed without it where possible or report.
+  - Handle routine work directly. Delegate bounded work when capability,
+    independence, or elapsed-time gains justify dispatch overhead.
   - Prompts state delegated mode, scope, approval state, acceptance criteria,
     verification requirements, task context; MUST NOT restate AGENTS.md rules.

@@ -5,16 +5,22 @@ level: 1.514
 links: []
 module: rules/global/sub-agent-delegation.md
 normative: true
-rationale: null
+rationale: QAU533
 ref: ''
-reviewed: li07ISpusJYSPGp0xxMgXJoSMpdfTMhII6tkQgecHcM=
+reviewed: YOditeL9n7Oy0RhyHxAJeYxF4wJsH1bvRWJVR7kfMi8=
 text: |
   - Substantiate delegated completion claims; list changed files, verification
     evidence, assumptions and residual risks.
-  - Require independent PASS review before completion for failed/unavailable
-    verification or cross-system, high-blast-radius, release/production/security-
-    sensitive, migration, or materially ambiguous work; otherwise MAY omit when
-    repo verification passes and evidence is clear.
+  - For critical behavior changes or multi-system contracts, use quality-workflow
+    and delegate independent acceptance design before implementation when
+    feasible. Keep independent acceptance changes under integrator control.
+  - Delegate independent review and require PASS before completion for
+    failed/unavailable verification or cross-system, high-blast-radius,
+    release/production/security-sensitive, migration, or materially ambiguous
+    work; otherwise MAY omit when repo verification passes and evidence is clear.
+  - Use a fresh reviewer context without implementation history. Provide the
+    original requirements, candidate diff, and matching check evidence.
+  - Reuse the implementer for scoped repairs when viable.
   - Never respawn running tasks. Identify the cause of recurring failures
     before redelegation; redelegate only with a materially changed cause,
     execution condition, or remedy. After completion, shut down agents

@@ -1,0 +1,39 @@
+# Sub-agent delegation and dispatch rationale
+
+## Independent acceptance and review
+
+Requirement: QAU514 in
+[sub-agent-delegation.md](../../rules/global/sub-agent-delegation.md).
+
+The user's 2026-12-16 Codex-only direction calls for independent acceptance
+design for important behavior, informed by the AI Method Engineering
+trials. In the November outbox trial, each solver's tests missed the same
+duplicate-acknowledgement mutation while the independent oracle caught it.
+The trial used one run per arm and does not estimate general effect size.
+Keeping the acceptance criteria and tests under integrator control keeps the
+acceptance oracle independent of implementation convenience while allowing
+the integrator to adjudicate incorrect cases against the original request.
+
+A reviewer can compare the original contract and actual candidate against
+execution evidence without depending on the implementer's account. A fresh
+context shares the working environment under its applicable permissions and
+provides no access boundary by itself. Reusing an implementer is user policy
+for viable repairs.
+
+The narrow addition above the existing advisory token target is a gate for
+selecting a skill before coding begins. Detail stays in quality-workflow,
+and the hard token budget remains enforced.
+
+## Cost-aware routing
+
+Requirements: QAU508 and QAU512 in
+[sub-agent-delegation.md](../../rules/global/sub-agent-delegation.md).
+
+The user's 2026-12-16 Codex-only direction calls for routine direct work,
+selective delegation by risk and total cost, and native role defaults.
+
+Selection and evidence handoff happen before task procedures, warranting a
+narrow exception to the already exceeded advisory token target. Native role
+files hold specific model settings. Task skills hold procedural details.
+Rationale stays outside composed instructions and the hard budget remains in
+force. No comparative model-performance or productivity claim is made.

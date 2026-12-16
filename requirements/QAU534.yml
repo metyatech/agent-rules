@@ -1,0 +1,24 @@
+active: true
+derived: false
+header: ''
+level: 1.534
+links: []
+module: rationale/global/sub-agent-delegation.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 1Rgm1sCG_5T2RFs5pb_mtW85mkU6-301QhUsi1R98Bg=
+text: |
+  ## Cost-aware routing
+
+  Requirements: QAU508 and QAU512 in
+  [sub-agent-delegation.md](../../rules/global/sub-agent-delegation.md).
+
+  The user's 2026-12-16 Codex-only direction calls for routine direct work,
+  selective delegation by risk and total cost, and native role defaults.
+
+  Selection and evidence handoff happen before task procedures, warranting a
+  narrow exception to the already exceeded advisory token target. Native role
+  files hold specific model settings. Task skills hold procedural details.
+  Rationale stays outside composed instructions and the hard budget remains in
+  force. No comparative model-performance or productivity claim is made.

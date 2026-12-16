@@ -5,11 +5,11 @@ level: 1.512
 links: []
 module: rules/global/sub-agent-delegation.md
 normative: true
-rationale: null
+rationale: QAU534
 ref: ''
-reviewed: P2uZgjQ9lB7gyfCcqnFJIjWvk6JSgucMrjSFmaxu5DU=
+reviewed: JZAG90FvWPIvikcFESsZIdqaAwgx_8Sy9x3XS5ypTr0=
 text: |
-  - Specify model/effort only when platform exposes selectors. Non-trivial
-    implementation/review MUST NOT use clearly weaker models solely to save
-    cost. Bounded lookup/read-only or trivial low-blast-radius work MAY use lower
-    effort without accuracy loss.
+  - Prefer configured native roles and their model/effort. Use platform
+    selectors when available. Choose the least costly sufficient model for
+    bounded work. Use stronger models when judgment or a diagnosed impasse
+    requires them. Preserve capability for non-trivial implementation and review.
