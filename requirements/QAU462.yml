@@ -5,11 +5,10 @@ level: 1.462
 links: []
 module: rules/global/quality-and-verification.md
 normative: true
-rationale: null
+rationale: QAU532
 ref: ''
-reviewed: 1EdrmAMD3fuHxqDttJWAiYA9DrJcoehRsr53hq1lFW8=
+reviewed: 7HfJsczw0Uv_QLY6bejai7F6KFBsrNaqvbX79cJbGIQ=
 text: |
   - Test behavior, schemas, limits, tool contracts, generated-artifact
-    consistency,
-    not rule/doc prose/paraphrases. Exact literals require concrete external
-    machine-identifier/protocol mandates.
+    consistency, not incidental rule/doc prose/paraphrases. Test exact literals
+    only when exact equality is a requirement.

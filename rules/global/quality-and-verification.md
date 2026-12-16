@@ -12,7 +12,8 @@ resource-lifecycle.
   sufficient commands. Omit unaffected/low-value optional checks; report
   material omissions NOT RUN with reason/gap. Never bypass gates or weaken
   tests/assertions. Verify silent results; preserve timeouts/billing/failure
-  propagation. Failed/unrun mandatory gates block completion.
+  propagation. Failed/unrun mandatory gates block completion unless explicitly
+  excepted by an applicable rule.
 - Reuse sufficient passing evidence across local/CI/release checks, agents/
   reviews/investigations with unchanged relevant inputs/dependencies/conditions.
   Repeat only for unmet criteria, invalidated evidence, distinct material risks
@@ -23,9 +24,8 @@ resource-lifecycle.
   format/references/conversion/rendering; omit unaffected optional system tests.
   Bug fixes: red/green regression where feasible; else document evidence/gaps.
 - Test behavior, schemas, limits, tool contracts, generated-artifact
-  consistency,
-  not rule/doc prose/paraphrases. Exact literals require concrete external
-  machine-identifier/protocol mandates.
+  consistency, not incidental rule/doc prose/paraphrases. Test exact literals
+  only when exact equality is a requirement.
 - Security controls based on actual exposure/impact: internet-accessible
   services, untrusted input/code execution, credentials/sensitive data,
   destructive operations, external users/distribution, known exploitable flaw.
