@@ -7,7 +7,7 @@ module: rationale/global/sub-agent-delegation.md
 normative: false
 rationale: null
 ref: ''
-reviewed: gRcEzn6zTjMiIT5MU0qBkxXqagsqDpXzTpK5ceNuv6o=
+reviewed: yZjlWfcAHj-as-lYE2Op3JkIibQ4V4ACM5Ra6GcNc_Q=
 text: |
   ## Cost-aware routing
 
@@ -23,5 +23,8 @@ text: |
   The 2026-12-17 operational report identified omitted role selection and
   implementation handoffs without a cost comparison. Explicit selection and
   reassessment at the transition address those observed omissions.
+  Subsequent natural-language trials still performed nontrivial edits in the
+  parent with zero child starts. The explicit spawn instruction makes the
+  standing delegation request available in ordinary development chats.
   Rationale stays outside composed instructions and the hard budget remains in
   force. No comparative model-performance or productivity claim is made.

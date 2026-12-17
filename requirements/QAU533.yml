@@ -7,7 +7,7 @@ module: rationale/global/sub-agent-delegation.md
 normative: false
 rationale: null
 ref: ''
-reviewed: on4xoIgosM8mIn7WZ4LojcwUVqbBvTWQkFuwaDcDdjA=
+reviewed: T_YqKs6xiDYj7Vek7V6HKL4tEaB7wg_C9EsPojcDB0Q=
 text: |
   # Sub-agent delegation and dispatch rationale
 
@@ -35,6 +35,9 @@ text: |
   acceptance applicability before implementation. Assess the existing triggers
   at that point to make the decision before the opportunity for independent
   design passes.
+  A subsequent consequential persistence trial began tests in the parent with
+  no child starts. Explicit spawn instructions identify the required roles
+  when the existing applicability conditions hold.
 
   The narrow addition above the existing advisory token target is a gate for
   selecting a skill before coding begins. Detail stays in quality-workflow,

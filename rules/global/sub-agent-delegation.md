@@ -6,7 +6,8 @@
   unavailable, proceed without it where possible or report.
 - Handle routine work directly. Delegate bounded work when capability,
   independence, or elapsed-time gains justify dispatch overhead.
-- Delegate nontrivial, specified implementation to dev_implementer when available.
+- As integrator on ordinary development requests, spawn dev_implementer before
+  the first product edit of a specified nontrivial change when available.
   At the research-to-implementation transition, compare the total cost of
   continuing with the current agent against handoff. Continue within its write
   scope when a small change or costly context transfer outweighs handoff
@@ -31,11 +32,12 @@
 
 - Substantiate delegated completion claims; list changed files, verification
   evidence, assumptions and residual risks.
-- Before implementation, assess whether the change affects critical behavior
-  or multi-system contracts. When it does, use quality-workflow and delegate
-  independent acceptance design to dev_test_designer before implementation
-  when feasible. Keep independent acceptance changes under integrator control.
-- Delegate independent review and require PASS before completion for
+- As integrator, assess before implementation whether the change affects
+  critical behavior or multi-system contracts. When it does, use
+  quality-workflow and spawn dev_test_designer for independent acceptance
+  design before implementation when feasible. Keep independent acceptance
+  changes under integrator control.
+- As integrator, spawn dev_reviewer and require PASS before completion for
   failed/unavailable verification or cross-system, high-blast-radius,
   release/production/security-sensitive, migration, or materially ambiguous
   work; otherwise MAY omit when repo verification passes and evidence is clear.

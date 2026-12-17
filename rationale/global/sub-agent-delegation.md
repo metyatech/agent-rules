@@ -24,6 +24,9 @@ The 2026-12-17 operational report found no recorded decision on independent
 acceptance applicability before implementation. Assess the existing triggers
 at that point to make the decision before the opportunity for independent
 design passes.
+A subsequent consequential persistence trial began tests in the parent with
+no child starts. Explicit spawn instructions identify the required roles
+when the existing applicability conditions hold.
 
 The narrow addition above the existing advisory token target is a gate for
 selecting a skill before coding begins. Detail stays in quality-workflow,
@@ -43,5 +46,8 @@ files hold specific model settings. Task skills hold procedural details.
 The 2026-12-17 operational report identified omitted role selection and
 implementation handoffs without a cost comparison. Explicit selection and
 reassessment at the transition address those observed omissions.
+Subsequent natural-language trials still performed nontrivial edits in the
+parent with zero child starts. The explicit spawn instruction makes the
+standing delegation request available in ordinary development chats.
 Rationale stays outside composed instructions and the hard budget remains in
 force. No comparative model-performance or productivity claim is made.
