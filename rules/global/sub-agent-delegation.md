@@ -37,10 +37,12 @@
   quality-workflow and spawn dev_test_designer for independent acceptance
   design before implementation when feasible. Keep independent acceptance
   changes under integrator control.
-- As integrator, spawn dev_reviewer and require PASS before completion for
-  failed/unavailable verification or cross-system, high-blast-radius,
-  release/production/security-sensitive, migration, or materially ambiguous
-  work; otherwise MAY omit when repo verification passes and evidence is clear.
+- As integrator, spawn dev_reviewer for failed/unavailable verification or
+  cross-system, high-blast-radius, release/production/security-sensitive,
+  migration, or materially ambiguous work. Wait for reviewer PASS on the final
+  candidate and its required verification evidence before reporting completion.
+- For other work, MAY omit review when repo verification passes and evidence
+  is clear.
 - Use a fresh reviewer context without implementation history. Provide the
   original requirements, candidate diff, and matching check evidence.
 - Reuse the implementer for scoped repairs when viable.

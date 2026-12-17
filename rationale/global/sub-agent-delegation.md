@@ -27,6 +27,8 @@ design passes.
 A subsequent consequential persistence trial began tests in the parent with
 no child starts. Explicit spawn instructions identify the required roles
 when the existing applicability conditions hold.
+A later queue trial reported completion while the reviewer was still running.
+Wait for the final PASS tied to the candidate and required evidence.
 
 The narrow addition above the existing advisory token target is a gate for
 selecting a skill before coding begins. Detail stays in quality-workflow,

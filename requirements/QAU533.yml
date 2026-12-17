@@ -7,7 +7,7 @@ module: rationale/global/sub-agent-delegation.md
 normative: false
 rationale: null
 ref: ''
-reviewed: T_YqKs6xiDYj7Vek7V6HKL4tEaB7wg_C9EsPojcDB0Q=
+reviewed: TXw1rsbKJxfd3HSRCHeM4wGWkL2Jyf-jepXAF_xswTY=
 text: |
   # Sub-agent delegation and dispatch rationale
 
@@ -38,6 +38,8 @@ text: |
   A subsequent consequential persistence trial began tests in the parent with
   no child starts. Explicit spawn instructions identify the required roles
   when the existing applicability conditions hold.
+  A later queue trial reported completion while the reviewer was still running.
+  Wait for the final PASS tied to the candidate and required evidence.
 
   The narrow addition above the existing advisory token target is a gate for
   selecting a skill before coding begins. Detail stays in quality-workflow,
