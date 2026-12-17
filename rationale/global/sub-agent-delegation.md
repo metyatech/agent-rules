@@ -20,6 +20,11 @@ context shares the working environment under its applicable permissions and
 provides no access boundary by itself. Reusing an implementer is user policy
 for viable repairs.
 
+The 2026-12-17 operational report found no recorded decision on independent
+acceptance applicability before implementation. Assess the existing triggers
+at that point to make the decision before the opportunity for independent
+design passes.
+
 The narrow addition above the existing advisory token target is a gate for
 selecting a skill before coding begins. Detail stays in quality-workflow,
 and the hard token budget remains enforced.
@@ -35,5 +40,8 @@ selective delegation by risk and total cost, and native role defaults.
 Selection and evidence handoff happen before task procedures, warranting a
 narrow exception to the already exceeded advisory token target. Native role
 files hold specific model settings. Task skills hold procedural details.
+The 2026-12-17 operational report identified omitted role selection and
+implementation handoffs without a cost comparison. Explicit selection and
+reassessment at the transition address those observed omissions.
 Rationale stays outside composed instructions and the hard budget remains in
 force. No comparative model-performance or productivity claim is made.

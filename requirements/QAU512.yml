@@ -7,9 +7,8 @@ module: rules/global/sub-agent-delegation.md
 normative: true
 rationale: QAU534
 ref: ''
-reviewed: JZAG90FvWPIvikcFESsZIdqaAwgx_8Sy9x3XS5ypTr0=
+reviewed: -LuNKcaJ4t6gG3HU0GNRftIQofg5oObyaRpiEE4Z9p4=
 text: |
-  - Prefer configured native roles and their model/effort. Use platform
-    selectors when available. Choose the least costly sufficient model for
-    bounded work. Use stronger models when judgment or a diagnosed impasse
-    requires them. Preserve capability for non-trivial implementation and review.
+  - Explicitly select the matching configured native role when delegating.
+    Use the least costly sufficient model and effort. Escalate when a concrete
+    capability need or diagnosed impasse warrants it.

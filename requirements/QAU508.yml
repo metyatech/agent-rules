@@ -7,11 +7,16 @@ module: rules/global/sub-agent-delegation.md
 normative: true
 rationale: QAU534
 ref: ''
-reviewed: RI2_jJSabzMtGrnPDdSvgTDDZHblftImuJDifpGVsGE=
+reviewed: 5AV-BVebVkcXWqUDu_3VUf2URg6-7vaQx4DDut0HnLg=
 text: |
   - Use platform-native delegation; never install external dispatchers. If
     unavailable, proceed without it where possible or report.
   - Handle routine work directly. Delegate bounded work when capability,
     independence, or elapsed-time gains justify dispatch overhead.
+  - Delegate nontrivial, specified implementation to dev_implementer when available.
+    At the research-to-implementation transition, compare the total cost of
+    continuing with the current agent against handoff. Continue within its write
+    scope when a small change or costly context transfer outweighs handoff
+    benefits, or when implementation needs higher capability.
   - Prompts state delegated mode, scope, approval state, acceptance criteria,
     verification requirements, task context; MUST NOT restate AGENTS.md rules.

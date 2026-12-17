@@ -6,6 +6,11 @@
   unavailable, proceed without it where possible or report.
 - Handle routine work directly. Delegate bounded work when capability,
   independence, or elapsed-time gains justify dispatch overhead.
+- Delegate nontrivial, specified implementation to dev_implementer when available.
+  At the research-to-implementation transition, compare the total cost of
+  continuing with the current agent against handoff. Continue within its write
+  scope when a small change or costly context transfer outweighs handoff
+  benefits, or when implementation needs higher capability.
 - Prompts state delegated mode, scope, approval state, acceptance criteria,
   verification requirements, task context; MUST NOT restate AGENTS.md rules.
 - Delegates inherit scope without expansion. Per-call delegation
@@ -18,18 +23,18 @@
 
 ## Model and effort
 
-- Prefer configured native roles and their model/effort. Use platform
-  selectors when available. Choose the least costly sufficient model for
-  bounded work. Use stronger models when judgment or a diagnosed impasse
-  requires them. Preserve capability for non-trivial implementation and review.
+- Explicitly select the matching configured native role when delegating.
+  Use the least costly sufficient model and effort. Escalate when a concrete
+  capability need or diagnosed impasse warrants it.
 
 ## Verification and lifecycle
 
 - Substantiate delegated completion claims; list changed files, verification
   evidence, assumptions and residual risks.
-- For critical behavior changes or multi-system contracts, use quality-workflow
-  and delegate independent acceptance design before implementation when
-  feasible. Keep independent acceptance changes under integrator control.
+- Before implementation, assess whether the change affects critical behavior
+  or multi-system contracts. When it does, use quality-workflow and delegate
+  independent acceptance design to dev_test_designer before implementation
+  when feasible. Keep independent acceptance changes under integrator control.
 - Delegate independent review and require PASS before completion for
   failed/unavailable verification or cross-system, high-blast-radius,
   release/production/security-sensitive, migration, or materially ambiguous

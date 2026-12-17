@@ -7,13 +7,14 @@ module: rules/global/sub-agent-delegation.md
 normative: true
 rationale: QAU533
 ref: ''
-reviewed: YOditeL9n7Oy0RhyHxAJeYxF4wJsH1bvRWJVR7kfMi8=
+reviewed: z5I77-IxPv4iurqYna_GeZ2JEvWMjuz5f2QtPNKFHbM=
 text: |
   - Substantiate delegated completion claims; list changed files, verification
     evidence, assumptions and residual risks.
-  - For critical behavior changes or multi-system contracts, use quality-workflow
-    and delegate independent acceptance design before implementation when
-    feasible. Keep independent acceptance changes under integrator control.
+  - Before implementation, assess whether the change affects critical behavior
+    or multi-system contracts. When it does, use quality-workflow and delegate
+    independent acceptance design to dev_test_designer before implementation
+    when feasible. Keep independent acceptance changes under integrator control.
   - Delegate independent review and require PASS before completion for
     failed/unavailable verification or cross-system, high-blast-radius,
     release/production/security-sensitive, migration, or materially ambiguous
