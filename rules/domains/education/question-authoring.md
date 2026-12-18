@@ -97,9 +97,15 @@
   modify, any required connections between provided
   components, and the expected observable behavior.
   Verify that these descriptions match the actual starter.
-
 - Keep scoring criteria few, independently assessable,
   and focused on meaningful achievements. Avoid
-  unnecessary implementation constraints, excessive
+  overlapping or subsumed criteria. Allow one
+  implementation to satisfy multiple independent criteria.
+  Avoid unnecessary implementation constraints, excessive
   precision, and distinctions that do not materially
   affect the intended learning outcome.
+- For open-ended creation assessments, assess achieved
+  functionality or outcomes rather than implementation
+  methods unless the method itself is a learning target.
+  Do not require features unrelated to the intended
+  purpose of the learner's work.

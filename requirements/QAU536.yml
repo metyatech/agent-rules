@@ -1,0 +1,19 @@
+active: true
+derived: false
+header: ''
+level: 1.536
+links: []
+module: rationale/domains/education/question-authoring.md
+normative: false
+rationale: null
+ref: ''
+references: []
+reviewed: tQ0NQJID65QEGwuaMRUzaNADnRN4-P4-u-CuLb22_LQ=
+text: |
+  ## Independent criteria and open-ended creation
+
+  User-approved policy: avoid overlapping or subsumed criteria without
+  excluding a single implementation that meets independent criteria. In
+  free creation, requiring a particular technique can force features that
+  do not fit the learner's intended work. Retain method requirements when
+  the method itself is assessed. This is a user-specific assessment policy.

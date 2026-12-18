@@ -1,0 +1,22 @@
+active: true
+derived: false
+header: ''
+level: 1.538
+links: []
+module: rationale/global/engineering-standards.md
+normative: false
+rationale: null
+ref: ''
+references: []
+reviewed: m5_R4CdVkxHIA_W3mTVXnT5bnTEZDuX6oKKFfDbMH-8=
+text: |
+  ## User-centered system and workflow design
+
+  User-approved general policy, prompted by unnecessary manual roster,
+  checklist and file preparation proposals in an educational workflow.
+  Consider all affected users and operators rather than shifting work to
+  them for implementation convenience. Automation remains conditional on
+  reliability and lifecycle cost. The small advisory-budget increase is
+  justified by applicability across GUI, CLI, services and workflows;
+  GUI-only placement would omit other interfaces. No empirical outcome
+  claim is made.

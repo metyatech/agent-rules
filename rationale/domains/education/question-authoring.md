@@ -49,3 +49,11 @@ explanation for the learner's level, not length for its own sake. The
 findings support elaboration where useful, not an obligation to add unrelated
 feedback or maximize explanation length. See also
 [Shute (2008), Focus on Formative Feedback](https://doi.org/10.3102/0034654307313795).
+
+## Independent criteria and open-ended creation
+
+User-approved policy: avoid overlapping or subsumed criteria without
+excluding a single implementation that meets independent criteria. In
+free creation, requiring a particular technique can force features that
+do not fit the learner's intended work. Retain method requirements when
+the method itself is assessed. This is a user-specific assessment policy.

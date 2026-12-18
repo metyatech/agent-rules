@@ -34,6 +34,12 @@
 - Prefer native SDKs/stable APIs; isolate unavoidable unstable APIs; externalize
   large strings/templates. Design agent-compatible tools/services via standard
   interfaces (cli-design for CLI).
+- Design systems and workflows from the perspective of
+  all affected users and operators. Evaluate their
+  end-to-end tasks, effort, and prerequisites, not just
+  implementation convenience. Avoid requiring manual
+  work or information that the system can reliably
+  handle itself when automation is cost-effective.
 - Justify feature/restriction changes/retention by concrete need, reachable
   failures, existing guarantees, cost/benefit, valid-flow harm. Prohibit only
   plausible/selectable concretely harmful paths not already prevented.

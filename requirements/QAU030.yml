@@ -4,14 +4,21 @@ header: ''
 level: '1.30'
 links: []
 module: rules/domains/education/question-authoring.md
-normative: false
-rationale: null
+normative: true
+rationale: QAU536
 ref: ''
 references: []
-reviewed: OQ0SDrbH6QNzq36Y0zZ0R-eAk7hffNOxl5YzQMLZmCQ=
+reviewed: 19rr1ho-eRNMhmKuy98WLPsvrFZg6W54YiyCYBH4Ykg=
 text: |
   - Keep scoring criteria few, independently assessable,
     and focused on meaningful achievements. Avoid
-    unnecessary implementation constraints, excessive
+    overlapping or subsumed criteria. Allow one
+    implementation to satisfy multiple independent criteria.
+    Avoid unnecessary implementation constraints, excessive
     precision, and distinctions that do not materially
     affect the intended learning outcome.
+  - For open-ended creation assessments, assess achieved
+    functionality or outcomes rather than implementation
+    methods unless the method itself is a learning target.
+    Do not require features unrelated to the intended
+    purpose of the learner's work.

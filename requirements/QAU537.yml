@@ -1,0 +1,18 @@
+active: true
+derived: false
+header: ''
+level: 1.537
+links: []
+module: rationale/domains/education/grading-review.md
+normative: false
+rationale: null
+ref: ''
+references: []
+reviewed: Zsers3P1gLG9MlcuWU3OP-B2y2RIIp_n0aO-c2PDais=
+text: |
+  # Grading and review rationale
+
+  User-approved policy: assess the disclosed criteria as written, without
+  inventing exclusions for unchanged template features or other reuse.
+  Illustrative examples do not restrict valid achievements unless expressly
+  limited. This preserves the agreed assessment contract.

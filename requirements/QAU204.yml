@@ -5,10 +5,15 @@ level: 1.204
 links: []
 module: rules/domains/education/grading-review.md
 normative: true
-rationale: null
+rationale: QAU537
 ref: ''
-reviewed: 1xlLTmS0j61N0nTs8FZIuDD4hu95EFA1uw52b3Rx360=
+reviewed: Wff2zEwXKOfs2ZAswhzX_EsLFgJtiutYi-Zoi7tkWZs=
 text: |
+  - Grade against the disclosed scoring criteria.
+    Do not impose undisclosed conditions on implementation
+    methods, origin, reuse, or modification of submitted work.
+    Treat illustrative examples as non-exhaustive unless
+    explicitly stated otherwise.
   - For each proposed grading correction requiring human judgment,
     identify the assessment, question number and topic, student's
     name when available, relevant scoring criterion, submitted

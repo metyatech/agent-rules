@@ -5,10 +5,16 @@ level: '1.420'
 links: []
 module: rules/global/engineering-standards.md
 normative: true
-rationale: null
+rationale: QAU538
 ref: ''
-reviewed: --YIs1IQpPetSRw-pHeuwrdQyJ7t4G-RFSo5hKKtW3M=
+reviewed: xuvBUjMqDABfLzQQQ4cLq0uUGyPnuBlsQIXn6VPMHak=
 text: |
+  - Design systems and workflows from the perspective of
+    all affected users and operators. Evaluate their
+    end-to-end tasks, effort, and prerequisites, not just
+    implementation convenience. Avoid requiring manual
+    work or information that the system can reliably
+    handle itself when automation is cost-effective.
   - Justify feature/restriction changes/retention by concrete need, reachable
     failures, existing guarantees, cost/benefit, valid-flow harm. Prohibit only
     plausible/selectable concretely harmful paths not already prevented.
