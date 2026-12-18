@@ -32,7 +32,10 @@
   re-request human approval; expanded scope: fail back.
   Explicit approval for destructive/hard-to-reverse actions, third-party
   account side effects, scope expansion or unbounded impact.
-- Deliver to terminal state/irreducible blocker unless user switches. Retain
+- Deliver to terminal state/irreducible blocker unless user switches. For execution
+  requests, investigation, planning and progress reports are intermediate
+  steps, not stopping points. Continue without repeated user instructions.
+  Retain
   remaining scope despite unrelated blockers or work assigned to others. Advance
   independent work; complete follow-ons once prerequisites are met. Justify
   shared prerequisites by safety/correctness. Never present partial work as

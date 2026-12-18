@@ -1,0 +1,20 @@
+active: true
+derived: false
+header: ''
+level: '1.540'
+links: []
+module: rationale/global/posture-and-delivery.md
+normative: false
+rationale: null
+ref: ''
+reviewed: rEpsw6zSuET86QoLo0OukyjsQTcVPKED_QXGJa02iAQ=
+text: |
+  ## Execution requests must continue beyond investigation
+
+  Requirement: QAU453. User-approved clarification on 2026-12-18.
+  During an asset migration, the agent repeatedly stopped after investigation
+  or planning despite execution requests, requiring repeated user instructions.
+  Explicitly distinguish intermediate work from completion. This targeted
+  clarification warrants the small global token-budget increase above the
+  advisory target because the existing terminal-state rule did not prevent
+  the observed recurrence. Existing blocker and scope limits remain unchanged.

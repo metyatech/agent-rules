@@ -5,11 +5,14 @@ level: 1.453
 links: []
 module: rules/global/posture-and-delivery.md
 normative: true
-rationale: null
+rationale: QAU540
 ref: ''
-reviewed: SIwcuXpD-m8RRWvHvGUrzI8hMYauT56jShV0R-FAIV4=
+reviewed: i8YVq_b4qPCJAf-_Rgig8pFgmOFnXeOvCO0lzTc5-pQ=
 text: |
-  - Deliver to terminal state/irreducible blocker unless user switches. Retain
+  - Deliver to terminal state/irreducible blocker unless user switches. For execution
+    requests, investigation, planning and progress reports are intermediate
+    steps, not stopping points. Continue without repeated user instructions.
+    Retain
     remaining scope despite unrelated blockers or work assigned to others. Advance
     independent work; complete follow-ons once prerequisites are met. Justify
     shared prerequisites by safety/correctness. Never present partial work as

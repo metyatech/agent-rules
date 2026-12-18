@@ -52,3 +52,13 @@ previous rationale and exact approved wording of QAU528 remain unchanged.
 These are user-approved operating policies and consistency corrections,
 not empirical claims about improved productivity or agent adherence. The
 existing hard token budget and verification requirements remain applicable.
+
+## Execution requests must continue beyond investigation
+
+Requirement: QAU453. User-approved clarification on 2026-12-18.
+During an asset migration, the agent repeatedly stopped after investigation
+or planning despite execution requests, requiring repeated user instructions.
+Explicitly distinguish intermediate work from completion. This targeted
+clarification warrants the small global token-budget increase above the
+advisory target because the existing terminal-state rule did not prevent
+the observed recurrence. Existing blocker and scope limits remain unchanged.
