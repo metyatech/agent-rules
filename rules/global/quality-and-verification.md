@@ -5,9 +5,9 @@ resource-lifecycle.
 
 - Before changes define binary acceptance criteria and independent oracle;
   state outcomes. Prefer sufficient direct evidence to plans/harnesses. Select
-  normal/boundary/failure/integration/E2E/repo-wide checks by contract, risk,
-  detection value and total cost; expand for shared components/
-  dependencies/runtime/broad workflows/uncertainty as warranted.
+  checks by affected contracts, required gates, risk, detection value and cost.
+  Use repo-wide suites only when required or narrower checks are insufficient;
+  expand for shared components/dependencies/runtime/broad workflows/uncertainty.
 - Run applicable repo/CI/branch-protection/release gates using smallest
   sufficient commands. Omit unaffected/low-value optional checks; report
   material omissions NOT RUN with reason/gap. Never bypass gates or weaken

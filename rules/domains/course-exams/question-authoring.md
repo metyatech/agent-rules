@@ -66,9 +66,11 @@
 - Make each question self-contained across its prompt, options, code
   examples, and explanation: define all answer-relevant objects, variables,
   initial states, constraints, and references; never refer to absent code or
-  figures. Remove redundant introductions, repeated conditions, and
-  restatements without losing facts needed for a unique answer. Explanations
-  MUST give the decisive reasoning, not merely repeat the answer.
+  figures. Identify action and processing targets unambiguously in the prompt
+  using names, displayed content, or other distinguishing context, without
+  revealing the assessed solution. Remove redundant introductions, repeated
+  conditions, and restatements without losing facts needed for a unique answer.
+  Explanations MUST give the decisive reasoning, not merely repeat the answer.
 - In beginner programming questions, property/method expressions MUST show
   their owning object in prompts, options, examples, and explanations.
   `classList.add()` and `classList.remove('show')` are insufficient even if
