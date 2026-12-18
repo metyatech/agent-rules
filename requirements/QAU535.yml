@@ -1,0 +1,21 @@
+active: true
+derived: false
+header: ''
+level: 1.535
+links: []
+module: rationale/global/sub-agent-delegation.md
+normative: false
+rationale: null
+ref: ''
+reviewed: KPpX6pW-J1jVTqiCJInvT23dEU80ZnxFxCQ8P6Dklxg=
+text: |
+  ## Explicit delegation authority
+
+  Requirement: QAU509 in
+  [sub-agent-delegation.md](../../rules/global/sub-agent-delegation.md).
+
+  The earlier explicit per-call delegation constraint applies to authority
+  of a delegate, not a requirement to delegate routine direct work. The user
+  approved this clarification on 2026-12-17. Existing approval gates remain
+  unchanged. The small increase above the advisory target resolves ambiguity
+  at the canonical decision point without adding a new obligation.

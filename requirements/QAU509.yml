@@ -5,10 +5,10 @@ level: 1.509
 links: []
 module: rules/global/sub-agent-delegation.md
 normative: true
-rationale: null
+rationale: QAU535
 ref: ''
-reviewed: dyXy4W3GFfTLCNPlNOotz8CZqOkfXL-2SZlH2KmfA0Q=
+reviewed: Tp-nyiYcG7AdpL_JnYCFTtR4Cb97QIBLJelkaLazzjk=
 text: |
-  - Delegates inherit scope without expansion. Per-call delegation
-    REQUIRED for rule changes, repo creation/deletion, release/deploy,
-    merge/close, force-push, published-history rewrite.
+  - Delegates inherit scope without expansion. When delegating rule changes,
+    repo creation/deletion, release/deploy, merge/close, force-push or
+    published-history rewrite, explicitly authorize the operation per call.

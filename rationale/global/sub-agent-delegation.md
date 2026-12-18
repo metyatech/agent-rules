@@ -34,6 +34,11 @@ The narrow addition above the existing advisory token target is a gate for
 selecting a skill before coding begins. Detail stays in quality-workflow,
 and the hard token budget remains enforced.
 
+The user approved limiting verification-triggered independent review to
+material failures or gaps on 2026-12-17. Intentionally omitted unaffected
+optional checks do not trigger review; mandatory gates and high-risk review
+triggers remain unchanged. This matches quality-and-verification.
+
 ## Cost-aware routing
 
 Requirements: QAU508 and QAU512 in
@@ -53,3 +58,14 @@ parent with zero child starts. The explicit spawn instruction makes the
 standing delegation request available in ordinary development chats.
 Rationale stays outside composed instructions and the hard budget remains in
 force. No comparative model-performance or productivity claim is made.
+
+## Explicit delegation authority
+
+Requirement: QAU509 in
+[sub-agent-delegation.md](../../rules/global/sub-agent-delegation.md).
+
+The earlier explicit per-call delegation constraint applies to authority
+of a delegate, not a requirement to delegate routine direct work. The user
+approved this clarification on 2026-12-17. Existing approval gates remain
+unchanged. The small increase above the advisory target resolves ambiguity
+at the canonical decision point without adding a new obligation.

@@ -7,7 +7,7 @@ module: rationale/global/sub-agent-delegation.md
 normative: false
 rationale: null
 ref: ''
-reviewed: TXw1rsbKJxfd3HSRCHeM4wGWkL2Jyf-jepXAF_xswTY=
+reviewed: B_GEIi9AWMN_cZaV5VIrs45tr4zga9GNOXUCKkkmBNc=
 text: |
   # Sub-agent delegation and dispatch rationale
 
@@ -44,3 +44,8 @@ text: |
   The narrow addition above the existing advisory token target is a gate for
   selecting a skill before coding begins. Detail stays in quality-workflow,
   and the hard token budget remains enforced.
+
+  The user approved limiting verification-triggered independent review to
+  material failures or gaps on 2026-12-17. Intentionally omitted unaffected
+  optional checks do not trigger review; mandatory gates and high-risk review
+  triggers remain unchanged. This matches quality-and-verification.

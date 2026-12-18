@@ -14,9 +14,9 @@
   benefits, or when implementation needs higher capability.
 - Prompts state delegated mode, scope, approval state, acceptance criteria,
   verification requirements, task context; MUST NOT restate AGENTS.md rules.
-- Delegates inherit scope without expansion. Per-call delegation
-  REQUIRED for rule changes, repo creation/deletion, release/deploy,
-  merge/close, force-push, published-history rewrite.
+- Delegates inherit scope without expansion. When delegating rule changes,
+  repo creation/deletion, release/deploy, merge/close, force-push or
+  published-history rewrite, explicitly authorize the operation per call.
 - Writing agents MAY work concurrently only in isolated checkouts/worktrees with
   one integration owner; otherwise serialize.
 - Pass sufficient verified evidence to delegates; never impose unrelated
@@ -37,7 +37,8 @@
   quality-workflow and spawn dev_test_designer for independent acceptance
   design before implementation when feasible. Keep independent acceptance
   changes under integrator control.
-- As integrator, spawn dev_reviewer for failed/unavailable verification or
+- As integrator, spawn dev_reviewer for failed/unavailable material verification
+  or
   cross-system, high-blast-radius, release/production/security-sensitive,
   migration, or materially ambiguous work. Wait for reviewer PASS on the final
   candidate and its required verification evidence before reporting completion.

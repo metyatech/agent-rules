@@ -7,7 +7,7 @@ module: rules/global/sub-agent-delegation.md
 normative: true
 rationale: QAU533
 ref: ''
-reviewed: -zvZJNy6M11eQFv-Ybk8br1JxuWA9UKHgFXnFeHK2nU=
+reviewed: nuWBTQx5P5AcUhYXPVC_79KBncVncEeCH5dwOb-zw7w=
 text: |
   - Substantiate delegated completion claims; list changed files, verification
     evidence, assumptions and residual risks.
@@ -16,7 +16,8 @@ text: |
     quality-workflow and spawn dev_test_designer for independent acceptance
     design before implementation when feasible. Keep independent acceptance
     changes under integrator control.
-  - As integrator, spawn dev_reviewer for failed/unavailable verification or
+  - As integrator, spawn dev_reviewer for failed/unavailable material verification
+    or
     cross-system, high-blast-radius, release/production/security-sensitive,
     migration, or materially ambiguous work. Wait for reviewer PASS on the final
     candidate and its required verification evidence before reporting completion.
