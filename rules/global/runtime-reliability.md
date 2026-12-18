@@ -30,8 +30,9 @@
 ## Runtime verification
 
 - User-facing multi-client/environment or persisted-state systems: claim only
-  verified environments/paths. Verify auth, billing, authorization, persistence
-  and other high-consequence journeys E2E in live/production-like conditions:
+  verified environments/paths. Verify affected auth, billing, authorization,
+  persistence and other high-consequence journeys E2E in live/production-like
+  conditions:
   interruption, retry, reload, invalid input, stale state.
 - Verify live-update compatibility with surviving processes, in-memory/persisted
   state, locks, queues, sessions and mixed versions as applicable; cold-start
