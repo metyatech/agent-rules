@@ -5,9 +5,9 @@ level: 1.398
 links: []
 module: rules/global/command-execution.md
 normative: true
-rationale: QAU545
+rationale: QAU546
 ref: ''
-reviewed: EYUZM49k_29kJZ1F2i5j_I4MKrwtmeukl8-gCARcyBU=
+reviewed: OQKtjRXDyLst8MWcuWZZ-jab0M870aIdulYd2mnj7C0=
 text: |
   - Prefer repo scripts; run required checks directly unless wrapping/redirection
     is necessary or requested. Preserve behavior/failures. Nonzero exits fail

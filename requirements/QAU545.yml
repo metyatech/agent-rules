@@ -3,12 +3,15 @@ derived: false
 header: ''
 level: 1.545
 links: []
-module: rationale/global/command-execution.md
+module: rationale/global/ci-and-billing.md
 normative: false
 rationale: null
 ref: ''
-reviewed: Lj1acFcqF8rQSFfYCcql_MY2a6Cj13vjgvDbopc6VLU=
+reviewed: 2h2xJZUFOOrAAQdshOI3BxLd1WgMlcPQaIGsSpg_nro=
 text: |
-  ## Asynchronous command outcomes
+  ## Scope of CI cost estimates
 
-  Requirement: QAU398. User-approved clarification after early tool responses risked premature turn termination. Explicit outcome verification complements delivery rules. Small net growth above the advisory budget is justified because this cross-tool obligation must remain always-on; no lossless offset was identified in the affected module.
+  Requirement: QAU396. User-approved clarification. Require monthly cost
+  estimates for usage/cost audits and changes materially affecting billable
+  usage, not cost-neutral edits. Included-usage limits and paid-spend approval
+  remain unchanged.

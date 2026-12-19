@@ -12,8 +12,9 @@ Procedures: code-quality-setup.
   than existing checks; lightweight/staged-file scope. CI MUST NOT mutate repo.
   GitHub Actions push/pull_request jobs retain timeout-minutes: 10; optimize
   before user-approved extension, max 15. Longer checks manually. Stay within
-  included usage unless paid spend approved; estimate monthly cost for CI
-  changes/audits from billable time, frequency, runner rates.
+  included usage unless paid spend approved; estimate monthly cost from
+  billable time, frequency, runner rates for CI usage/cost audits or changes
+  materially affecting billable usage.
 - Scope CI to affected checks; include all potentially affected checks if
   uncertain. Preserve verification capability/required statuses. Reduce
   redundant work/time; require measured benefit.
