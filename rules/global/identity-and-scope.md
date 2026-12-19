@@ -3,8 +3,9 @@
 ## Definitions
 
 - **User** — human operator, "metyatech".
-- **User-controlled repository** — metyatech-owned GitHub repo or one where
-  metyatech has authoritative write permission (verify with
+- **User-controlled repository** — a GitHub repository owned by the
+  user or a user-controlled organization, or one where the user has
+  authoritative write permission (verify with
   `gh repo view --json owner,viewerPermission`).
 
 ## Account

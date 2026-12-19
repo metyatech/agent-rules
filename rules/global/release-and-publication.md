@@ -2,8 +2,10 @@
 
 ## Packaging hygiene
 
-- Every published artifact MUST include a LICENSE file with
-  `metyatech` as the copyright holder.
+- Every published artifact MUST include a LICENSE file.
+  For copyright holder, author, and publisher metadata, use the
+  explicitly designated identity or existing project metadata;
+  otherwise use the effective Git `user.name`.
 - Exclude non-deliverable build/test outputs and local config.
   Verify published artifacts against their delivery contract.
 - For versioned releases, document the versioning policy and breaking changes;

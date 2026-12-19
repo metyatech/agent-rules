@@ -5,10 +5,11 @@ level: 1.435
 links: []
 module: rules/global/identity-and-scope.md
 normative: true
-rationale: null
+rationale: QAU542
 ref: ''
-reviewed: 57KfxcYpCdX20vAdVfRovxDQv4UooDKh8mdSrM9o_hk=
+reviewed: -LW0C3EOT7aJLLlScLaZfyMyX-Y7qFghODzQrBEFVBQ=
 text: |
-  - **User-controlled repository** — metyatech-owned GitHub repo or one where
-    metyatech has authoritative write permission (verify with
+  - **User-controlled repository** — a GitHub repository owned by the
+    user or a user-controlled organization, or one where the user has
+    authoritative write permission (verify with
     `gh repo view --json owner,viewerPermission`).

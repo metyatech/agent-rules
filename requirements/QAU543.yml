@@ -1,0 +1,18 @@
+active: true
+derived: false
+header: ''
+level: 1.543
+links: []
+module: rationale/global/release-and-publication.md
+normative: false
+rationale: null
+ref: ''
+reviewed: z29V8JGWIy_f5PiErull4vIP-DWvxPiTG4at2fmWZ1s=
+text: |
+  ## Publication identity
+
+  Requirement: QAU472. User-approved separation of publication identity
+  from account identity. Reuse existing metadata and Git configuration
+  rather than introducing another configuration system. The small global
+  token increase above the advisory target is justified by the need to
+  avoid incorrect public attribution without weakening existing obligations.
