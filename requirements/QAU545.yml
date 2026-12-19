@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: 1.545
+links: []
+module: rationale/global/ci-and-billing.md
+normative: false
+rationale: null
+ref: ''
+reviewed: 2h2xJZUFOOrAAQdshOI3BxLd1WgMlcPQaIGsSpg_nro=
+text: |
+  ## Scope of CI cost estimates
+
+  Requirement: QAU396. User-approved clarification. Require monthly cost
+  estimates for usage/cost audits and changes materially affecting billable
+  usage, not cost-neutral edits. Included-usage limits and paid-spend approval
+  remain unchanged.
