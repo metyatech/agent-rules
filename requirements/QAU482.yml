@@ -5,9 +5,9 @@ level: 1.482
 links: []
 module: rules/global/resource-lifecycle.md
 normative: true
-rationale: null
+rationale: QAU541
 ref: ''
-reviewed: 2cp-28DCL49qqm9hKmzXgc2d8qFXLa9z6oLPCQJLs_w=
+reviewed: 1JEGDrmZtkICGvqFhaYMEUFlC0CHgXmKf52O1LypNWQ=
 text: |
   - Diagnostics default read-only. Never disrupt pre-existing processes/shared
     services without explicit action-specific user authorization. Discovery/start
@@ -37,4 +37,5 @@ text: |
     worktree directory and Git registration gone. Unlink only verified task-owned
     node_modules junctions/symlinks, never targets; remove empty remnants.
     Preserve/report dirty/unmerged/shared/unowned/active/unexpected resources
-    and why; unsafe leftovers block completion.
+    and why; leftovers caused by the current task block completion when they
+    pose material risk.

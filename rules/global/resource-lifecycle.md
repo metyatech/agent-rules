@@ -28,7 +28,8 @@
   worktree directory and Git registration gone. Unlink only verified task-owned
   node_modules junctions/symlinks, never targets; remove empty remnants.
   Preserve/report dirty/unmerged/shared/unowned/active/unexpected resources
-  and why; unsafe leftovers block completion.
+  and why; leftovers caused by the current task block completion when they
+  pose material risk.
 
 ## Test isolation
 
