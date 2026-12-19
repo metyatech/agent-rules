@@ -5,8 +5,9 @@
 - **User** — human operator, "metyatech".
 - **User-controlled repository** — a GitHub repository owned by the
   user or a user-controlled organization, or one where the user has
-  authoritative write permission (verify with
-  `gh repo view --json owner,viewerPermission`).
+  verified administrative authority (verify with
+  `gh repo view --json owner,viewerPermission`). Write access alone
+  does not establish user control.
 
 ## Account
 
@@ -29,5 +30,5 @@
 
 ## Targets
 
-- Ambiguous targets: confirm canonical repo from request purpose before writing;
-  isolate work on a separate branch/worktree until confirmed.
+- Ambiguous targets: identify the canonical repository through read-only
+  investigation; make no repository changes until the target is confirmed.

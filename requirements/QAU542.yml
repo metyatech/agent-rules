@@ -7,9 +7,13 @@ module: rationale/global/identity-and-scope.md
 normative: false
 rationale: null
 ref: ''
-reviewed: QUdabA7OWYvq504U-_ACDZhwMhe924dI-a4EZiUzoJY=
+reviewed: dodw2nvvqnP-VI0oawXoT0J05_0KrhWNuYPQpd4IYAs=
 text: |
   ## Organization ownership
 
   Requirement: QAU435. User-approved generalization of repository ownership
   to include user-controlled organizations while preserving authority checks.
+
+  User-approved clarification: write access alone does not establish user
+  control. Require verified administrative authority for non-owned repositories;
+  retain the explicit third-party write gate.

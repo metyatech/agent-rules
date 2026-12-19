@@ -7,9 +7,10 @@ module: rules/global/identity-and-scope.md
 normative: true
 rationale: QAU542
 ref: ''
-reviewed: -LW0C3EOT7aJLLlScLaZfyMyX-Y7qFghODzQrBEFVBQ=
+reviewed: RjT2gGJXkxq3TIi025EvBOt5adTbIf_cTaj0ggBTBMo=
 text: |
   - **User-controlled repository** — a GitHub repository owned by the
     user or a user-controlled organization, or one where the user has
-    authoritative write permission (verify with
-    `gh repo view --json owner,viewerPermission`).
+    verified administrative authority (verify with
+    `gh repo view --json owner,viewerPermission`). Write access alone
+    does not establish user control.

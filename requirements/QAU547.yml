@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: 1.547
+links: []
+module: rationale/global/identity-and-scope.md
+normative: false
+rationale: null
+ref: ''
+reviewed: Kb1qk7S4J0aw2lC4tyvMTUiHM-aJXmd5Yhnwu8FA6bE=
+text: |
+  ## Ambiguous repository targets
+
+  Requirement: QAU443. User-approved clarification. Identify the canonical
+  repository through read-only investigation before making repository changes.
+  Avoid premature branch/worktree creation; existing isolation rules apply
+  after target confirmation.

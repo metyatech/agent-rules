@@ -5,9 +5,9 @@ level: 1.443
 links: []
 module: rules/global/identity-and-scope.md
 normative: true
-rationale: null
+rationale: QAU547
 ref: ''
-reviewed: pa9swV9-GF6nvqfG04bR6xRCwROEAPIN7Hlbk4jUZ4A=
+reviewed: waHWPR2dRcnRTAAa7Dl1MG6f6HK1sODgiYrFWYy-9Bc=
 text: |
-  - Ambiguous targets: confirm canonical repo from request purpose before writing;
-    isolate work on a separate branch/worktree until confirmed.
+  - Ambiguous targets: identify the canonical repository through read-only
+    investigation; make no repository changes until the target is confirmed.
