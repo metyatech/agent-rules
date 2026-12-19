@@ -1,0 +1,17 @@
+active: true
+derived: false
+header: ''
+level: 1.544
+links: []
+module: rationale/global/release-and-publication.md
+normative: false
+rationale: null
+ref: ''
+reviewed: K9lRx50wlgh1r4vp0GkxG98VJPZHa6ld2xXHozqZtSE=
+text: |
+  ## Publication scope and delivery contract
+
+  Requirement: QAU478. User-approved clarification. Distinguish preparation
+  from actual publication. Required publication steps vary by distribution
+  contract; retain end-to-end verification of the published package when
+  publication is in scope. Other applicable delivery gates remain unchanged.

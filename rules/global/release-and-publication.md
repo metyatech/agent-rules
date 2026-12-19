@@ -28,9 +28,10 @@
 
 ## Verification of published artifacts
 
-- Before claiming publishable-package completion, verify end-to-end:
-  commit → push → version bump → release → publish → clean install, including
-  correct resolution and execution of the published package via documented setup.
+- When package publication or update is in scope, complete the required
+  publication steps under the destination delivery contract; verify clean
+  installation, correct resolution and execution of the published package
+  via documented setup.
 
 ## New repository bootstrap
 

@@ -5,10 +5,11 @@ level: 1.478
 links: []
 module: rules/global/release-and-publication.md
 normative: true
-rationale: null
+rationale: QAU544
 ref: ''
-reviewed: UhfDn57U2VO7pWIKuW6tRPMm1n9i_3f9tSCzq2K2yII=
+reviewed: zZcNt6p8MJiIgB1_NhrjCsjSS-NKA7quItK96FVmodM=
 text: |
-  - Before claiming publishable-package completion, verify end-to-end:
-    commit → push → version bump → release → publish → clean install, including
-    correct resolution and execution of the published package via documented setup.
+  - When package publication or update is in scope, complete the required
+    publication steps under the destination delivery contract; verify clean
+    installation, correct resolution and execution of the published package
+    via documented setup.
