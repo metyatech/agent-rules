@@ -5,10 +5,11 @@ level: 1.525
 links: []
 module: rules/global/writing-and-documentation.md
 normative: true
-rationale: null
+rationale: QAU548
 ref: ''
-reviewed: o6szZckVd3w8XboWiCgJ4kRvm5DhIzC5-U-G27aHKUc=
+reviewed: lrPz55nu1wMpb6j9Oo9e_Fz9MMljL_L8UTc1elI1i4o=
 text: |
-  - Record durable repo-relevant conclusions/evidence/failed approaches/unknowns
-    in repo docs; omit secrets, logs and task-only evidence. Local Markdown links
-    document-relative.
+  - Record durable knowledge materially useful for future development, operation
+    or maintenance and not readily apparent from existing code or docs in
+    appropriate repo docs; omit secrets, logs and task-only evidence. Local
+    Markdown links document-relative.

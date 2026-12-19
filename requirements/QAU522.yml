@@ -5,11 +5,11 @@ level: 1.522
 links: []
 module: rules/global/writing-and-documentation.md
 normative: true
-rationale: null
+rationale: QAU548
 ref: ''
-reviewed: ZVuhbajTDzzqi_LzTNC9Pe_g6pSNl7odyEbdduuO7-Y=
+reviewed: hrzqS_4fNvzUMVMmyqmw7SqLgdWmVZdY-JM_HNCu6qo=
 text: |
   - No irrelevant README boilerplate. Update all affected docs with behavior in
-    same change set; omit no-op notes. Docs/code conflict: follow code
-    conventions,
-    report each inconsistency.
+    same change set; omit no-op notes. Docs/code conflict: check authoritative
+    specifications and actual behavior to determine what to correct; report
+    unresolved task-relevant inconsistencies.
