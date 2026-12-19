@@ -36,3 +36,7 @@ and shell choice arise before task-specific procedures can be selected.
 The rationale is separate from consumer instructions; the hard budget remains
 enforced. This records user-approved operational policy, not an empirical
 claim of improved agent adherence.
+
+## Asynchronous command outcomes
+
+Requirement: QAU398. User-approved clarification after early tool responses risked premature turn termination. Explicit outcome verification complements delivery rules. Small net growth above the advisory budget is justified because this cross-tool obligation must remain always-on; no lossless offset was identified in the affected module.
