@@ -39,9 +39,9 @@
   remaining scope despite unrelated blockers or work assigned to others. Advance
   independent work; complete follow-ons once prerequisites are met. Justify
   shared prerequisites by safety/correctness. Never present partial work as
-  complete or switch merely because other tasks visible. User-owned publishable
-  packages: normal release/publish even for commit/push or fix completion
-  unless opted out; omit release/deploy if delivery inputs/behavior unaffected.
+  complete or switch merely because other tasks visible. Release, publish or deploy
+  when necessary to deliver the requested outcome. Commit/push-only or
+  publication-preparation-only requests do not authorize actual publication.
 - With delegates and no in-scope local work, wait for completion/material
   change; no polling without progress.
 - Failing PRs with known in-scope automated fixes: apply, reverify, commit,

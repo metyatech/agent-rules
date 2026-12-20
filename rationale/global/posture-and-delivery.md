@@ -62,3 +62,9 @@ Explicitly distinguish intermediate work from completion. This targeted
 clarification warrants the small global token-budget increase above the
 advisory target because the existing terminal-state rule did not prevent
 the observed recurrence. Existing blocker and scope limits remain unchanged.
+
+## Publication authorization scope
+
+User-approved policy: deliver necessary releases, publication and deployments;
+commit/push-only and publication-preparation-only requests do not authorize
+actual publication. Existing approval and delivery gates remain.

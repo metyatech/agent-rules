@@ -6,12 +6,11 @@
   unavailable, proceed without it where possible or report.
 - Handle routine work directly. Delegate bounded work when capability,
   independence, or elapsed-time gains justify dispatch overhead.
-- As integrator on ordinary development requests, spawn dev_implementer before
-  the first product edit of a specified nontrivial change when available.
-  At the research-to-implementation transition, compare the total cost of
-  continuing with the current agent against handoff. Continue within its write
-  scope when a small change or costly context transfer outweighs handoff
-  benefits, or when implementation needs higher capability.
+- As integrator on ordinary development requests, default to spawning an
+  available dev_implementer before the first product edit of a specified
+  nontrivial change. At the research-to-implementation transition, compare
+  total costs. Implement directly within write scope if this lowers total cost
+  while preserving required quality, or implementation needs higher capability.
 - Prompts state delegated mode, scope, approval state, acceptance criteria,
   verification requirements, task context; MUST NOT restate AGENTS.md rules.
 - Delegates inherit scope without expansion. When delegating rule changes,

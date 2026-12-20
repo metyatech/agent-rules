@@ -7,12 +7,14 @@ module: rules/global/resource-lifecycle.md
 normative: true
 rationale: QAU541
 ref: ''
-reviewed: 1JEGDrmZtkICGvqFhaYMEUFlC0CHgXmKf52O1LypNWQ=
+reviewed: cIqfaUOfNP94a7qptroCH_9t6TTOJAqPPs3fEY_3FWU=
 text: |
-  - Diagnostics default read-only. Never disrupt pre-existing processes/shared
-    services without explicit action-specific user authorization. Discovery/start
-    doesn't authorize disposal. Official lifecycle for authorized stops/restarts;
-    separate explicit force-termination approval after managed shutdown fails.
+  - Diagnostics default read-only. Disrupt pre-existing processes/shared services
+    only when necessary within authorized scope and impact is understood. Obtain
+    explicit action-specific approval for out-of-scope or materially disruptive
+    actions. Discovery/start does not authorize disposal. Use official lifecycle
+    for authorized stops/restarts; separate explicit force-termination approval
+    after managed shutdown fails.
   - Clean agent-started isolated temp test fixtures without approval only with
     retained handle or verified executable identity and creation time. PID alone
     insufficient; no broad process-name matches, unverified PIDs or process-tree

@@ -59,6 +59,13 @@ standing delegation request available in ordinary development chats.
 Rationale stays outside composed instructions and the hard budget remains in
 force. No comparative model-performance or productivity claim is made.
 
+## Direct implementation exception
+
+User-approved clarification: delegation remains the default for nontrivial
+implementation; direct work is permitted when lower total cost preserves
+required quality or higher capability is needed. Independent assurance gates
+remain unchanged.
+
 ## Explicit delegation authority
 
 Requirement: QAU509 in

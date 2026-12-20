@@ -7,7 +7,7 @@ module: rationale/global/sub-agent-delegation.md
 normative: false
 rationale: null
 ref: ''
-reviewed: yZjlWfcAHj-as-lYE2Op3JkIibQ4V4ACM5Ra6GcNc_Q=
+reviewed: WBLJBBE2Uv18pw4PZaNuMV6jWD7-xmEnzYwJw5tDcZ4=
 text: |
   ## Cost-aware routing
 
@@ -28,3 +28,10 @@ text: |
   standing delegation request available in ordinary development chats.
   Rationale stays outside composed instructions and the hard budget remains in
   force. No comparative model-performance or productivity claim is made.
+
+  ## Direct implementation exception
+
+  User-approved clarification: delegation remains the default for nontrivial
+  implementation; direct work is permitted when lower total cost preserves
+  required quality or higher capability is needed. Independent assurance gates
+  remain unchanged.
