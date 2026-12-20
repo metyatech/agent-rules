@@ -27,12 +27,13 @@ The execution environment determines the available and configured sandbox
 backend. The user rejected a global MXC default because that choice need not
 be restated as an agent rule. Pre-escalation remains tied to evidence from a
 materially matching operation and environment. After a failure, native
-approval may be considered when the operation's resource boundary or
-behavior makes the sandbox a reasonable possible cause and ordinary
-application-level causes do not adequately explain it; an error signature is
-not required. Contextual evidence, rather than a label alone, determines
-whether the sandbox is a plausible cause. This records the user-approved
-operational policy, not new empirical evidence.
+approval is required when the operation's resource boundary or behavior,
+in context, makes the sandbox a reasonable possible cause not adequately
+explained by ordinary application-level causes, subject to unsafe-action,
+unreconciled non-idempotent-state, and unavailable or forbidden-approval
+exceptions. No error signature is required; contextual evidence, rather than
+a label alone, determines whether the sandbox is a plausible cause. This
+records the user-approved operational policy, not new empirical evidence.
 
 ## Token budget
 
