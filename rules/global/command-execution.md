@@ -52,19 +52,36 @@
 
 ## Sandbox
 
-- Pre-escalate only with evidence of same scoped operation or
-  required child of original full suite failing under same backend/version/
-  OS/environment. Auth/network/timeout/lock/config errors alone aren't MXC or
-  OS permission signatures. No blanket escalation.
-- New MXC signature: native approval, not sudo, once for same command/cwd
-  (original full suite, not link probe), configured reviewer (auto_review
-  if available). Brief reason per request. If approved run once; verify
-  exit/all assertions. Equivalent host success suffices; no MXC pass or
-  product/test changes solely for MXC. Partial/skipped isn't PASS.
-  Refused/unavailable/failing: no bypass or unchanged retry.
-  Reassess the original reason after material changes to the
-  operation or conditions; obtain fresh approval where required.
-  Report gaps; continue independent work.
+- Pre-escalate only with evidence that the same scoped operation (or a
+  required child of the original full suite) failed under a materially
+  matching backend/version/OS/environment; never blanket pre-escalate. After
+  a sandboxed command fails, consider native sandbox approval when its
+  resource boundary or behavior makes the sandbox a reasonable possible
+  cause and ordinary application-level causes do not adequately explain the
+  failure. No recognized signature is required: indirect or opaque errors
+  may qualify, and timeout/network/auth/lock/config labels alone neither
+  establish nor exclude a sandbox connection. Before requesting or retrying,
+  inspect the exact command, cwd, backend/version/OS, error/output, target
+  ownership, existing state and possible partial side effects. Reconcile
+  uncertain execution and prevent duplicate or non-idempotent effects.
+  Prefer a narrow, read-only or otherwise low-risk diagnostic comparison when
+  it can answer the question; otherwise request approval for the original
+  scoped operation, not an unrelated probe. Avoid blanket requests for
+  ordinary application failures.
+- Request native sandbox approval only through the configured reviewer or
+  mechanism. Never bypass approval or disable the sandbox; use OS-admin
+  escalation only when independently necessary and authorized. For a
+  previously confirmed equivalent operation in a materially matching
+  environment, avoid repeating the known in-sandbox failure and use scoped
+  native approval where appropriate; revalidate when the operation or
+  environment changes. If approved, execute the approved scope once and
+  verify the exit code and required assertions or side effects, then compare
+  with the sandbox result. A nonzero exit or superficial symptom change is
+  not success. Continue the original work if resolved. If approval is
+  refused, unavailable or fails, do not bypass or retry unchanged; pursue
+  independent safe alternatives and report the blocker. No MXC pass or
+  product/test changes solely for sandbox approval. Partial or skipped
+  verification is not PASS.
 - Windows MXC EPERM/EACCES/WinError 5 on junctions/hard links/atomic replacement
   incl. sandboxed/redirected %TEMP%/%LOCALAPPDATA%: capability limit, not app
   defect/OS denial. Follow command-execution skill for junction diagnostics;

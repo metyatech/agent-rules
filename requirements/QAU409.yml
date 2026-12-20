@@ -5,16 +5,21 @@ level: 1.409
 links: []
 module: rules/global/command-execution.md
 normative: true
-rationale: null
+rationale: QAU530
 ref: ''
-reviewed: z7Uq7TYA4yNcQSNOU1KDyGEh1w_nO7-QXzVVai2VMlU=
+reviewed: DF9dTqVJ1Q4_OudH-jkSTWYst9a5GDE26jYkSKFlvho=
 text: |
-  - New MXC signature: native approval, not sudo, once for same command/cwd
-    (original full suite, not link probe), configured reviewer (auto_review
-    if available). Brief reason per request. If approved run once; verify
-    exit/all assertions. Equivalent host success suffices; no MXC pass or
-    product/test changes solely for MXC. Partial/skipped isn't PASS.
-    Refused/unavailable/failing: no bypass or unchanged retry.
-    Reassess the original reason after material changes to the
-    operation or conditions; obtain fresh approval where required.
-    Report gaps; continue independent work.
+  - Request native sandbox approval only through the configured reviewer or
+    mechanism. Never bypass approval or disable the sandbox; use OS-admin
+    escalation only when independently necessary and authorized. For a
+    previously confirmed equivalent operation in a materially matching
+    environment, avoid repeating the known in-sandbox failure and use scoped
+    native approval where appropriate; revalidate when the operation or
+    environment changes. If approved, execute the approved scope once and
+    verify the exit code and required assertions or side effects, then compare
+    with the sandbox result. A nonzero exit or superficial symptom change is
+    not success. Continue the original work if resolved. If approval is
+    refused, unavailable or fails, do not bypass or retry unchanged; pursue
+    independent safe alternatives and report the blocker. No MXC pass or
+    product/test changes solely for sandbox approval. Partial or skipped
+    verification is not PASS.

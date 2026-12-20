@@ -7,9 +7,21 @@ module: rules/global/command-execution.md
 normative: true
 rationale: QAU530
 ref: ''
-reviewed: VJXd4dmboQMt64kirfjKnX2_oB-VUSmW8Zk68gvGgro=
+reviewed: Ww_6FmfceAtOsygzFKe1RdZJpkQWalMfdHT-8iHMetY=
 text: |
-  - Pre-escalate only with evidence of same scoped operation or
-    required child of original full suite failing under same backend/version/
-    OS/environment. Auth/network/timeout/lock/config errors alone aren't MXC or
-    OS permission signatures. No blanket escalation.
+  - Pre-escalate only with evidence that the same scoped operation (or a
+    required child of the original full suite) failed under a materially
+    matching backend/version/OS/environment; never blanket pre-escalate. After
+    a sandboxed command fails, consider native sandbox approval when its
+    resource boundary or behavior makes the sandbox a reasonable possible
+    cause and ordinary application-level causes do not adequately explain the
+    failure. No recognized signature is required: indirect or opaque errors
+    may qualify, and timeout/network/auth/lock/config labels alone neither
+    establish nor exclude a sandbox connection. Before requesting or retrying,
+    inspect the exact command, cwd, backend/version/OS, error/output, target
+    ownership, existing state and possible partial side effects. Reconcile
+    uncertain execution and prevent duplicate or non-idempotent effects.
+    Prefer a narrow, read-only or otherwise low-risk diagnostic comparison when
+    it can answer the question; otherwise request approval for the original
+    scoped operation, not an unrelated probe. Avoid blanket requests for
+    ordinary application failures.
