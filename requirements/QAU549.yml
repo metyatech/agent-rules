@@ -1,0 +1,21 @@
+active: true
+derived: false
+header: ''
+level: 1.549
+links: []
+module: rationale/global/engineering-standards.md
+normative: false
+rationale: null
+ref: ''
+reviewed: _rZ_5jivY3VsvmgXIRVZKRrp6ETGB2oFLuixuTeLk6c=
+text: |
+  ## Shared target failures and dependency defects
+
+  User-approved policy following a mobile avatar fix that initially omitted
+  another supported target sharing the same failure mechanism. Verify affected
+  targets, not every target indiscriminately. Prefer upstream resolution to
+  duplicated downstream workarounds; retain removable interim fixes as needed.
+  Existing external-write authorization remains unchanged. The advisory-budget
+  exception is justified by the observed missed target and cross-project
+  applicability; keep both obligations in existing engineering rules rather
+  than introducing a separate module or workflow.

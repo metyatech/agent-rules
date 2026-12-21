@@ -14,3 +14,14 @@ reliability and lifecycle cost. The small advisory-budget increase is
 justified by applicability across GUI, CLI, services and workflows;
 GUI-only placement would omit other interfaces. No empirical outcome
 claim is made.
+
+## Shared target failures and dependency defects
+
+User-approved policy following a mobile avatar fix that initially omitted
+another supported target sharing the same failure mechanism. Verify affected
+targets, not every target indiscriminately. Prefer upstream resolution to
+duplicated downstream workarounds; retain removable interim fixes as needed.
+Existing external-write authorization remains unchanged. The advisory-budget
+exception is justified by the observed missed target and cross-project
+applicability; keep both obligations in existing engineering rules rather
+than introducing a separate module or workflow.

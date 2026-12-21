@@ -20,12 +20,16 @@
   only for unsupported surfaces.
 - Clear dependency direction, shallow flow,
   centralized change points where they reduce defects/change cost. Fix root
-  causes; remove obsolete code in affected scope. Don't fix defects exclusive
-  to deprecated methods superseded by official default unless current
-  behavior/safety/contract affected or explicitly requested.
+  causes; remove obsolete code in affected scope. For dependency defects,
+  prefer upstream fixes over permanent downstream workarounds. Check existing
+  issues, PRs and fixes before proposing upstream changes; keep temporary
+  workarounds removable. Don't fix defects exclusive to deprecated methods
+  superseded by official default unless current behavior/safety/contract
+  affected or explicitly requested.
 - Unify equivalent concepts across targets; share logic, isolate differences in
-  inputs/config. Manage/distribute interdependent tool files as one reusable
-  bundle, not individually enumerated files.
+  inputs/config. For bug fixes, identify and verify affected supported targets
+  sharing the failure mechanism. Manage/distribute interdependent tool files
+  as one reusable bundle, not individually enumerated files.
 - Preserve last-known-good until replacement validates. Reconcile effects on
   failure; tear down resources, verify cleanup/recoverability; no partial state.
   Risky updates/syncs/migrations/self-updates/generated-runtime replacements:

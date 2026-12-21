@@ -5,10 +5,11 @@ level: 1.417
 links: []
 module: rules/global/engineering-standards.md
 normative: true
-rationale: null
+rationale: QAU549
 ref: ''
-reviewed: D2OotaOSzsffFMG_QfvqPb4hhSWO1Q9XNiB2EX7lZ48=
+reviewed: _qoPLRgyLlWpgHY_lSUEIFMaw4DSyw9VUoQvVDRf224=
 text: |
   - Unify equivalent concepts across targets; share logic, isolate differences in
-    inputs/config. Manage/distribute interdependent tool files as one reusable
-    bundle, not individually enumerated files.
+    inputs/config. For bug fixes, identify and verify affected supported targets
+    sharing the failure mechanism. Manage/distribute interdependent tool files
+    as one reusable bundle, not individually enumerated files.
