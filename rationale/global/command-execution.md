@@ -50,3 +50,10 @@ claim of improved agent adherence.
 ## Asynchronous command outcomes
 
 Requirement: QAU398. User-approved clarification after early tool responses risked premature turn termination. Explicit outcome verification complements delivery rules. Small net growth above the advisory budget is justified because this cross-tool obligation must remain always-on; no lossless offset was identified in the affected module.
+
+## Unintended GUI launches
+
+Requirement: QAU398. User-approved policy after UVCS CLI comparisons
+opened GUI diff windows. Always-on prevention applies across tools;
+non-GUI comparisons remain allowed. The small budget increase is justified
+because launch behavior must be checked before task-specific execution.

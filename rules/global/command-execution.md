@@ -6,6 +6,9 @@
 - Distinguish async acceptance, startup and completion. Use sufficient initial
   waits; retrieve results until the required outcome is verified or blocked.
   For requested background handoff, verify handoff, not downstream completion.
+- Unless GUI interaction is requested or authorized, avoid CLI invocations
+  that launch GUI applications. Use non-interactive alternatives; verify
+  uncertain launch behavior before execution.
 - Missing/changed tools/config: verify MCP
   access or report blocker and stop dependent work. Third-party failures:
   check latest stable when relevant, document persistent limits, use
