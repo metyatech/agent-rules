@@ -7,7 +7,7 @@ module: rationale/global/quality-and-verification.md
 normative: false
 rationale: null
 ref: ''
-reviewed: 7uTAS7zqpIz_94d1JJpQsykcr21R-u_3PTnVvUycgmM=
+reviewed: t0skro-M4EhPeDTQO0JTr6SupO_VE9nqq8RPUXjGgnQ=
 text: |
   ## Mandatory gates and exact equality
 
@@ -33,3 +33,13 @@ text: |
   growth above the advisory target is justified by the narrow clarification
   at the canonical decision point; the existing verification and projection
   mechanisms remain sufficient. No empirical quality claim is made.
+
+  ## Agent-run verification before user testing
+
+  QAU461 adds the user-approved verification policy after repeated Varg
+  avatar VR checks were requested without first attempting executable
+  Animator checks. Static inspection had not established runtime behavior.
+  The policy limits manual user testing to residual coverage and retains
+  risk-proportionate verification. The narrow clarification warrants an
+  advisory-budget exception because it addresses an observed failure at
+  the existing verification decision point without new infrastructure.

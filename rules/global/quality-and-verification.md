@@ -23,6 +23,12 @@ resource-lifecycle.
   independent observation. Content-only: verify affected accuracy/requirements/
   format/references/conversion/rendering; omit unaffected optional system tests.
   Bug fixes: red/green regression where feasible; else document evidence/gaps.
+
+- For behavior changes, prefer executable checks over static inspection
+  alone. Before requesting user testing, investigate and perform feasible
+  agent-run verification, including simulation/emulation where useful.
+  Limit user testing to coverage the agent cannot reasonably verify;
+  explain the gap.
 - Test behavior, schemas, limits, tool contracts, generated-artifact
   consistency, not incidental rule/doc prose/paraphrases. Test exact literals
   only when exact equality is a requirement.

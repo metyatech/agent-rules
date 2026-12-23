@@ -22,3 +22,13 @@ always-on requirements without adding a new obligation. The small token
 growth above the advisory target is justified by the narrow clarification
 at the canonical decision point; the existing verification and projection
 mechanisms remain sufficient. No empirical quality claim is made.
+
+## Agent-run verification before user testing
+
+QAU461 adds the user-approved verification policy after repeated Varg
+avatar VR checks were requested without first attempting executable
+Animator checks. Static inspection had not established runtime behavior.
+The policy limits manual user testing to residual coverage and retains
+risk-proportionate verification. The narrow clarification warrants an
+advisory-budget exception because it addresses an observed failure at
+the existing verification decision point without new infrastructure.
