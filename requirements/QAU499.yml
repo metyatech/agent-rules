@@ -5,8 +5,8 @@ level: 1.499
 links: []
 module: rules/global/runtime-reliability.md
 normative: true
-rationale: null
+rationale: QAU550
 ref: ''
-reviewed: 0hf5XhF7rrxm2qhLTYlhIVlOSssko7wtUB_vHCuR5pQ=
+reviewed: gRyxLAq8bIr-umLIUgkmyYHV69ccIpule827t1iKdho=
 text: |
-  - Retained multi-step recovery needs durable state for deterministic resume/reconcile, failed-stage isolation from authoritative paths, and bounded retention/retry cleanup. Async/queue/retry flows need explicit state, authoritative events, idempotent reconciliation and stalled diagnostics as impact warrants. If retries/status transitions could erase material failure evidence, retain bounded diagnostics with operation/attempt identity and prevent stale attempts overwriting newer evidence. Investigate materially harmful intermittent failures; never dismiss required failures as flaky. One-offs prefer existing recovery and authoritative state/minimal records; require concrete need for automated rollback, transaction journals or recovery infrastructure.
+  - Retained multi-step recovery needs durable state for deterministic resume/reconcile, failed-stage isolation from authoritative paths, and bounded retention/retry cleanup. Async/queue/retry flows need explicit state, authoritative events, idempotent reconciliation and stalled diagnostics as impact warrants. If retries/status transitions could erase material failure evidence, retain bounded diagnostics with operation/attempt identity and prevent stale attempts overwriting newer evidence. Investigate materially harmful intermittent failures; never dismiss required failures as flaky. One-offs prefer existing recovery and authoritative state/minimal records; require concrete need for automated rollback, transaction journals or recovery infrastructure. Consider operator availability and manual recoverability before introducing automated recovery.

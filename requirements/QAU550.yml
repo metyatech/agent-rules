@@ -1,0 +1,20 @@
+active: true
+derived: false
+header: ''
+level: '1.550'
+links: []
+module: rationale/global/runtime-reliability.md
+normative: false
+rationale: null
+ref: ''
+reviewed: V5S1qNHNuaR4_8iQ4NvjZnN8CVrzJMkzyeGnsETsrW4=
+text: |
+  ## One-off recovery automation
+
+  Requirement: QAU499. User-approved clarification on 2026-12-24.
+  Assess operator availability and manual recoverability before automating recovery.
+  A one-off migration with an available operator and verified manual recovery
+  need not introduce automatic rollback merely to avoid manual intervention.
+  Budget exception: the approved 12-token clarification belongs beside the
+  existing recovery obligation; moving it to optional guidance would lose
+  always-on coverage. The hard budget remains satisfied.

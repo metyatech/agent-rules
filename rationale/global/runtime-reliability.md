@@ -8,7 +8,10 @@ requirements for affected journeys remain unchanged.
 
 ## One-off recovery automation
 
-User-approved clarification on 2026-12-24. Assess operator availability and
-manual recoverability when deciding whether automated recovery is necessary.
-A one-off migration with an available operator and a verified manual recovery
-path need not introduce automatic rollback merely to avoid manual intervention.
+Requirement: QAU499. User-approved clarification on 2026-12-24.
+Assess operator availability and manual recoverability before automating recovery.
+A one-off migration with an available operator and verified manual recovery
+need not introduce automatic rollback merely to avoid manual intervention.
+Budget exception: the approved 12-token clarification belongs beside the
+existing recovery obligation; moving it to optional guidance would lose
+always-on coverage. The hard budget remains satisfied.
