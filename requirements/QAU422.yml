@@ -7,9 +7,9 @@ module: rules/global/engineering-standards.md
 normative: true
 rationale: null
 ref: ''
-reviewed: x4auC6Rcbio2rxyvC5QAanK2SPjHw6MaJQDHWptvgNA=
+reviewed: 2UoAEPC6fkoNxm8pdOueHjwAky_fWC2xNJ3bb0_AguI=
 text: |
-  - Exclude non-deliverable build outputs; align dirs with .gitignore. No
-    task/review/build/verification-only evidence in Git or required by tests/CI;
-    OS/untracked temp. Source/tests/config/reproducibility fixtures and
-    contractual product/distribution artifacts may remain.
+  - Exclude non-deliverable build outputs; align dirs with .gitignore. Keep
+    task/review/build/verification-only evidence in OS/untracked temp, never
+    Git or test/CI requirements. Source/tests/config/reproducibility fixtures
+    and contractual product/distribution artifacts may remain.

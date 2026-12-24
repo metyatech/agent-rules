@@ -7,12 +7,12 @@ module: rules/global/engineering-standards.md
 normative: true
 rationale: null
 ref: ''
-reviewed: oQSViim9lxrdx0mAgzZSczGdyeV0oKn7xUsBV4Xlml4=
+reviewed: azmF7ZcsZRF4iNdH_SYb2r4DfN3-k_jDy46X7sELVi4=
 text: |
   - Preserve structured diagnostic IDs verbatim incl. unknown nonempty IDs;
-    never genericize unregistered IDs. Escape line-safely/reversibly (actual
+    never genericize unregistered IDs. Reversible line-safe escaping (actual
     newlines vs literal backslashes); validate known/unknown/missing IDs/control
-    chars. Never mandate unconditional exception-message/sensitive-token
-    disclosure. Keep original investigation-relevant local diagnostics without
+    chars. Never require unconditional exception-message/sensitive-token
+    disclosure. Retain original investigation-relevant local diagnostics without
     needless omission/summarization/masking; honor data protection. Auto-rotate/
     clean recurring logs by age/total size.

@@ -7,10 +7,10 @@ module: rules/global/engineering-standards.md
 normative: true
 rationale: null
 ref: ''
-reviewed: cqbQcT1FsuwckLd10BKxXU6XhN5qV5I71OW1mhF4KYE=
+reviewed: 7w-Ybb3Xs_nV15hJoFeDsUfaabog9w8adJKJ94WrEwg=
 text: |
-  - Preserve last-known-good until replacement validates. Reconcile effects on
-    failure; tear down resources, verify cleanup/recoverability; no partial state.
+  - Preserve last-known-good until replacement validates. On failure reconcile
+    effects, tear down resources, verify cleanup/recoverability; no partial state.
     Risky updates/syncs/migrations/self-updates/generated-runtime replacements:
     off-path validation only if direct staged verification insufficient; narrow
     cutover. Recovery: runtime-reliability.

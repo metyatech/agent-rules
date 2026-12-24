@@ -7,9 +7,9 @@ module: rules/global/engineering-standards.md
 normative: true
 rationale: QAU549
 ref: ''
-reviewed: _qoPLRgyLlWpgHY_lSUEIFMaw4DSyw9VUoQvVDRf224=
+reviewed: uM1-ShWuO7cNy1AUDdsExM-x19CXK9AY3075UZW-_oA=
 text: |
-  - Unify equivalent concepts across targets; share logic, isolate differences in
-    inputs/config. For bug fixes, identify and verify affected supported targets
-    sharing the failure mechanism. Manage/distribute interdependent tool files
-    as one reusable bundle, not individually enumerated files.
+  - Unify equivalent cross-target concepts; share logic, isolate differences in
+    inputs/config. Identify and verify affected supported targets sharing bug
+    mechanisms. Manage/distribute interdependent tool files as one reusable
+    bundle, not individually enumerated files.
