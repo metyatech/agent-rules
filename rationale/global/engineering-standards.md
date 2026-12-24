@@ -25,5 +25,3 @@ Existing external-write authorization remains unchanged. The advisory-budget
 exception is justified by the observed missed target and cross-project
 applicability; keep both obligations in existing engineering rules rather
 than introducing a separate module or workflow.
-
-The user explicitly requires preservation of imported originals across all their VRChat projects, independent of source-control tooling. This scoped policy belongs in always-loaded guidance because the existing VRChat UVCS skill does not cover ordinary avatar or world customization.

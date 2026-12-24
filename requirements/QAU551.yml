@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.551
+links: []
+module: rules/domains/vrchat/asset-management.md
+normative: true
+rationale: QAU552
+ref: ''
+reviewed: h2-cV_kEn2WVft5Xm3R6XGXta5Uy_0j_dWHAoIqjRCo=
+text: |
+  # VRChat asset management
+
+  - Preserve original imported VRChat assets.
+    Use prefab variants, overrides, or derived assets for customizations
+    unless direct modification is explicitly authorized.

@@ -42,6 +42,9 @@
     "workspace-agent-hub": {
       "domains": ["workspace", "agent-tooling"]
     },
+    "vrchat": {
+      "domains": ["vrchat"]
+    },
     "unreal": {
       "domains": ["unreal"]
     },

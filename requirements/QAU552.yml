@@ -1,0 +1,16 @@
+active: true
+derived: false
+header: ''
+level: 1.552
+links: []
+module: rationale/domains/vrchat/asset-management.md
+normative: false
+rationale: null
+ref: ''
+reviewed: y8P0f1BjdRFE8UpilzVARCB6Hs8_hk9tqxHF0fS9y04=
+text: |
+  # Imported asset preservation
+
+  User-approved policy for all VRChat projects, independent of version control.
+  Select the VRChat profile rather than loading the policy globally or only
+  during UVCS procedures. Preserve the approved rule text unchanged.
