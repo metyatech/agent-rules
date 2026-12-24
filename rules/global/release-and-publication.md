@@ -2,22 +2,19 @@
 
 ## Packaging hygiene
 
-- Every published artifact MUST include a LICENSE file.
-  For copyright holder, author, and publisher metadata, use the
-  explicitly designated identity or existing project metadata;
-  otherwise use the effective Git `user.name`.
+- Every published artifact MUST include LICENSE. Copyright
+  holder/author/publisher metadata: explicitly designated identity or
+  existing project metadata, else effective Git user.name.
 - Exclude non-deliverable build/test outputs and local config.
   Verify published artifacts against their delivery contract.
-- For versioned releases, document the versioning policy and breaking changes;
-  align the release version with its Git tag.
+- Versioned releases: document versioning policy and breaking changes;
+  align release version with Git tag.
 
 ## Trusted publishing
 
-- For public npm packages published from GitHub Actions, use
-  npm trusted publishing (OIDC) instead of long-lived npm
-  tokens whenever the package's npm registry supports it. The
-  publish workflow MUST run on a Node and npm runtime version
-  that satisfies trusted-publishing requirements.
+- Public npm packages published via GitHub Actions: use npm trusted
+  publishing (OIDC), not long-lived npm tokens, whenever the registry
+  supports it. Publish workflow MUST use compatible Node/npm versions.
 
 ## GitHub repository metadata
 
@@ -28,15 +25,12 @@
 
 ## Verification of published artifacts
 
-- When package publication or update is in scope, complete the required
-  publication steps under the destination delivery contract; verify clean
-  installation, correct resolution and execution of the published package
-  via documented setup.
+- In-scope package publication/update: complete required publication steps
+  per destination delivery contract; verify clean installation, correct
+  resolution and execution via documented setup.
 
 ## New repository bootstrap
 
-- When work is intentionally isolated into a new user-owned
-  repository because that repository is the canonical home for
-  the work, bootstrap it as a real Git repository, create the
-  GitHub remote, and push the initial history before reporting
-  completion. Skip this only when the user explicitly opts out.
+- When intentionally isolating work in a new user-owned canonical
+  repository, initialize Git, create GitHub remote and push initial history
+  before completion unless user explicitly opts out.

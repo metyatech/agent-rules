@@ -7,9 +7,9 @@ module: rules/global/gui-standards.md
 normative: true
 rationale: null
 ref: ''
-reviewed: 1OHLGHwdjhkFPgbF6Y0aDCtLdzRIoyR-ETM-Q3krSy8=
+reviewed: QLb8Rdx2FFpUSYnIt81Tbp3HPLNX-qkTQr6f4BvLI6s=
 text: |
-  - For new/major flows, layout changes or high-consequence paths, walk through
-    the visible UI, review whole-screen screenshots at relevant viewport sizes
-    (including reduced width where applicable), and check keyboard/focus.
-    For isolated changes verify affected controls, flow or layout only.
+  - New/major flows, layout changes or high-consequence paths: walk visible
+    UI, review whole-screen screenshots at relevant viewport sizes (incl.
+    reduced width where applicable), check keyboard/focus. Isolated changes:
+    verify affected controls/flow/layout only.

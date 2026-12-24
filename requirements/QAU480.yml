@@ -7,10 +7,8 @@ module: rules/global/release-and-publication.md
 normative: true
 rationale: null
 ref: ''
-reviewed: VkbFFb3r_wIqq9MKiqV3MVLosmoVfW64F_mmdZGr1dU=
+reviewed: XlzYFtRnJOmsHHGHRyGcf71uwiRRLWUQ6v4rws-Oz54=
 text: |
-  - When work is intentionally isolated into a new user-owned
-    repository because that repository is the canonical home for
-    the work, bootstrap it as a real Git repository, create the
-    GitHub remote, and push the initial history before reporting
-    completion. Skip this only when the user explicitly opts out.
+  - When intentionally isolating work in a new user-owned canonical
+    repository, initialize Git, create GitHub remote and push initial history
+    before completion unless user explicitly opts out.

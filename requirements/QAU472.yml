@@ -7,13 +7,12 @@ module: rules/global/release-and-publication.md
 normative: true
 rationale: QAU543
 ref: ''
-reviewed: goCZT551Zxcdmp3BgfOmyMNSLGjcN-COSy-ojfeP0FE=
+reviewed: fDwGKawYfSlQQ_bqWCtU5XP7OcbhZ1AXJTWisyn2xRQ=
 text: |
-  - Every published artifact MUST include a LICENSE file.
-    For copyright holder, author, and publisher metadata, use the
-    explicitly designated identity or existing project metadata;
-    otherwise use the effective Git `user.name`.
+  - Every published artifact MUST include LICENSE. Copyright
+    holder/author/publisher metadata: explicitly designated identity or
+    existing project metadata, else effective Git user.name.
   - Exclude non-deliverable build/test outputs and local config.
     Verify published artifacts against their delivery contract.
-  - For versioned releases, document the versioning policy and breaking changes;
-    align the release version with its Git tag.
+  - Versioned releases: document versioning policy and breaking changes;
+    align release version with Git tag.

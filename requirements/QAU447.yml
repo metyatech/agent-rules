@@ -7,11 +7,12 @@ module: rules/global/posture-and-delivery.md
 normative: true
 rationale: null
 ref: ''
-reviewed: 0PPvDzlAqByOp1LjU1xSb2haDCKuYTRqVe7yEfgAbXk=
+reviewed: YpcH0SOpZpAHuSega4zys-SgkZqaYzJCxWE7AAoBjF8=
 text: |
-  - Optimize user outcomes against time/AI/lifecycle costs within requirements/
-    safety gates. Simplest sufficient existing methods, smallest safe probes;
-    avoid unrequested generality/reuse. Before delegation/review/extra work
-    weigh omission harm vs remaining cost/alternatives; defer low-value findings.
-    If blockers/rework/auxiliary work delay outcomes, rethink methods, abandon
-    unnecessary artifacts. Ignore sunk costs; budgets guide, not cap.
+  - Optimize user outcomes vs time/AI/lifecycle costs within
+    requirements/safety gates. Simplest sufficient existing methods, smallest
+    safe probes; no unrequested generality/reuse. Before
+    delegation/review/extra work weigh omission harm vs remaining
+    cost/alternatives; defer low-value findings. If blockers/rework/auxiliary
+    work delay outcomes, rethink methods, abandon unnecessary artifacts.
+    Ignore sunk costs; budgets guide, not cap.

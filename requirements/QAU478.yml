@@ -7,9 +7,8 @@ module: rules/global/release-and-publication.md
 normative: true
 rationale: QAU544
 ref: ''
-reviewed: zZcNt6p8MJiIgB1_NhrjCsjSS-NKA7quItK96FVmodM=
+reviewed: Z2FV0aO8hiLb-4ScQql8cjWSB0lmd8eXjGbMgStZ3YA=
 text: |
-  - When package publication or update is in scope, complete the required
-    publication steps under the destination delivery contract; verify clean
-    installation, correct resolution and execution of the published package
-    via documented setup.
+  - In-scope package publication/update: complete required publication steps
+    per destination delivery contract; verify clean installation, correct
+    resolution and execution via documented setup.

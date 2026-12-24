@@ -7,9 +7,9 @@ module: rules/global/writing-and-documentation.md
 normative: true
 rationale: QAU548
 ref: ''
-reviewed: lrPz55nu1wMpb6j9Oo9e_Fz9MMljL_L8UTc1elI1i4o=
+reviewed: miDDDznC_UDJdj_m9ubNRYhK9xoHcI1rOg5a5tV2Hj8=
 text: |
-  - Record durable knowledge materially useful for future development, operation
-    or maintenance and not readily apparent from existing code or docs in
-    appropriate repo docs; omit secrets, logs and task-only evidence. Local
+  - Record durable knowledge materially useful for future
+    development/operation/maintenance and not readily apparent from code/docs
+    in appropriate repo docs; omit secrets, logs, task-only evidence. Local
     Markdown links document-relative.

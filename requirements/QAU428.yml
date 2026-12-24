@@ -7,8 +7,8 @@ module: rules/global/gui-standards.md
 normative: true
 rationale: null
 ref: ''
-reviewed: Jeb5pg_WXxDbCvhdOj83y1W336qHzzSsLKjI9_VeSgI=
+reviewed: IfP7eawssZFHeOD7ZDqqsZvYSyPfeG5_L6AmpM8tWk8=
 text: |
-  - Justify deviations from established control conventions by UX benefit
-    versus surprise cost. Justify primary-flow horizontal scrolling; place
-    primary confirmation near the artifact it commits.
+  - Justify control-convention deviations by UX benefit vs surprise cost;
+    justify primary-flow horizontal scrolling. Place primary confirmation
+    near committed artifact.

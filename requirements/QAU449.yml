@@ -7,10 +7,9 @@ module: rules/global/posture-and-delivery.md
 normative: true
 rationale: null
 ref: ''
-reviewed: YoId2rA1VG_suyLtFKRMInr17Z20LQ5QWpgjavGCr8A=
+reviewed: E4hj1V5FMDFjkAzf2K0_PQlEq4gaxKKjHoHxejZVA6s=
 text: |
   - Unless requested, no backward-compatibility shims, legacy aliases or
     temporary fallbacks; remove discovered legacy paths at source in same
     change set. Assess ongoing need/maintenance cost before proposing
-    compatibility;
-    use one-time migration/recovery when sufficient.
+    compatibility; use one-time migration/recovery when sufficient.

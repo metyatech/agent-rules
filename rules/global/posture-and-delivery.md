@@ -7,19 +7,19 @@
   resolved by reasonable permitted means.
 - Default solo development absent shared/public-facing/production requirements;
   public GitHub visibility alone establishes none.
-- Optimize user outcomes against time/AI/lifecycle costs within requirements/
-  safety gates. Simplest sufficient existing methods, smallest safe probes;
-  avoid unrequested generality/reuse. Before delegation/review/extra work
-  weigh omission harm vs remaining cost/alternatives; defer low-value findings.
-  If blockers/rework/auxiliary work delay outcomes, rethink methods, abandon
-  unnecessary artifacts. Ignore sunk costs; budgets guide, not cap.
+- Optimize user outcomes vs time/AI/lifecycle costs within
+  requirements/safety gates. Simplest sufficient existing methods, smallest
+  safe probes; no unrequested generality/reuse. Before
+  delegation/review/extra work weigh omission harm vs remaining
+  cost/alternatives; defer low-value findings. If blockers/rework/auxiliary
+  work delay outcomes, rethink methods, abandon unnecessary artifacts.
+  Ignore sunk costs; budgets guide, not cap.
 - Before acting identify exact user-visible effect and producing
   surface; never substitute proxies for authoritative state change.
 - Unless requested, no backward-compatibility shims, legacy aliases or
   temporary fallbacks; remove discovered legacy paths at source in same
   change set. Assess ongoing need/maintenance cost before proposing
-  compatibility;
-  use one-time migration/recovery when sufficient.
+  compatibility; use one-time migration/recovery when sufficient.
 - Don't turn agent-operating/workflow/environment context into artifact
   features, scope or UI requirements unless asked.
 - Continue with updates compatible with the goal/criteria unless the changed
@@ -47,7 +47,6 @@
 - Failing PRs with known in-scope automated fixes: apply, reverify, commit,
   push. Valid in-scope PR feedback pre-approved; loop until no actionable
   in-scope feedback or an irreducible blocker. See pr-review-workflow.
-- Before execution, determine the concrete targets, actions,
-  deliverables, and completion criteria. Resolve actionable
-  uncertainties through investigation and judgment. Reassess
-  the plan when material premises change.
+- Before execution determine concrete targets, actions, deliverables,
+  completion criteria. Resolve actionable uncertainties by
+  investigation/judgment; reassess plan on material premise changes.

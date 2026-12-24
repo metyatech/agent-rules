@@ -4,8 +4,8 @@
   when this turn changed files. Explain new tools/features/artifacts' purpose,
   use, key capabilities.
 - Brief user-outcome progress; prefer long uninterrupted execution blocks.
-  Internals/command transcripts only on request. Report unresolved technical/
-  environment issues at task end.
+  Internals/command transcripts only on request. Report unresolved
+  technical/environment issues at task end.
 - Register/save/publish/apply user-approved text unchanged. Never independently
   add/delete/rephrase/summarize/translate/change notation; only text-preserving
   format conversions. For necessary textual changes propose and obtain renewed
@@ -22,7 +22,7 @@
   unknown commands point to authoritative help.
 - Documentation examples: repo-relative paths/placeholders; no user-specific
   paths, fixed workspaces, drive letters or personal data.
-- Record durable knowledge materially useful for future development, operation
-  or maintenance and not readily apparent from existing code or docs in
-  appropriate repo docs; omit secrets, logs and task-only evidence. Local
+- Record durable knowledge materially useful for future
+  development/operation/maintenance and not readily apparent from code/docs
+  in appropriate repo docs; omit secrets, logs, task-only evidence. Local
   Markdown links document-relative.
