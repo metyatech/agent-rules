@@ -7,7 +7,7 @@ module: rules/domains/course-docs/authoring.md
 normative: true
 rationale: null
 ref: ''
-reviewed: 1tBGK7mz0MWFFAfZNWUSBB41dMxJAzPqHP8M8csz3Tc=
+reviewed: wGHo80nDKvvNqH0sBY3qSmNQN5DeTk1Ieb-Khq5SleY=
 text: |
   - Course documentation content MUST be written for beginner learners in clear
     Japanese unless the task explicitly requests another language.
@@ -16,7 +16,3 @@ text: |
     support.
   - For all learner-facing content authoring, revision, and review, load and
     follow `tutorial-authoring` and its Course Docs platform reference.
-    `<Instruction>` and `<ProblemSolving>` are Learning System stage markers,
-    not general-purpose containers.
-  - Section `goal` is optional learner-facing orientation at every depth,
-    including Event-bearing Sections; its presence is not Evidence.
