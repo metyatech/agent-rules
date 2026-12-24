@@ -7,14 +7,7 @@ module: rules/global/sub-agent-delegation.md
 normative: true
 rationale: QAU534
 ref: ''
-reviewed: 480Lg-RpWl_LZdTIIAzUEU6fU3ki1clDjHQtY1A5CJ4=
+reviewed: j14mfHgWjCjN3AglRJKtaSlj8yiltZ1VDqnMAuc_aoA=
 text: |
-  - Use platform-native delegation; never install external dispatchers. If
-    unavailable, proceed without it where possible or report.
-  - Handle routine work directly; delegate bounded work when capability,
-    independence or elapsed-time gains justify dispatch overhead. As integrator on
-    ordinary development requests, default to spawning an available
-    dev_implementer before the first product edit of a specified nontrivial
-    change. At research-to-implementation, compare total costs; implement directly
-    within write scope if cheaper while preserving required quality or if higher
-    capability is needed.
+  - Use platform-native delegation; never install external dispatchers. If unavailable, proceed without it where possible or report.
+  - Handle routine work directly; delegate bounded work when capability, independence or elapsed-time gains justify dispatch overhead. As integrator on ordinary development requests, default to spawning an available dev_implementer before the first product edit of a specified nontrivial change. At research-to-implementation, compare total costs; implement directly within write scope if cheaper while preserving required quality or if higher capability is needed.

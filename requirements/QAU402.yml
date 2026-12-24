@@ -7,11 +7,6 @@ module: rules/global/command-execution.md
 normative: true
 rationale: null
 ref: ''
-reviewed: eR_viII967fNYep3heYSTXO2PwcUvAaqNAeyMXt147M=
+reviewed: -iH14zlRGaihBnusYQw1Wr503dlDXFLT7e3su3XHNcQ=
 text: |
-  - Expired external auth: try bounded safe recovery via existing
-    sessions/provider-standard flows before requesting only necessary user input;
-    confirm recovery before resuming. A 403 alone does not prove expiry. For
-    blocked Google/Apple/Microsoft/GitHub login, hand off only the IdP step to a
-    real browser; resume after redirect. Never bypass authorization,
-    anti-automation or embedded-browser restrictions.
+  - Expired external auth: try bounded safe recovery via existing sessions/provider-standard flows before requesting only necessary user input; confirm recovery before resuming. A 403 alone does not prove expiry. For blocked Google/Apple/Microsoft/GitHub login, hand off only the IdP step to a real browser; resume after redirect. Never bypass authorization, anti-automation or embedded-browser restrictions.

@@ -7,9 +7,6 @@ module: rules/global/identity-and-scope.md
 normative: true
 rationale: QAU542
 ref: ''
-reviewed: KHhENEGrd_jPhHaeq3zCNV-xEGYwNgIMqfqEqj5g0L4=
+reviewed: tvCNiT9VbPET-ecVxQjORaMCJiDxDjyGF-oPQao-khg=
 text: |
-  - User means human operator `metyatech`. A user-controlled GitHub repository is
-    owned by the user/a user-controlled organization, or one where the user has
-    verified administrative authority (verify with gh repo view --json
-    owner,viewerPermission). write access alone is insufficient.
+  - User means human operator `metyatech`. A user-controlled GitHub repository is owned by the user/a user-controlled organization, or one where the user has verified administrative authority (verify with gh repo view --json owner,viewerPermission). write access alone is insufficient.

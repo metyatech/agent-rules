@@ -7,12 +7,6 @@ module: rules/global/command-execution.md
 normative: true
 rationale: null
 ref: ''
-reviewed: YG1nB1AP_l8F_bErrtZD7fyAs6xGcFCBsJkHM2jWt54=
+reviewed: pd_8JxbfJDuahlAHx0NEbkRFseD40ay_hqZUrfmzvak=
 text: |
-  - Check admin need; no elevation for optional low-risk tests/probes. In-scope
-    admin-required operations MAY use scoped sudo without per-command approval;
-    Windows uses narrowest admin. Keep targets narrow; no authority for
-    destructive, hard-to-reverse or prohibited work or broad security changes. If
-    elevation fails/is unavailable or needs interaction, retry only after
-    materially changing prerequisites; otherwise use safe alternatives or report
-    user-approved optional checks NOT RUN with reason/scope, or blocker.
+  - Check admin need; no elevation for optional low-risk tests/probes. In-scope admin-required operations MAY use scoped sudo without per-command approval; Windows uses narrowest admin. Keep targets narrow; no authority for destructive, hard-to-reverse or prohibited work or broad security changes. If elevation fails/is unavailable or needs interaction, retry only after materially changing prerequisites; otherwise use safe alternatives or report user-approved optional checks NOT RUN with reason/scope, or blocker.

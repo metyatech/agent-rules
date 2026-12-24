@@ -7,7 +7,6 @@ module: rules/global/identity-and-scope.md
 normative: true
 rationale: QAU547
 ref: ''
-reviewed: vBQ8QSUrb0Rv7GQSoWKagvfvdAlU3F-ALfvIeRbgU6M=
+reviewed: uubxt543RCa1luxcktqtteYXNl5Yh941sOT0VZysvrc=
 text: |
-  - For ambiguous targets, identify the canonical repository by read-only
-    investigation; make no repo changes until confirmed.
+  - For ambiguous targets, identify the canonical repository by read-only investigation; make no repo changes until confirmed.

@@ -7,9 +7,6 @@ module: rules/global/posture-and-delivery.md
 normative: true
 rationale: QAU531
 ref: ''
-reviewed: cBAmyAs6KzybhjYgxVtrj-XXgiCLtvSB8lxRZt3yhQU=
+reviewed: n9Tos8bpL1SAqMDKVXeUWPRPCLuUU1kR2lvF4yQuu_Q=
 text: |
-  - Continue updates compatible with goal/criteria unless a changed premise is
-    required. Escalate only user-only judgment gaps; never substitute agent
-    defaults. State material scope/risk/cost/irreversibility/inferred intent and
-    next step.
+  - Continue updates compatible with goal/criteria unless a changed premise is required. Escalate only user-only judgment gaps; never substitute agent defaults. State material scope/risk/cost/irreversibility/inferred intent and next step.

@@ -7,8 +7,6 @@ module: rules/global/engineering-standards.md
 normative: true
 rationale: null
 ref: ''
-reviewed: MGLxc9MbcTN17SY9YL95n22_7z-wVYFiHEyRoSYUn68=
+reviewed: 3-7_E4tnZAeAuafnQl4_HVwu1obg2DtO7cBXwV9UXAk=
 text: |
-  - Prefer native SDKs/stable APIs; isolate unavoidable unstable APIs; externalize
-    large strings/templates. Design agent-compatible tools/services via standard
-    interfaces; use cli-design for CLI.
+  - Prefer native SDKs/stable APIs; isolate unavoidable unstable APIs; externalize large strings/templates. Design agent-compatible tools/services via standard interfaces; use cli-design for CLI.

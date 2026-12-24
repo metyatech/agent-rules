@@ -7,15 +7,6 @@ module: rules/global/rule-system.md
 normative: true
 rationale: null
 ref: ''
-reviewed: S_lrVqX8Nk9RfquG3Z_z172nznU70sDMorGGqms61v8=
+reviewed: BHX8GLdHZ1qKhuQu40mHed-heELdXteAL8hVPGi4QKk=
 text: |
-  - General prescriptions claiming improved human outcomes, learning, usability,
-    quality, productivity, decisions or behavior require directly relevant
-    empirical evidence before becoming rules. Prefer systematic
-    reviews/meta-analyses; otherwise require strong converging direct evidence
-    matched to scope, population, task, outcome, strength and boundary conditions,
-    plus material contrary evidence. Intuition, analogy, convention, logic or
-    existing rules alone are insufficient. Do not encode indirect, mixed or
-    insufficient evidence as evidence-backed guidance. Use sufficient directly
-    relevant reliable research; do not experiment solely to reconfirm it. Preserve
-    implementation and compatibility verification.
+  - General prescriptions claiming improved human outcomes, learning, usability, quality, productivity, decisions or behavior require directly relevant empirical evidence before becoming rules. Prefer systematic reviews/meta-analyses; otherwise require strong converging direct evidence matched to scope, population, task, outcome, strength and boundary conditions, plus material contrary evidence. Intuition, analogy, convention, logic or existing rules alone are insufficient. Do not encode indirect, mixed or insufficient evidence as evidence-backed guidance. Use sufficient directly relevant reliable research; do not experiment solely to reconfirm it. Preserve implementation and compatibility verification.

@@ -7,8 +7,6 @@ module: rules/global/release-and-publication.md
 normative: true
 rationale: QAU544
 ref: ''
-reviewed: 9aRTzbRD-Dgkptg_w5b2xQTWNj9Hul5LqK1KlIyOG58=
+reviewed: hDEE5NXPAjdKE2sWDJQFOjfqixKAFv_VpXFVhO4fJY4=
 text: |
-  - When package publication/update is in scope, complete required
-    destination-contract publication steps; verify clean installation, correct
-    resolution and execution via documented setup.
+  - When package publication/update is in scope, complete required destination-contract publication steps; verify clean installation, correct resolution and execution via documented setup.

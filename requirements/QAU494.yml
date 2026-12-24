@@ -7,8 +7,6 @@ module: rules/global/rule-system.md
 normative: true
 rationale: null
 ref: ''
-reviewed: HDrGFR_LdgZBNe4UJicnU8UPvJPQQ8iukDhrdsfyFFE=
+reviewed: d9wEojCEhAmEzN-_jZ3fHMGdH9s98MA4BGYJVzWZjdk=
 text: |
-  - User-specific policy needs no empirical support. Objective platform/API/tool
-    contracts, deterministic invariants, law, safety and repo requirements may
-    rely on authoritative sources.
+  - User-specific policy needs no empirical support. Objective platform/API/tool contracts, deterministic invariants, law, safety and repo requirements may rely on authoritative sources.

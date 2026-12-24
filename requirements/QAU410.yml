@@ -7,11 +7,6 @@ module: rules/global/command-execution.md
 normative: true
 rationale: null
 ref: ''
-reviewed: I0MbG5F0wH75KxrIz1Gml8OSNdblmPytOtOlzuYDIhw=
+reviewed: hg32bcpVnKyhIG-oxJrJtGDdjNYvwk6ffqtI2enovlg=
 text: |
-  - Windows MXC EPERM/EACCES/WinError 5 on junctions, hard links or atomic
-    replacement, including sandboxed/redirected `%TEMP%`/`%LOCALAPPDATA%`, is a
-    capability limit, not an app defect/OS denial. Follow command-execution skill
-    for junction diagnosis; after approval distinguish OS symlink privilege limits
-    and scope admin. Never use legacy elevated, danger-full-access, disable
-    sandbox or broadly change security/config.
+  - Windows MXC EPERM/EACCES/WinError 5 on junctions, hard links or atomic replacement, including sandboxed/redirected `%TEMP%`/`%LOCALAPPDATA%`, is a capability limit, not an app defect/OS denial. Follow command-execution skill for junction diagnosis; after approval distinguish OS symlink privilege limits and scope admin. Never use legacy elevated, danger-full-access, disable sandbox or broadly change security/config.

@@ -7,7 +7,6 @@ module: rules/global/writing-and-documentation.md
 normative: true
 rationale: null
 ref: ''
-reviewed: lqM87AAxhcbxHD2GDNyA_JXJmXbM5Bu9k_vtjs24Cnw=
+reviewed: GRcjLa7jjMWhmFnv_2Fd8UUYVfXkkP_LoIXPBlBXxT0=
 text: |
-  - Use repo-relative paths/placeholders in examples; no user-specific paths,
-    fixed workspaces, drive letters or personal data.
+  - Use repo-relative paths/placeholders in examples; no user-specific paths, fixed workspaces, drive letters or personal data.

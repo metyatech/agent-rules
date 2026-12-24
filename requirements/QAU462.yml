@@ -7,8 +7,6 @@ module: rules/global/quality-and-verification.md
 normative: true
 rationale: QAU532
 ref: ''
-reviewed: e9XQys3j9yMShiAmpXp2OPr0n1TjeKwzXkwrERE8ADU=
+reviewed: ejpzAX60_y5Bise89YYUS9gw7lGcPr7NOf6SLqmv7RA=
 text: |
-  - Test behavior, schemas, limits, tool contracts and generated-artifact
-    consistency, not incidental rule/doc prose or paraphrases. Test exact literals
-    only where exact equality is required.
+  - Test behavior, schemas, limits, tool contracts and generated-artifact consistency, not incidental rule/doc prose or paraphrases. Test exact literals only where exact equality is required.

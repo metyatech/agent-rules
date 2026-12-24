@@ -7,9 +7,6 @@ module: rules/global/identity-and-scope.md
 normative: true
 rationale: null
 ref: ''
-reviewed: nhCscWO4FSNabfrLe_x6tkp-ntr4bE1xppodXqSyL4g=
+reviewed: eRD_arDavQSubwndBBRvnhdEoEkarhC6l3cjCvwpkrI=
 text: |
-  - `metyatech` controls the GitHub user/org, npm `@metyatech` and
-    `github.com/metyatech/*`. Treat external metyatech references as
-    user-controlled absent contrary direct evidence; resolve with `gh` before
-    acting.
+  - `metyatech` controls the GitHub user/org, npm `@metyatech` and `github.com/metyatech/*`. Treat external metyatech references as user-controlled absent contrary direct evidence; resolve with `gh` before acting.

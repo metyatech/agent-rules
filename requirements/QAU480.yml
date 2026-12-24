@@ -7,8 +7,6 @@ module: rules/global/release-and-publication.md
 normative: true
 rationale: null
 ref: ''
-reviewed: fS70wFcf_qwkt_BBBau1aNDAUQ2V-7CnGiFzP83G3IY=
+reviewed: pil8y843ZMmi0F3bN3HnAs5ohy2reJCUr89ZA9Vgzf4=
 text: |
-  - When intentionally isolating work in a new user-owned canonical repository,
-    bootstrap a real Git repo, create its GitHub remote and push initial history
-    before reporting completion. Skip only on explicit user opt-out.
+  - When intentionally isolating work in a new user-owned canonical repository, bootstrap a real Git repo, create its GitHub remote and push initial history before reporting completion. Skip only on explicit user opt-out.

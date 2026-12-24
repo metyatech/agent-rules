@@ -7,8 +7,6 @@ module: rules/global/rule-system.md
 normative: true
 rationale: null
 ref: ''
-reviewed: 9Tuz74wJ4RAgFM8GR52aCxWMq9ZcO9M6OmWC8elNX7g=
+reviewed: 05M1oExSdGbQUU4BQ2KGjfymXd475lYQ8t9cn3zET0A=
 text: |
-  - Mechanize concrete machine contracts/critical invariants only when detection
-    benefit exceeds implementation/maintenance cost. Reuse checks; do not
-    duplicate gates or build infrastructure to verify infrastructure.
+  - Mechanize concrete machine contracts/critical invariants only when detection benefit exceeds implementation/maintenance cost. Reuse checks; do not duplicate gates or build infrastructure to verify infrastructure.

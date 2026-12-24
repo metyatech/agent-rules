@@ -44,10 +44,16 @@ if (-not $ComposeCompatibilityOnly) {
     npx --yes markdownlint-cli@0.49.1 `
         'rules/**/*.md' `
         README.md `
-        --ignore node_modules
+        --ignore 'rules/global/**/*.md' node_modules
 
     if ($LASTEXITCODE -ne 0) {
         Write-Host "Markdown lint failed with exit code $LASTEXITCODE."
+        exit $LASTEXITCODE
+    }
+    # Global generated rules use compact prose to reduce agent context tokens.
+    npx --yes markdownlint-cli@0.49.1 'rules/global/**/*.md' --disable MD013
+    if ($LASTEXITCODE -ne 0) {
+        Write-Host "Global Markdown lint failed with exit code $LASTEXITCODE."
         exit $LASTEXITCODE
     }
 }

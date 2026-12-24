@@ -7,9 +7,6 @@ module: rules/global/writing-and-documentation.md
 normative: true
 rationale: null
 ref: ''
-reviewed: 4UBVE0PFgWKUIN39jQAehv70pRKuHLWsHKmyWZID14k=
+reviewed: c3nFz9f6CrXbDFtBTokgoENpire2QoMERVibn33d4Pk=
 text: |
-  - Register/save/publish/apply user-approved text unchanged: never independently
-    add, delete, rephrase, summarize, translate or change notation. Only
-    text-preserving format conversion is allowed. For necessary textual changes,
-    propose and obtain renewed approval; verify application against approved text.
+  - Register/save/publish/apply user-approved text unchanged: never independently add, delete, rephrase, summarize, translate or change notation. Only text-preserving format conversion is allowed. For necessary textual changes, propose and obtain renewed approval; verify application against approved text.

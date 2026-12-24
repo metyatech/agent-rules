@@ -7,9 +7,6 @@ module: rules/global/rule-system.md
 normative: true
 rationale: null
 ref: ''
-reviewed: eqyT6hwyNU2lkUe7hwMeh5ZEXVVUQ-X9-L20fRDvpjE=
+reviewed: ixevaW0GtclzyrTzPz9KQD1ULYWOlIWgkDMThx75CD4=
 text: |
-  - Put reusable rules in appropriate shared sources and truly private rules in
-    private sources. Procedures: `compose-agentsmd/tools/tool-rules.md`.
-    Any-workspace rules go in `rules/global/`; selective rules in
-    `rules/domains/<domain>/`. Encode principles, not surface examples.
+  - Put reusable rules in appropriate shared sources and truly private rules in private sources. Procedures: `compose-agentsmd/tools/tool-rules.md`. Any-workspace rules go in `rules/global/`; selective rules in `rules/domains/<domain>/`. Encode principles, not surface examples.

@@ -7,14 +7,6 @@ module: rules/global/posture-and-delivery.md
 normative: true
 rationale: QAU540
 ref: ''
-reviewed: TJH7cVG84vQQ7tTWWtffeYAWZZ7sfadyRSfX_cDvGH8=
+reviewed: hfgO3p8qvcnpZCKqLT8YBNe1T798I22gQ1mkP2ABuCU=
 text: |
-  - For execution requests, investigation/planning/progress are intermediate.
-    Deliver to terminal state or irreducible blocker unless user switches;
-    continue without repeat instructions and retain scope despite unrelated
-    blockers/work assigned elsewhere. Advance independent work; complete
-    follow-ons when prerequisites are met; justify shared prerequisites by
-    safety/correctness. Never present partial work as complete or switch merely
-    because other tasks are visible. Release/publish/deploy when necessary to
-    deliver. Commit/push-only or publication-preparation-only requests do not
-    authorize publication.
+  - For execution requests, investigation/planning/progress are intermediate. Deliver to terminal state or irreducible blocker unless user switches; continue without repeat instructions and retain scope despite unrelated blockers/work assigned elsewhere. Advance independent work; complete follow-ons when prerequisites are met; justify shared prerequisites by safety/correctness. Never present partial work as complete or switch merely because other tasks are visible. Release/publish/deploy when necessary to deliver. Commit/push-only or publication-preparation-only requests do not authorize publication.

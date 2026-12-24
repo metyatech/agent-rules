@@ -7,19 +7,6 @@ module: rules/global/command-execution.md
 normative: true
 rationale: QAU530
 ref: ''
-reviewed: I2q1gOjjhbgmIw71UZB0HLJy04HoI7ysPsuT5dwfAp4=
+reviewed: NFEqQtxDlMXSjIbfJxCpCXUGQgKP9TC06qKbs5Z2tRo=
 text: |
-  - Pre-escalate only after the same scoped operation (or required child of the
-    original full suite) failed under materially matching
-    backend/version/OS/environment; never blanket. After failure inspect exact
-    command, cwd, backend/version/OS/environment, error/output, target
-    ownership/state and partial effects; reconcile uncertain execution. If context
-    makes sandbox causation reasonably possible and ordinary application causes do
-    not adequately explain it, MUST request configured native approval for a
-    narrowly scoped diagnostic or original operation, except when unsafe,
-    unreconcilable non-idempotent state, approval unavailable or action
-    prohibited. Read-only/low-risk diagnostics may precede only if they
-    distinguish causes; if sandbox remains plausible, seek approval for the
-    original scoped operation, not an unrelated probe. Opaque errors may qualify;
-    timeout/network/auth/lock/config alone neither prove nor rule out sandbox
-    cause; ordinary application failures do not trigger approval.
+  - Pre-escalate only after the same scoped operation (or required child of the original full suite) failed under materially matching backend/version/OS/environment; never blanket. After failure inspect exact command, cwd, backend/version/OS/environment, error/output, target ownership/state and partial effects; reconcile uncertain execution. If context makes sandbox causation reasonably possible and ordinary application causes do not adequately explain it, MUST request configured native approval for a narrowly scoped diagnostic or original operation, except when unsafe, unreconcilable non-idempotent state, approval unavailable or action prohibited. Read-only/low-risk diagnostics may precede only if they distinguish causes; if sandbox remains plausible, seek approval for the original scoped operation, not an unrelated probe. Opaque errors may qualify; timeout/network/auth/lock/config alone neither prove nor rule out sandbox cause; ordinary application failures do not trigger approval.

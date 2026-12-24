@@ -7,10 +7,6 @@ module: rules/global/writing-and-documentation.md
 normative: true
 rationale: QAU548
 ref: ''
-reviewed: Ipc7qxHtCSX8-q2OQmBOk56dDjlIvIHWgZR3thbl7lw=
+reviewed: B7pr1Sh30Isp8J7RvmjCMPU8kGaxfn1tmgapxz0md2w=
 text: |
-  - Write developer docs/comments, commit messages, PR descriptions and rule
-    modules in English. Avoid irrelevant README boilerplate. Update
-    behavior-affected docs in the same change; omit no-op notes. For docs/code
-    conflicts, check authoritative specs and actual behavior, correct accordingly
-    and report unresolved relevant inconsistencies.
+  - Write developer docs/comments, commit messages, PR descriptions and rule modules in English. Avoid irrelevant README boilerplate. Update behavior-affected docs in the same change; omit no-op notes. For docs/code conflicts, check authoritative specs and actual behavior, correct accordingly and report unresolved relevant inconsistencies.

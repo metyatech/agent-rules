@@ -7,10 +7,6 @@ module: rules/global/command-execution.md
 normative: true
 rationale: null
 ref: ''
-reviewed: RB9lMMmmlrNHxc5EvE5D4ILfZE7hSJQF9ToH8JXt34w=
+reviewed: BjUqLhCkakKpfrEvvK9NoNw8uxfZGMvPfqJeRFqWjCY=
 text: |
-  - Before dependent commands, check dependencies/cache against manifest/lockfile;
-    prepare missing ones in-task, preferring repo installers. On failure identify
-    cause; try permitted compatible dependencies/cache or approved same-execution
-    sandbox host retry. Never change shared dependencies unsafely. Never bypass
-    approval or weaken verification. Stop only if alternatives fail/are forbidden.
+  - Before dependent commands, check dependencies/cache against manifest/lockfile; prepare missing ones in-task, preferring repo installers. On failure identify cause; try permitted compatible dependencies/cache or approved same-execution sandbox host retry. Never change shared dependencies unsafely. Never bypass approval or weaken verification. Stop only if alternatives fail/are forbidden.

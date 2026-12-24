@@ -7,7 +7,6 @@ module: rules/global/sub-agent-delegation.md
 normative: true
 rationale: null
 ref: ''
-reviewed: 8TAVKVTVhVkmyyBMxHswXeJ-oMKJVZLTDOQII2f0J48=
+reviewed: K-QvcNdFKitPHLDW9NwZkRNRHEOwz4V1PeAmeMG9zuA=
 text: |
-  - Pass sufficient verified evidence; impose no unrelated prerequisites and never
-    require delegates to verify their future termination.
+  - Pass sufficient verified evidence; impose no unrelated prerequisites and never require delegates to verify their future termination.

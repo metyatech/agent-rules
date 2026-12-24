@@ -7,9 +7,6 @@ module: rules/global/rule-system.md
 normative: true
 rationale: QAU527
 ref: ''
-reviewed: aws5eJh-CyFxYtVXfSfUY3OYdC77n7mXMbtPjVhK7UY=
+reviewed: Kkt6Ni8yxY7oTwoKaGAw03lCHlHZxXm2qFlDN4CgR5o=
 text: |
-  - Edit canonical sources only, never generated rule/rationale views, AGENTS.md
-    or CLAUDE.md. Consumers use current `agent-ruleset.json` schema, complete
-    ordered sources and required profile; source `agent-profiles.json` selects
-    domains.
+  - Edit canonical sources only, never generated rule/rationale views, AGENTS.md or CLAUDE.md. Consumers use current `agent-ruleset.json` schema, complete ordered sources and required profile; source `agent-profiles.json` selects domains.

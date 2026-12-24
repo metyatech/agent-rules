@@ -7,13 +7,6 @@ module: rules/global/engineering-standards.md
 normative: true
 rationale: QAU549
 ref: ''
-reviewed: OjqfsnGXy6Fo4PGMvPGBKmfQKa8Udp7uBkmuJbZrWVA=
+reviewed: M-kP-mBh6YAUkYjtOhXdJ08sQpNursjA1OW-04E7c-U=
 text: |
-  - Unify equivalent concepts across targets; share logic and isolate input/config
-    differences. Manage/distribute interdependent tool files as one reusable
-    bundle, not individually enumerated files. Preserve last-known-good until
-    replacement validates; reconcile failures, tear down resources, verify
-    cleanup/recovery and leave no partial state. Risky
-    updates/syncs/migrations/self-updates/generated-runtime replacements need
-    off-path validation only when direct staged verification is insufficient, then
-    narrow cutover. See runtime-reliability for recovery.
+  - Unify equivalent concepts across targets; share logic and isolate input/config differences. Manage/distribute interdependent tool files as one reusable bundle, not individually enumerated files. Preserve last-known-good until replacement validates; reconcile failures, tear down resources, verify cleanup/recovery and leave no partial state. Risky updates/syncs/migrations/self-updates/generated-runtime replacements need off-path validation only when direct staged verification is insufficient, then narrow cutover. See runtime-reliability for recovery.

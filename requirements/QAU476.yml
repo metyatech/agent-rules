@@ -7,9 +7,6 @@ module: rules/global/release-and-publication.md
 normative: true
 rationale: null
 ref: ''
-reviewed: aVhZlCP4A8qO4xupDf-tDKSt3Qy9rM8hLpi8Rnwyq0M=
+reviewed: Is-qiUnKHCl2SHaMfVLKrNf2y09cJEut5QKNnO77kBo=
 text: |
-  - Set public-repo Description/Topics when materially useful for identification,
-    discovery or management; set Homepage only to a real useful destination.
-    Topics MUST be relevant, stable, lowercase GitHub topics describing language,
-    platform, domain and artifact type.
+  - Set public-repo Description/Topics when materially useful for identification, discovery or management; set Homepage only to a real useful destination. Topics MUST be relevant, stable, lowercase GitHub topics describing language, platform, domain and artifact type.

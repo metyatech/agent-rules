@@ -7,14 +7,6 @@ module: rules/global/resource-lifecycle.md
 normative: true
 rationale: null
 ref: ''
-reviewed: YKT1C-9DWXXStDrhJC_Ssxds7fjxVbpAQxupnQxdv3w=
+reviewed: XDEvSXvRqSjdQxyFamBJuSANkDutOYdidwK_HQGVr6w=
 text: |
-  - Tests/fixtures/mocks MUST NOT mutate real user data/config,
-    credentials/tokens, browser profiles or auth/session files. Keep home/app-data
-    defaults real until redirected. For stateful paths (missing-file defaults,
-    fallbacks, login/retry callbacks), inject unique test-owned temp roots, use
-    isolated fixtures and resolve/verify target containment BEFORE any write;
-    mocked reads do not prevent production-default callback writes. Prefer
-    injected paths/isolated subprocesses over shared home/config in concurrent
-    tests; isolate before destructive tests. Regress original fallback writes;
-    verify user state unchanged without exposing secrets/sensitive contents.
+  - Tests/fixtures/mocks MUST NOT mutate real user data/config, credentials/tokens, browser profiles or auth/session files. Keep home/app-data defaults real until redirected. For stateful paths (missing-file defaults, fallbacks, login/retry callbacks), inject unique test-owned temp roots, use isolated fixtures and resolve/verify target containment BEFORE any write; mocked reads do not prevent production-default callback writes. Prefer injected paths/isolated subprocesses over shared home/config in concurrent tests; isolate before destructive tests. Regress original fallback writes; verify user state unchanged without exposing secrets/sensitive contents.

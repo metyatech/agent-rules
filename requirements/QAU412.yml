@@ -7,11 +7,6 @@ module: rules/global/engineering-standards.md
 normative: true
 rationale: QAU526
 ref: ''
-reviewed: n-I1jHtf3LZrsScDGj6X_fLHFdq5WJZHUdKkunjEBvQ=
+reviewed: zLZAS_q2Ywq3MnPLc3z43rONMDl2uCSEYQjGMBH-NSc=
 text: |
-  - Prefer established tools/defaults; verify before custom work. Use
-    deterministic exact path/symbol search. For 12+ unresolved source candidates,
-    use jev_rank then jev_pick; specify paths or one glob (brace expansion, never
-    semicolon lists). Each rank request <=20,000 candidate characters (less for
-    CJK); split large inputs. On max_tokens_exceeded, split/shorten, never retry
-    unchanged; on no_matches, check root/pattern.
+  - Prefer established tools/defaults; verify before custom work. Use deterministic exact path/symbol search. For 12+ unresolved source candidates, use jev_rank then jev_pick; specify paths or one glob (brace expansion, never semicolon lists). Each rank request <=20,000 candidate characters (less for CJK); split large inputs. On max_tokens_exceeded, split/shorten, never retry unchanged; on no_matches, check root/pattern.

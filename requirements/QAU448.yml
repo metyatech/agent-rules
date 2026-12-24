@@ -7,7 +7,6 @@ module: rules/global/posture-and-delivery.md
 normative: true
 rationale: null
 ref: ''
-reviewed: V5qqBohfG4KcVBssFx2PwztCAQrcJi8Yo8Rl9fjp5Wc=
+reviewed: dcYxkmdjlIL_4h3nTsMOD_Ir_LiTOR7bov5jWDxrqB8=
 text: |
-  - Before acting, identify exact user-visible effect and producing surface; never
-    substitute proxies for authoritative state change.
+  - Before acting, identify exact user-visible effect and producing surface; never substitute proxies for authoritative state change.

@@ -7,10 +7,6 @@ module: rules/global/quality-and-verification.md
 normative: true
 rationale: null
 ref: ''
-reviewed: c8k_Ii4yFVhCBfTtJJ1zldFOAe2GNNpgdGfgjJEisHE=
+reviewed: cYPGV9yfCBSzyyxLOPyNl7HnlEMv0LBCVAa95aQRsvg=
 text: |
-  - Before changes, set binary acceptance criteria and an independent oracle;
-    state outcomes. Prefer sufficient direct evidence to plans/harnesses. Select
-    checks by affected contracts, required gates, risk, detection value and cost.
-    Use repo-wide suites only when required/narrower checks are insufficient;
-    expand for shared components/dependencies/runtime/broad workflows/uncertainty.
+  - Before changes, set binary acceptance criteria and an independent oracle; state outcomes. Prefer sufficient direct evidence to plans/harnesses. Select checks by affected contracts, required gates, risk, detection value and cost. Use repo-wide suites only when required/narrower checks are insufficient; expand for shared components/dependencies/runtime/broad workflows/uncertainty.

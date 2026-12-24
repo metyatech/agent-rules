@@ -7,15 +7,7 @@ module: rules/global/engineering-standards.md
 normative: true
 rationale: QAU538
 ref: ''
-reviewed: b1kqN4CMxdXC07hmhV_cTQsbJvFqrbEC2UkD4NB4Q3o=
+reviewed: 1VnJRzjHDFakTwdq0BDDxlueDrshOrKBGFGJMMB_tlQ=
 text: |
-  - Design systems/workflows for all affected users/operators; assess end-to-end
-    tasks, effort and prerequisites, not implementation convenience. Avoid manual
-    work/information automation can reliably handle cost-effectively.
-  - Justify feature/restriction changes and retention by concrete need, reachable
-    failures, existing guarantees, cost/benefit and valid-flow harm. Prohibit only
-    plausible/selectable harmful paths not already prevented. Inspect constraints;
-    prefer sufficient removal/generalization over special cases; remove obsolete
-    restrictions/redundant checks. Validate appropriate boundaries; preserve
-    specified behavior, input-shape, authorization and state-transition
-    validation. Explain behavior, purpose and removal impact to users.
+  - Design systems/workflows for all affected users/operators; assess end-to-end tasks, effort and prerequisites, not implementation convenience. Avoid manual work/information automation can reliably handle cost-effectively.
+  - Justify feature/restriction changes and retention by concrete need, reachable failures, existing guarantees, cost/benefit and valid-flow harm. Prohibit only plausible/selectable harmful paths not already prevented. Inspect constraints; prefer sufficient removal/generalization over special cases; remove obsolete restrictions/redundant checks. Validate appropriate boundaries; preserve specified behavior, input-shape, authorization and state-transition validation. Explain behavior, purpose and removal impact to users.

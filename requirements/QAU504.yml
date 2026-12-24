@@ -7,14 +7,6 @@ module: rules/global/runtime-reliability.md
 normative: true
 rationale: null
 ref: ''
-reviewed: 0D_AgofJ7en68ygiqx6FWdejX6jBXUAfDho9w4NOUoE=
+reviewed: uy1skQvSdfZAn5O61niBekEjiBneb_hlsIV2KblVT3Y=
 text: |
-  - After runtime dependency updates, rebuild dependents as needed; verify
-    intended revisions load/run in each claimed environment with focused checks,
-    not just manifest/lockfile/package-manager/Git sync. For deployed behavior
-    changes, assert observable outcomes of affected/material adjacent workflows
-    through normal user-facing entrypoints (post-deploy), not just version/health
-    or installed-suite checks. Run required live checks before completion when
-    safe, not defer to future use. Bug fixes also exercise the incident path.
-    Process/resource shutdown/release fixes independently verify actual
-    termination/release, not merely recorded status.
+  - After runtime dependency updates, rebuild dependents as needed; verify intended revisions load/run in each claimed environment with focused checks, not just manifest/lockfile/package-manager/Git sync. For deployed behavior changes, assert observable outcomes of affected/material adjacent workflows through normal user-facing entrypoints (post-deploy), not just version/health or installed-suite checks. Run required live checks before completion when safe, not defer to future use. Bug fixes also exercise the incident path. Process/resource shutdown/release fixes independently verify actual termination/release, not merely recorded status.

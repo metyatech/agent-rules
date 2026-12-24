@@ -125,7 +125,8 @@ dependency installed in the active environment, it checks the all-module
 Doorstop projection and checksum manifest, strict Doorstop validity, isolated
 Python projection tests, Node regression tests, profile data, the canonical
 ruleset, the effective global token budget and read-only measurement, Markdown
-lint (`markdownlint-cli@0.49.1`), and generated instruction freshness
+lint (`markdownlint-cli@0.49.1`; MD013 disabled only for generated global
+rules to avoid token-costly wrapping), and generated instruction freshness
 (`compose-agentsmd check`).
 
 CI runs the full verifier in the required pinned `compose-agentsmd` job. The

@@ -7,8 +7,6 @@ module: rules/global/engineering-standards.md
 normative: true
 rationale: null
 ref: ''
-reviewed: AQ5W62AUJRHwXs_9RVodTBpHC_-jVaRFd0WrSwMocg0=
+reviewed: KnHL1ik084b4i1R69R2SDsXC2KIbOeyMUXOqpeFFCSM=
 text: |
-  - Use relative paths/config, not machine-specific environments. Lifecycle hooks
-    work on clean machines; regenerate lockfiles after manifest changes.
-    Agent-owned temp files use OS temp unless explicitly approved.
+  - Use relative paths/config, not machine-specific environments. Lifecycle hooks work on clean machines; regenerate lockfiles after manifest changes. Agent-owned temp files use OS temp unless explicitly approved.

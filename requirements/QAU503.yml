@@ -7,8 +7,6 @@ module: rules/global/runtime-reliability.md
 normative: true
 rationale: null
 ref: ''
-reviewed: FzZjwgcoJMl1VqAnMNW8sg0jP2ALRNU3uupEVq0_ChM=
+reviewed: 5nxQgqtWbj8oikKDrp77eEFxFRIlQZddyBigZ2_mPOM=
 text: |
-  - Verify live-update compatibility with surviving processes, in-memory/persisted
-    state, locks, queues, sessions and mixed versions as applicable; cold-start
-    alone is insufficient.
+  - Verify live-update compatibility with surviving processes, in-memory/persisted state, locks, queues, sessions and mixed versions as applicable; cold-start alone is insufficient.

@@ -7,9 +7,6 @@ module: rules/global/writing-and-documentation.md
 normative: true
 rationale: null
 ref: ''
-reviewed: UCsQH5rNTAWBu-kFuiBJV1Uhi1tRlrRcIWZSIkZTOPE=
+reviewed: 04_4bfEzZgjvxDTVWMGLF7HKM6I506jo29jSPI0xo-Q=
 text: |
-  - CLI help/docs cover supported public parameters and runnable end-to-end
-    examples without duplicate option lists. `--help`/`-h` support first use
-    without external docs; include applicable workflows/shared flags/subcommand
-    syntax. Point invalid usage/unknown commands to authoritative help.
+  - CLI help/docs cover supported public parameters and runnable end-to-end examples without duplicate option lists. `--help`/`-h` support first use without external docs; include applicable workflows/shared flags/subcommand syntax. Point invalid usage/unknown commands to authoritative help.

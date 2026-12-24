@@ -7,7 +7,6 @@ module: rules/global/identity-and-scope.md
 normative: true
 rationale: null
 ref: ''
-reviewed: CEeEs6Bdyh4yA-IhB_kbCO8cSIpOm7lFLHOatEDZTpA=
+reviewed: nI8M3nCCMqYtvOOFYGnq-texrTRPHWPk4BXECSNxqOQ=
 text: |
-  - Third-party writes MUST have prior explicit per-repo requests, even with push
-    access.
+  - Third-party writes MUST have prior explicit per-repo requests, even with push access.

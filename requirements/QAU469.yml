@@ -7,9 +7,6 @@ module: rules/global/quality-and-verification.md
 normative: true
 rationale: null
 ref: ''
-reviewed: ZVDUQnL2RnztOp7ZMAQmcOXQ6nwh_pMI46l6vN__vnI=
+reviewed: UPhmwBIX2Ldhob_p9e1CBfGQ4UMlNMYnV685vWU-qfY=
 text: |
-  - Strengthen earliest deterministic gates when recurrence risk warrants; report
-    scope/residual risk. For parser/converter/scorer/generator fixes, assess
-    affected persisted outputs, compare source/generated artifacts as warranted,
-    identify unverified portions and decide repair/regeneration.
+  - Strengthen earliest deterministic gates when recurrence risk warrants; report scope/residual risk. For parser/converter/scorer/generator fixes, assess affected persisted outputs, compare source/generated artifacts as warranted, identify unverified portions and decide repair/regeneration.

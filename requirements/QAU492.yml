@@ -7,8 +7,6 @@ module: rules/global/rule-system.md
 normative: true
 rationale: null
 ref: ''
-reviewed: WtbMOPZjEWY4Gb34JfhavRa6UkuZJLf0J59zYAdx6rQ=
+reviewed: Br00lsZqfr5SytlJEjNSQr6L44qlmwBhgkjFqcttqA0=
 text: |
-  - Persistent user instructions belong in appropriate modules unless task-scoped.
-    In delegated mode, change rules only with explicit delegation; otherwise
-    report the gap to the delegator. Rules are cross-session source of truth.
+  - Persistent user instructions belong in appropriate modules unless task-scoped. In delegated mode, change rules only with explicit delegation; otherwise report the gap to the delegator. Rules are cross-session source of truth.

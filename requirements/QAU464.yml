@@ -7,15 +7,6 @@ module: rules/global/quality-and-verification.md
 normative: true
 rationale: null
 ref: ''
-reviewed: rQFpBl5_pj8lROCBhByUDvlQC6fJ4NHUH7IMncA6Z9s=
+reviewed: pGYUAe0OiSPz5oaaskWOq5M7JrSCrTNOSvuOx8g81uQ=
 text: |
-  - Before fixes, minimally reproduce failure or closest equivalent and localize
-    from evidence. For external integrations, isolate each boundary to determine
-    whether code changes are needed. Before relying on/delegating uncertain
-    external-tool commands/options/outputs/transitions/side effects/capabilities,
-    verify via authoritative docs or smallest safe observation. For
-    environment-dependent defects, use read-only affected-runtime observations and
-    sanitized observed differences in test-owned fixtures, not assumptions.
-    Reproduce prior state (SHA/pre-bump seed) before attributing
-    dependency/environment regressions. Validate inputs/config; fail fast, never
-    swallow errors.
+  - Before fixes, minimally reproduce failure or closest equivalent and localize from evidence. For external integrations, isolate each boundary to determine whether code changes are needed. Before relying on/delegating uncertain external-tool commands/options/outputs/transitions/side effects/capabilities, verify via authoritative docs or smallest safe observation. For environment-dependent defects, use read-only affected-runtime observations and sanitized observed differences in test-owned fixtures, not assumptions. Reproduce prior state (SHA/pre-bump seed) before attributing dependency/environment regressions. Validate inputs/config; fail fast, never swallow errors.

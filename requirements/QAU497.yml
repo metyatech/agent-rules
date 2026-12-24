@@ -7,8 +7,6 @@ module: rules/global/runtime-reliability.md
 normative: true
 rationale: null
 ref: ''
-reviewed: xGOQofA6L1wgHwMMK9l6siNnymUvHtZ51UyPCdhq_1I=
+reviewed: 8k2zwbHzQEovR78o-04Sge2VnQf8oeLLecMMBQpbf00=
 text: |
-  - Never block async APIs or use sync I/O where responsiveness is expected; never
-    rely on timing luck, partial staging, nondeterministic ordering or loosely
-    bounded waits when deterministic design is available.
+  - Never block async APIs or use sync I/O where responsiveness is expected; never rely on timing luck, partial staging, nondeterministic ordering or loosely bounded waits when deterministic design is available.

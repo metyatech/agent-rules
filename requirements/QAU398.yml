@@ -7,13 +7,7 @@ module: rules/global/command-execution.md
 normative: true
 rationale: QAU546
 ref: ''
-reviewed: Rb38HBDFqf9lVb5JdlTtgyYtUnx_NpZBIytqysrZCcs=
+reviewed: 4FzrYuMTk4ir1NMUitT6a3bya0239Xzg4PhoXA3PYDI=
 text: |
-  - Prefer repo scripts; run required checks directly unless wrapping/redirection
-    is necessary/requested. Preserve behavior/failure propagation: nonzero exits
-    fail unless documented and checked in code; unknown exits always fail.
-  - Async: distinguish acceptance/startup/completion; wait sufficiently, then
-    retrieve results until verified/blocked. Requested background handoff requires
-    handoff verification only. Avoid CLI GUI launches unless requested/authorized;
-    use noninteractive alternatives and verify uncertain launch behavior before
-    execution.
+  - Prefer repo scripts; run required checks directly unless wrapping/redirection is necessary/requested. Preserve behavior/failure propagation: nonzero exits fail unless documented and checked in code; unknown exits always fail.
+  - Async: distinguish acceptance/startup/completion; wait sufficiently, then retrieve results until verified/blocked. Requested background handoff requires handoff verification only. Avoid CLI GUI launches unless requested/authorized; use noninteractive alternatives and verify uncertain launch behavior before execution.

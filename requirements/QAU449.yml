@@ -7,9 +7,6 @@ module: rules/global/posture-and-delivery.md
 normative: true
 rationale: null
 ref: ''
-reviewed: 71HeIrbxWsc_8ZqsTn1GyLJ3l5RDURHl4A0Cpf9AyDM=
+reviewed: JxwzZ40i3uojY2FIexOft6SjT2WhIkvaL2d24IpTdFc=
 text: |
-  - Unless requested, add no backward-compatibility shims, legacy aliases or
-    temporary fallbacks; remove discovered legacy paths at source in the same
-    change. Assess ongoing need/maintenance cost; prefer one-time
-    migration/recovery when sufficient.
+  - Unless requested, add no backward-compatibility shims, legacy aliases or temporary fallbacks; remove discovered legacy paths at source in the same change. Assess ongoing need/maintenance cost; prefer one-time migration/recovery when sufficient.

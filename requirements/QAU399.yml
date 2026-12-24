@@ -7,11 +7,6 @@ module: rules/global/command-execution.md
 normative: true
 rationale: QAU530
 ref: ''
-reviewed: JP3lUgYFqKqBpzJOBgcwZREbeZS6aJbpBFVIDcxPnLw=
+reviewed: pDE9SH9MVEEdqkLefccclnw3YRZQGQ0mZYB-VNiAicg=
 text: |
-  - Missing/changed tools/config: verify MCP access; otherwise report blocker and
-    stop dependent work. Third-party failures: check latest stable when relevant,
-    document persistent limits and use deterministic workarounds. Transient
-    connection/pre-execution failures: confirm non-execution before same-route
-    retry; reconcile uncertain execution; prevent duplicate or non-idempotent
-    effects.
+  - Missing/changed tools/config: verify MCP access; otherwise report blocker and stop dependent work. Third-party failures: check latest stable when relevant, document persistent limits and use deterministic workarounds. Transient connection/pre-execution failures: confirm non-execution before same-route retry; reconcile uncertain execution; prevent duplicate or non-idempotent effects.

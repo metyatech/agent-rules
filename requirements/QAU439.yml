@@ -7,10 +7,6 @@ module: rules/global/identity-and-scope.md
 normative: true
 rationale: null
 ref: ''
-reviewed: ns3kbYYLZkejp7kr10xYAOgUiv6raIwBRu9o0OBTGSM=
+reviewed: mkc-L9S6x4rO48A3re-vlUx-TcKnzSt1Lcg3y_-1KVU=
 text: |
-  - In user-controlled repos, agents MAY handle issues, PRs, default-branch
-    pushes, releases, package publishing and administration end-to-end.
-    Account-wide scope covers all such repos and creation/splitting/deletion.
-    Unless the user names another owner, publish, clone, add submodules and split
-    under metyatech ownership.
+  - In user-controlled repos, agents MAY handle issues, PRs, default-branch pushes, releases, package publishing and administration end-to-end. Account-wide scope covers all such repos and creation/splitting/deletion. Unless the user names another owner, publish, clone, add submodules and split under metyatech ownership.

@@ -7,10 +7,6 @@ module: rules/global/command-execution.md
 normative: true
 rationale: null
 ref: ''
-reviewed: rdA8uyORJnRerIZyaFuDGF4D8pC4UJKzQ08bi4xsq3w=
+reviewed: A4moM2r4LLo3YZVciBxM4-RDDs7vR8U90ku_NdecV98=
 text: |
-  - For denied file/Git operations or EPERM/EACCES/access denied, verify the
-    explicit target, ownership, conflicts and side effects. Ambiguous denial
-    requires one approved same-operation retry, subject to Sandbox prerequisites
-    and exceptions; report failed/refused/unavailable retries. Elevate only for
-    clear OS-admin-only failures.
+  - For denied file/Git operations or EPERM/EACCES/access denied, verify the explicit target, ownership, conflicts and side effects. Ambiguous denial requires one approved same-operation retry, subject to Sandbox prerequisites and exceptions; report failed/refused/unavailable retries. Elevate only for clear OS-admin-only failures.

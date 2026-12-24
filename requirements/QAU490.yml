@@ -7,14 +7,6 @@ module: rules/global/rule-system.md
 normative: true
 rationale: QAU527
 ref: ''
-reviewed: t-xfCPsBq0Rmcfn0rpxPk_86qDwPeqZBxmvB30FWkyg=
+reviewed: wBdXXkppkfSVKtgP2RxG8HXNfUcQelGLFMzT12Yy8do=
 text: |
-  - Keep one canonical location per obligation (MECE); cross-reference. Rules are
-    atomic, imperative, yes/no-testable and unhedged. Map coverage; compare
-    keep/delete/revise/merge/add; minimize tokens per revision; preserve necessary
-    obligations, valid-input guidance and anti-bypass/weakening safeguards. Apply
-    engineering-standards. Propose/add rules only to prevent likely deviations
-    from user intent despite ordinary agent judgment and existing rules, and only
-    when worth token/maintenance cost. Verify supported paths/versions; report
-    choice, rationale and size delta. Record rationale separately for new/revised
-    rules; retain existing rationale while applicable.
+  - Keep one canonical location per obligation (MECE); cross-reference. Rules are atomic, imperative, yes/no-testable and unhedged. Map coverage; compare keep/delete/revise/merge/add; minimize tokens per revision; preserve necessary obligations, valid-input guidance and anti-bypass/weakening safeguards. Apply engineering-standards. Propose/add rules only to prevent likely deviations from user intent despite ordinary agent judgment and existing rules, and only when worth token/maintenance cost. Verify supported paths/versions; report choice, rationale and size delta. Record rationale separately for new/revised rules; retain existing rationale while applicable.

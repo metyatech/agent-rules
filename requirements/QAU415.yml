@@ -7,8 +7,6 @@ module: rules/global/engineering-standards.md
 normative: true
 rationale: null
 ref: ''
-reviewed: w1rknD_lH6Vaux3wygnQOpODTZcDYUi0aMK1rQtmZnI=
+reviewed: y4TUzY2hwtDBnHJITPeaHCm366o7OrTFRbgXfz8WpWQ=
 text: |
-  - For supported Blueprint graph images, use ue-graph-capture first and follow
-    its skill for current support/workflow; never reimplement supported capture.
-    Fall back only for unsupported surfaces.
+  - For supported Blueprint graph images, use ue-graph-capture first and follow its skill for current support/workflow; never reimplement supported capture. Fall back only for unsupported surfaces.
