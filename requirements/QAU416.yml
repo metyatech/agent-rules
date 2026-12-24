@@ -7,13 +7,13 @@ module: rules/global/engineering-standards.md
 normative: true
 rationale: QAU549
 ref: ''
-reviewed: nko9NgIWahqOKciAvpaaliaNrVIZ1KUBg6LereE1AK0=
+reviewed: KTnrfSR2SsWd5aqb0PYzhQ7MkUDWN344FPGOeHv7XrM=
 text: |
-  - Clear dependency direction, shallow flow,
-    centralized change points where they reduce defects/change cost. Fix root
-    causes; remove obsolete code in affected scope. For dependency defects,
-    prefer upstream fixes over permanent downstream workarounds. Check existing
-    issues, PRs and fixes before proposing upstream changes; keep temporary
-    workarounds removable. Don't fix defects exclusive to deprecated methods
-    superseded by official default unless current behavior/safety/contract
+  - Clear dependency direction, shallow flow, centralize changes to reduce
+    defects/cost. Fix root causes; remove affected obsolete code. Dependency
+    defects: prefer upstream fixes; keep interim workarounds removable. Search
+    issues/PRs/fixes at searchable symptoms, before costly investigation;
+    recheck on significant new evidence and before upstream proposals. Reuse
+    findings; avoid duplicate investigations/reports. Don't fix deprecated-only
+    defects superseded by official defaults unless current behavior/safety/contract
     affected or explicitly requested.

@@ -18,13 +18,13 @@
 - Use ue-graph-capture first for supported Blueprint graph images; follow skill
   for current support/workflow. Never reimplement supported capture; fallback
   only for unsupported surfaces.
-- Clear dependency direction, shallow flow,
-  centralized change points where they reduce defects/change cost. Fix root
-  causes; remove obsolete code in affected scope. For dependency defects,
-  prefer upstream fixes over permanent downstream workarounds. Check existing
-  issues, PRs and fixes before proposing upstream changes; keep temporary
-  workarounds removable. Don't fix defects exclusive to deprecated methods
-  superseded by official default unless current behavior/safety/contract
+- Clear dependency direction, shallow flow, centralize changes to reduce
+  defects/cost. Fix root causes; remove affected obsolete code. Dependency
+  defects: prefer upstream fixes; keep interim workarounds removable. Search
+  issues/PRs/fixes at searchable symptoms, before costly investigation;
+  recheck on significant new evidence and before upstream proposals. Reuse
+  findings; avoid duplicate investigations/reports. Don't fix deprecated-only
+  defects superseded by official defaults unless current behavior/safety/contract
   affected or explicitly requested.
 - Unify equivalent concepts across targets; share logic, isolate differences in
   inputs/config. For bug fixes, identify and verify affected supported targets
@@ -38,12 +38,10 @@
 - Prefer native SDKs/stable APIs; isolate unavoidable unstable APIs; externalize
   large strings/templates. Design agent-compatible tools/services via standard
   interfaces (cli-design for CLI).
-- Design systems and workflows from the perspective of
-  all affected users and operators. Evaluate their
-  end-to-end tasks, effort, and prerequisites, not just
-  implementation convenience. Avoid requiring manual
-  work or information that the system can reliably
-  handle itself when automation is cost-effective.
+- Design systems/workflows for all affected users/operators: evaluate
+  end-to-end tasks, effort and prerequisites, not just implementation ease.
+  Avoid manual work or information requests the system can reliably handle
+  through cost-effective automation.
 - Justify feature/restriction changes/retention by concrete need, reachable
   failures, existing guarantees, cost/benefit, valid-flow harm. Prohibit only
   plausible/selectable concretely harmful paths not already prevented.

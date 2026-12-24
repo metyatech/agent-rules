@@ -7,14 +7,12 @@ module: rules/global/engineering-standards.md
 normative: true
 rationale: QAU538
 ref: ''
-reviewed: xuvBUjMqDABfLzQQQ4cLq0uUGyPnuBlsQIXn6VPMHak=
+reviewed: 5NOtAUD4Q4Bmupd5WMvZvEFuBkhVUkLa3KZii7D5HfA=
 text: |
-  - Design systems and workflows from the perspective of
-    all affected users and operators. Evaluate their
-    end-to-end tasks, effort, and prerequisites, not just
-    implementation convenience. Avoid requiring manual
-    work or information that the system can reliably
-    handle itself when automation is cost-effective.
+  - Design systems/workflows for all affected users/operators: evaluate
+    end-to-end tasks, effort and prerequisites, not just implementation ease.
+    Avoid manual work or information requests the system can reliably handle
+    through cost-effective automation.
   - Justify feature/restriction changes/retention by concrete need, reachable
     failures, existing guarantees, cost/benefit, valid-flow harm. Prohibit only
     plausible/selectable concretely harmful paths not already prevented.
