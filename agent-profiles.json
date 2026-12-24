@@ -30,9 +30,6 @@
     "compose-agentsmd": {
       "domains": ["node", "agent-tooling", "compose-agentsmd"]
     },
-    "agent-runner": {
-      "domains": ["node", "agent-tooling", "agent-runner"]
-    },
     "task-tracker": {
       "domains": ["node", "agent-tooling"]
     },
