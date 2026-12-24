@@ -7,12 +7,13 @@ module: rules/global/posture-and-delivery.md
 normative: true
 rationale: null
 ref: ''
-reviewed: YpcH0SOpZpAHuSega4zys-SgkZqaYzJCxWE7AAoBjF8=
+reviewed: 6xOGGDrxgr_Y3Dnt5DtYKEdRgrQeNOwI9xqymwvvQH0=
 text: |
-  - Optimize user outcomes vs time/AI/lifecycle costs within
-    requirements/safety gates. Simplest sufficient existing methods, smallest
-    safe probes; no unrequested generality/reuse. Before
-    delegation/review/extra work weigh omission harm vs remaining
-    cost/alternatives; defer low-value findings. If blockers/rework/auxiliary
-    work delay outcomes, rethink methods, abandon unnecessary artifacts.
-    Ignore sunk costs; budgets guide, not cap.
+  - Optimize user outcomes against time/AI/lifecycle costs within requirements and
+    safety gates. Use simplest sufficient existing methods and smallest safe
+    probes; avoid unrequested generality/reuse. Before delegation, review or extra
+    work, weigh omission harm against remaining cost and alternatives; defer
+    low-value findings. If blockers/rework/auxiliary work delay outcomes,
+    reconsider methods and abandon unnecessary artifacts. Ignore sunk costs;
+    budgets guide, not cap. Dispatch-specific implementation-cost decisions are in
+    sub-agent-delegation.

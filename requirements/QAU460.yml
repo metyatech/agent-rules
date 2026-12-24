@@ -7,9 +7,9 @@ module: rules/global/quality-and-verification.md
 normative: true
 rationale: null
 ref: ''
-reviewed: FA2DayesbdIcftR9syvY_TTlPSM_xLPk1ft6NQ6zbns=
+reviewed: 9EaC_0iS7_8o2uX20Jrrpjqu6aLTedfQ0d1q1oSBbmU=
 text: |
-  - Reuse sufficient passing evidence across local/CI/release checks, agents/
-    reviews/investigations with unchanged relevant inputs/dependencies/conditions.
-    Repeat only for unmet criteria, invalidated evidence, distinct material risks
-    or mandatory gates; revalidate affected claims only; stop when satisfied.
+  - Reuse sufficient passing local/CI/release, agent, review and investigation
+    evidence when relevant inputs/dependencies/conditions are unchanged. Repeat
+    only for unmet criteria, invalidated evidence, distinct material risks or
+    mandatory gates; revalidate affected claims only; stop when satisfied.

@@ -1,16 +1,15 @@
 active: true
 derived: false
 header: ''
-level: 1.435
+level: 1.434
 links: []
 module: rules/global/identity-and-scope.md
 normative: true
 rationale: QAU542
 ref: ''
-reviewed: RjT2gGJXkxq3TIi025EvBOt5adTbIf_cTaj0ggBTBMo=
+reviewed: KHhENEGrd_jPhHaeq3zCNV-xEGYwNgIMqfqEqj5g0L4=
 text: |
-  - **User-controlled repository** — a GitHub repository owned by the
-    user or a user-controlled organization, or one where the user has
-    verified administrative authority (verify with
-    `gh repo view --json owner,viewerPermission`). Write access alone
-    does not establish user control.
+  - User means human operator `metyatech`. A user-controlled GitHub repository is
+    owned by the user/a user-controlled organization, or one where the user has
+    verified administrative authority (verify with gh repo view --json
+    owner,viewerPermission). write access alone is insufficient.

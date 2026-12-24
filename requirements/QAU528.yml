@@ -7,8 +7,8 @@ module: rules/global/posture-and-delivery.md
 normative: true
 rationale: QAU529
 ref: ''
-reviewed: JnzsC2nn2JGZbe5SPlbG4pYRQ7BWqH9B6Lf9TbVjtMI=
+reviewed: ZGcJSXg4kN3jfeIkcMnucbUgCUWgbUcIiSnXdWYlI-A=
 text: |
-  - Before execution determine concrete targets, actions, deliverables,
+  - Before execution, determine concrete targets, actions, deliverables and
     completion criteria. Resolve actionable uncertainties by
-    investigation/judgment; reassess plan on material premise changes.
+    investigation/judgment; reassess after material premise changes.

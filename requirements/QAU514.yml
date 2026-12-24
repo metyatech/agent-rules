@@ -7,26 +7,22 @@ module: rules/global/sub-agent-delegation.md
 normative: true
 rationale: QAU533
 ref: ''
-reviewed: nuWBTQx5P5AcUhYXPVC_79KBncVncEeCH5dwOb-zw7w=
+reviewed: cW7Z4VVt1W6zdy8Im13lsVAWb1m1pmYk6hgdNHtNEVQ=
 text: |
-  - Substantiate delegated completion claims; list changed files, verification
-    evidence, assumptions and residual risks.
-  - As integrator, assess before implementation whether the change affects
-    critical behavior or multi-system contracts. When it does, use
-    quality-workflow and spawn dev_test_designer for independent acceptance
-    design before implementation when feasible. Keep independent acceptance
-    changes under integrator control.
+  - Substantiate delegated completion claims with changed files, verification,
+    assumptions and residual risks. BEFORE implementation, the integrator assesses
+    critical behavior/multi-system contracts; when affected, use quality-workflow
+    and, when feasible, spawn dev_test_designer to independently design acceptance
+    before implementation. The integrator owns independent acceptance
+    design/changes.
   - As integrator, spawn dev_reviewer for failed/unavailable material verification
-    or
-    cross-system, high-blast-radius, release/production/security-sensitive,
-    migration, or materially ambiguous work. Wait for reviewer PASS on the final
-    candidate and its required verification evidence before reporting completion.
-  - For other work, MAY omit review when repo verification passes and evidence
-    is clear.
-  - Use a fresh reviewer context without implementation history. Provide the
-    original requirements, candidate diff, and matching check evidence.
-  - Reuse the implementer for scoped repairs when viable.
-  - Never respawn running tasks. Identify the cause of recurring failures
-    before redelegation; redelegate only with a materially changed cause,
-    execution condition, or remedy. After completion, shut down agents
-    and clean up resources.
+    or cross-system, high-blast-radius, release/production/security-sensitive,
+    migration or materially ambiguous work. Wait for PASS on the final candidate
+    and required evidence before completion. Otherwise review MAY be omitted when
+    repo verification passes and evidence is clear.
+  - Use a fresh reviewer context without implementation history; provide original
+    requirements, candidate diff and matching evidence.
+  - Reuse implementer for scoped repairs when viable. Never respawn running tasks.
+    Diagnose recurring failures; redelegate only after material change in cause,
+    execution condition or remedy. After completion, shut down agents and clean
+    resources.

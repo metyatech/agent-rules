@@ -7,12 +7,11 @@ module: rules/global/command-execution.md
 normative: true
 rationale: QAU530
 ref: ''
-reviewed: ScJBhzgmAvkpfFFcayGpZ1fTL4G5wE9vEnqztbVK190=
+reviewed: -7MWqZ65VdYY67sO8HhzP8QiuL9nTSGkd61vlk7rCh4=
 text: |
-  - Prefer native PowerShell (pwsh or powershell -File); use cmd.exe when
-    required by command syntax or launch method. Preserve exit codes and failure
-    propagation. Console children headless. Verify final absolute targets
-    before destructive operations. Name browser sessions where supported; close
-    owned sessions. Follow command-execution skill for launch/encoding/browser
-    recovery/deletion/Git prompts; if unavailable, verify procedures without
-    bypassing gates.
+  - Prefer native PowerShell (pwsh or powershell -File); use cmd.exe only when
+    syntax/launch requires it. Preserve exit/failure propagation; keep console
+    children headless. Verify absolute destructive targets. Name/close owned
+    browser sessions where supported. Follow command-execution skill for launch,
+    encoding, browser recovery, deletion and Git prompts; if unavailable, verify
+    without bypassing gates.

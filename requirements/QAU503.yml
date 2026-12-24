@@ -7,8 +7,8 @@ module: rules/global/runtime-reliability.md
 normative: true
 rationale: null
 ref: ''
-reviewed: r_0WmBxGmbhc4MOJ5QCYcHp1WrofKqKuZMrNVtIvje0=
+reviewed: FzZjwgcoJMl1VqAnMNW8sg0jP2ALRNU3uupEVq0_ChM=
 text: |
   - Verify live-update compatibility with surviving processes, in-memory/persisted
     state, locks, queues, sessions and mixed versions as applicable; cold-start
-    success alone insufficient.
+    alone is insufficient.

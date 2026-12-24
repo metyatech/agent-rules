@@ -7,8 +7,8 @@ module: rules/global/release-and-publication.md
 normative: true
 rationale: null
 ref: ''
-reviewed: GQE5LfC8BTiBAr7eH5Rot0UVbEQfHrQIDECauL52wPg=
+reviewed: jKX9yoq-cm_tmov8G8sJ5bdWVH3piwtF3W9o5Fbh3Fc=
 text: |
-  - Public npm packages published via GitHub Actions: use npm trusted
-    publishing (OIDC), not long-lived npm tokens, whenever the registry
-    supports it. Publish workflow MUST use compatible Node/npm versions.
+  - Public npm packages published from GitHub Actions MUST use npm trusted
+    publishing (OIDC) instead of long-lived tokens whenever supported by the
+    registry; the workflow MUST use qualifying Node and npm versions.

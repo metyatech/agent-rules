@@ -7,8 +7,8 @@ module: rules/global/writing-and-documentation.md
 normative: true
 rationale: null
 ref: ''
-reviewed: -bjkoB0_G3KylczuMC-1vDlGe2JlRM84qln2Cpo1qT0=
+reviewed: nwRX58JwaI3a1cq3uPs4N2YRqXilZiRNQmkIx2vUx9E=
 text: |
-  - Brief user-outcome progress; prefer long uninterrupted execution blocks.
-    Internals/command transcripts only on request. Report unresolved
+  - Give brief user-outcome progress; prefer long uninterrupted execution blocks.
+    Provide internals/transcripts only on request. Report unresolved
     technical/environment issues at task end.

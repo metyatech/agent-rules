@@ -7,8 +7,8 @@ module: rules/global/posture-and-delivery.md
 normative: true
 rationale: QAU531
 ref: ''
-reviewed: Z6OHVbLWbAAyuG8pZwJUP1iwA-w9Y_ruVmRF9DWvZTk=
+reviewed: Zn38QYLYM2lN1gnRj2fdsehd1YZK-lABG5kN9yr8uXY=
 text: |
-  - Failing PRs with known in-scope automated fixes: apply, reverify, commit,
-    push. Valid in-scope PR feedback pre-approved; loop until no actionable
-    in-scope feedback or an irreducible blocker. See pr-review-workflow.
+  - For failing PRs with known in-scope automated fixes, apply, reverify, commit
+    and push. Valid in-scope PR feedback is pre-approved; loop until no actionable
+    in-scope feedback remains or an irreducible blocker. See pr-review-workflow.

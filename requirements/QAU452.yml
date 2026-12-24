@@ -7,11 +7,10 @@ module: rules/global/posture-and-delivery.md
 normative: true
 rationale: QAU531
 ref: ''
-reviewed: IlN9WVm11qJ5If5IoIZWGBmrDCTc3mLkyLnsS97s5NU=
+reviewed: aRhpnjIa_e36gPzs76MenXPTQmE3tETFrLJLVx6SaPI=
 text: |
-  - User-controlled repos: requests authorize the steps necessary to deliver
-    the requested outcome, subject to user-specified scope and stopping
-    conditions; no re-asking. Delegation approves plan; delegates never
-    re-request human approval; expanded scope: fail back.
-    Explicit approval for destructive/hard-to-reverse actions, third-party
-    account side effects, scope expansion or unbounded impact.
+  - In user-controlled repos, requests authorize necessary delivery within
+    scope/stopping conditions; do not re-ask. Delegation approves plan; delegates
+    do not re-request approval. Expanded scope: fail back.
+    Destructive/hard-to-reverse actions, third-party account side effects, scope
+    expansion or unbounded impact require explicit approval.

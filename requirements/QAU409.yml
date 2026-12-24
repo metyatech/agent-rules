@@ -7,19 +7,16 @@ module: rules/global/command-execution.md
 normative: true
 rationale: QAU530
 ref: ''
-reviewed: DF9dTqVJ1Q4_OudH-jkSTWYst9a5GDE26jYkSKFlvho=
+reviewed: 9m-mzli6g9rmXCmspEEMT6J37FQ1XHuV8RGH3LymghM=
 text: |
-  - Request native sandbox approval only through the configured reviewer or
-    mechanism. Never bypass approval or disable the sandbox; use OS-admin
-    escalation only when independently necessary and authorized. For a
-    previously confirmed equivalent operation in a materially matching
-    environment, avoid repeating the known in-sandbox failure and use scoped
-    native approval where appropriate; revalidate when the operation or
-    environment changes. If approved, execute the approved scope once and
-    verify the exit code and required assertions or side effects, then compare
-    with the sandbox result. A nonzero exit or superficial symptom change is
-    not success. Continue the original work if resolved. If approval is
-    refused, unavailable or fails, do not bypass or retry unchanged; pursue
-    independent safe alternatives and report the blocker. No MXC pass or
-    product/test changes solely for sandbox approval. Partial or skipped
-    verification is not PASS.
+  - Never bypass approval or disable sandbox. OS-admin escalation needs
+    independently necessary, authorized grounds. For an equivalent operation
+    confirmed failed in a materially matching environment, do not repeat the
+    in-sandbox failure; use scoped native approval where appropriate. Revalidate
+    changed operation/environment. Once approved, execute that scope once; verify
+    exit, required assertions/effects and comparison to sandbox results. Nonzero
+    exit or superficial symptom change is not success. Continue original work if
+    resolved. If retry/approval fails, is refused or unavailable, do not
+    bypass/retry unchanged; use independent safe alternatives and report. No MXC
+    pass or product/test changes solely for approval; partial/skipped verification
+    is not PASS.

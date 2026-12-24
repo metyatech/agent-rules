@@ -7,8 +7,8 @@ module: rules/global/quality-and-verification.md
 normative: true
 rationale: null
 ref: ''
-reviewed: 0KesxrnKTSGTMdcSI7qEePVqYalHuk1khEoJVj_zPiI=
+reviewed: 9WTlIvvpDgcGTHyt9qUwW6-yxMfCKW1kcEH3A3H6S1k=
 text: |
-  - Separate incident recovery/leftover cleanup/prevention. Check current state;
-    never repeat completed user/agent actions. On user direction take safe
-    interim measures without awaiting permanent fixes.
+  - Separate incident recovery, leftover cleanup and prevention. Check current
+    state; never repeat completed actions. On user direction, take safe interim
+    measures without awaiting permanent fixes.

@@ -7,8 +7,13 @@ module: rules/global/engineering-standards.md
 normative: true
 rationale: null
 ref: ''
-reviewed: vhP_HI0zYiyGhd9o_5Y8Ni4iLNwCAs2Hi_RmE40IYA4=
+reviewed: C-AQv-7U0SNS1IRpRZhl3qWeI7bn4JFzT_uXzGrJtSY=
 text: |
-  - jev_decide only for plan-changing choices among 2–6 plausible options with
-    evidence/user priorities; retain ask_user, investigate, none. jev_verify:
-    specific claims vs direct evidence; jev_navigate: supported multi-step browsing.
+  - Use jev_decide only for plan-changing choices among 2–6 plausible options with
+    evidence/user priorities; retain ask_user, investigate and none. jev_verify
+    checks claims against direct evidence; jev_navigate supports multi-step
+    browser work. No Jev for generation, multi-hop reasoning, deep patch
+    correctness review, deterministic test/build/Git/version/hash/CI facts or
+    unchanged repeat decisions. Completion/generic next-step judgments are
+    optional. Low confidence, invalid/escape results or service failure require
+    stronger reasoning or a person.

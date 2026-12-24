@@ -7,8 +7,7 @@ module: rules/global/quality-and-verification.md
 normative: true
 rationale: null
 ref: ''
-reviewed: dncjppgpObz67oKltnq0txQkOTsSshUFkfb_acJ9pQs=
+reviewed: LIOzG5Y0s15dlu0x-y3u9_PBpPV92FPud-NlwrSBnWM=
 text: |
-  - Visually verify affected rendered outputs before concluding;
-    GUI/accessibility:
-    follow gui-standards.
+  - Visually verify affected rendered outputs before concluding; GUI/accessibility
+    follows gui-standards.

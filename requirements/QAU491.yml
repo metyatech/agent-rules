@@ -1,7 +1,7 @@
-active: true
+active: false
 derived: false
 header: ''
-level: 1.491
+level: 1.495
 links: []
 module: rules/global/rule-system.md
 normative: true

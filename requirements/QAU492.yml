@@ -1,14 +1,14 @@
 active: true
 derived: false
 header: ''
-level: 1.492
+level: '1.490'
 links: []
 module: rules/global/rule-system.md
 normative: true
 rationale: null
 ref: ''
-reviewed: vaD6v9hirNtpjVsLXzp9c8Ml6PkwIWYZ5BV2X1bmpx8=
+reviewed: WtbMOPZjEWY4Gb34JfhavRa6UkuZJLf0J59zYAdx6rQ=
 text: |
-  - Persistent user instructions use appropriate modules unless task-scoped.
-    Delegated mode: change rules only with explicit delegation, otherwise report
-    gap to delegator. Rules are source of truth across sessions.
+  - Persistent user instructions belong in appropriate modules unless task-scoped.
+    In delegated mode, change rules only with explicit delegation; otherwise
+    report the gap to the delegator. Rules are cross-session source of truth.

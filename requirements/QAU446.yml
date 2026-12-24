@@ -7,7 +7,7 @@ module: rules/global/posture-and-delivery.md
 normative: true
 rationale: null
 ref: ''
-reviewed: Mf0cRWU4TQTMREqNQCnZpK6GCllZV4KxLhNdXtlmmvw=
+reviewed: 9b17kle6k08uum3eBe-hKEBwKpX9z4JT7PETExKGq_s=
 text: |
-  - Default solo development absent shared/public-facing/production requirements;
-    public GitHub visibility alone establishes none.
+  - Default to solo development absent shared/public-facing/production
+    requirements; public GitHub visibility alone establishes none.

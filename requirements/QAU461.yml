@@ -7,16 +7,15 @@ module: rules/global/quality-and-verification.md
 normative: true
 rationale: QAU532
 ref: ''
-reviewed: Y-erQB7tJzePqcSmNCoAQGZj-8M-99LWm3yAWMGZepA=
+reviewed: F5-AvaBUIyJKEYPtx2G7whzPVd3xoNGltDzJvf56kXk=
 text: |
-  - Retained behavior changes (incl. executable code/config in text):
-    risk-proportionate tests. Disposable probes: safe direct execution/
-    independent observation. Content-only: verify affected accuracy/requirements/
-    format/references/conversion/rendering; omit unaffected optional system tests.
-    Bug fixes: red/green regression where feasible; else document evidence/gaps.
-
-  - For behavior changes, prefer executable checks over static inspection
-    alone. Before requesting user testing, investigate and perform feasible
-    agent-run verification, including simulation/emulation where useful.
-    Limit user testing to coverage the agent cannot reasonably verify;
-    explain the gap.
+  - Retained behavior changes (including executable code/config in text) need
+    risk-proportionate tests. Disposable probes: safe direct execution and
+    independent observation. Content-only: verify affected accuracy, requirements,
+    format, references, conversion and rendering; omit unaffected optional system
+    tests. Bug fixes: red/green regression where feasible; otherwise document
+    evidence/gaps.
+  - For behavior changes, prefer executable checks over static inspection alone.
+    Before user testing, investigate and perform feasible agent-run verification,
+    including simulation/emulation where useful. Limit user testing to coverage
+    the agent cannot reasonably verify; explain the gap.

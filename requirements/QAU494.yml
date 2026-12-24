@@ -1,14 +1,14 @@
 active: true
 derived: false
 header: ''
-level: 1.494
+level: 1.492
 links: []
 module: rules/global/rule-system.md
 normative: true
 rationale: null
 ref: ''
-reviewed: -qKba_vUW02hmtkX2J6ekXBvX6QJLbOl-8DKZg3DEWQ=
+reviewed: HDrGFR_LdgZBNe4UJicnU8UPvJPQQ8iukDhrdsfyFFE=
 text: |
-  - User-specific policy may be chosen without empirical support. Objective
-    platform/API/tool contracts, deterministic invariants, law, safety and repo
-    requirements may rely on authoritative sources.
+  - User-specific policy needs no empirical support. Objective platform/API/tool
+    contracts, deterministic invariants, law, safety and repo requirements may
+    rely on authoritative sources.

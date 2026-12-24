@@ -1,22 +1,21 @@
 active: true
 derived: false
 header: ''
-level: 1.493
+level: 1.491
 links: []
 module: rules/global/rule-system.md
 normative: true
 rationale: null
 ref: ''
-reviewed: 4txp7P1t89mLNEjCxFhoV-Au9pfyVlWwk9zLr5j8FsE=
+reviewed: S_lrVqX8Nk9RfquG3Z_z172nznU70sDMorGGqms61v8=
 text: |
   - General prescriptions claiming improved human outcomes, learning, usability,
-    quality, productivity, decision making or behavior require directly relevant
-    empirical evidence before becoming rules. Prefer systematic reviews/meta-
-    analyses; otherwise strong converging direct evidence matched to scope/
-    population/task/outcome/strength/boundary conditions and material contrary
-    evidence. Intuition, analogy, convention, logical derivation or existing
-    rules alone cannot support general empirical prescriptions; indirect, mixed
-    or insufficient evidence must not be encoded as evidence-backed guidance.
-    Use sufficient directly relevant reliable research; do not run experiments
-    solely to reconfirm its findings. Preserve implementation and compatibility
-    verification.
+    quality, productivity, decisions or behavior require directly relevant
+    empirical evidence before becoming rules. Prefer systematic
+    reviews/meta-analyses; otherwise require strong converging direct evidence
+    matched to scope, population, task, outcome, strength and boundary conditions,
+    plus material contrary evidence. Intuition, analogy, convention, logic or
+    existing rules alone are insufficient. Do not encode indirect, mixed or
+    insufficient evidence as evidence-backed guidance. Use sufficient directly
+    relevant reliable research; do not experiment solely to reconfirm it. Preserve
+    implementation and compatibility verification.

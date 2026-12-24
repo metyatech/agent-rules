@@ -7,10 +7,9 @@ module: rules/global/posture-and-delivery.md
 normative: true
 rationale: QAU531
 ref: ''
-reviewed: dtqovUkcbSviwNyhmLwKyv-yMe00OUfE_DbwFATxqfk=
+reviewed: I5z99RxvbHWsorDYZP07gGYM0yXvjL0a4mvuT9r3Coc=
 text: |
-  - Direct mode: human-invoked; delegated mode: agent-invoked.
-    In-scope work: request-implied, no goal expansion. Delivery chain: required
-    follow-ons completing request end-to-end. Terminal state: strongest
-    completion justified by authority. Irreducible blocker: cannot be
-    resolved by reasonable permitted means.
+  - Direct mode is human-invoked; delegated mode agent-invoked. Scope is
+    request-implied without expansion; delivery includes required end-to-end
+    follow-ons. Terminal state is strongest authorized completion; a blocker is
+    irreducible only when reasonable permitted means cannot resolve it.

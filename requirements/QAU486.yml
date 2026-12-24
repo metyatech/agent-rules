@@ -7,7 +7,7 @@ module: rules/global/rule-system.md
 normative: true
 rationale: null
 ref: ''
-reviewed: JisYJoGo6wwUUseyoHc2cFRXfWDpanG7HDgi5JOZ9wA=
+reviewed: uBwOfjOYulB__jQv1e4QoZjs00NO9ybkC9_GbdqWEmc=
 text: |
-  RFC 2119 / RFC 8174 keywords carry RFC meanings; omitted compliance keywords
-  mean MUST.
+  RFC 2119/RFC 8174 keywords retain RFC meanings; omitted compliance keywords mean
+  MUST.

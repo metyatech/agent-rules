@@ -1,15 +1,15 @@
 active: true
 derived: false
 header: ''
-level: 1.523
+level: 1.522
 links: []
 module: rules/global/writing-and-documentation.md
 normative: true
 rationale: null
 ref: ''
-reviewed: 8O1offTyYIASAn_M236QVEwYEQXkhSvEcLxvqSBxY0c=
+reviewed: UCsQH5rNTAWBu-kFuiBJV1Uhi1tRlrRcIWZSIkZTOPE=
 text: |
-  - CLI help/docs: supported public parameters, runnable end-to-end example,
-    no duplicate option lists. --help/-h enable first use without external docs;
-    applicable workflows/shared flags/subcommand help syntax. Invalid usage or
-    unknown commands point to authoritative help.
+  - CLI help/docs cover supported public parameters and runnable end-to-end
+    examples without duplicate option lists. `--help`/`-h` support first use
+    without external docs; include applicable workflows/shared flags/subcommand
+    syntax. Point invalid usage/unknown commands to authoritative help.

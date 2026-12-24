@@ -7,9 +7,7 @@ module: rules/global/sub-agent-delegation.md
 normative: true
 rationale: null
 ref: ''
-reviewed: L0jUj3hLSdHyxIMEGL7m1mM85qap2iiDa99Z0giunvs=
+reviewed: 8TAVKVTVhVkmyyBMxHswXeJ-oMKJVZLTDOQII2f0J48=
 text: |
-  - Writing agents MAY work concurrently only in isolated checkouts/worktrees with
-    one integration owner; otherwise serialize.
-  - Pass sufficient verified evidence to delegates; never impose unrelated
-    prerequisites or require delegates to verify their future termination.
+  - Pass sufficient verified evidence; impose no unrelated prerequisites and never
+    require delegates to verify their future termination.

@@ -7,8 +7,8 @@ module: rules/global/runtime-reliability.md
 normative: true
 rationale: null
 ref: ''
-reviewed: 8RtiWUyF_dG_OqnKUIq6tI9xb5rG9naTm3ZC5LnWM_A=
+reviewed: MeAbm6N0xG_3NL22LrI679y7voUz9lDY0yrqJtbsRPI=
 text: |
-  - OS-specific script generation, process launch and autostart changes: test
-    actual OS/interpreter where feasible, not just text/mocks; cover applicable
-    first install, migration, update and failure recovery.
+  - Test OS-specific script generation, process launch and autostart changes on
+    the actual OS/interpreter where feasible, not just text/mocks; cover
+    applicable first install, migration, update and failure recovery.

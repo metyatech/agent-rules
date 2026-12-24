@@ -1,14 +1,15 @@
 active: true
 derived: false
 header: ''
-level: 1.437
+level: 1.436
 links: []
 module: rules/global/identity-and-scope.md
 normative: true
 rationale: null
 ref: ''
-reviewed: LBpCtk-jNHHg5tT9dlEfV_UbiGkHC6LySejRqkxNv_k=
+reviewed: nhCscWO4FSNabfrLe_x6tkp-ntr4bE1xppodXqSyL4g=
 text: |
-  - `metyatech` controls GitHub user/org, npm `@metyatech`, and
+  - `metyatech` controls the GitHub user/org, npm `@metyatech` and
     `github.com/metyatech/*`. Treat external metyatech references as
-    user-controlled absent contrary direct evidence; resolve via `gh` before acting.
+    user-controlled absent contrary direct evidence; resolve with `gh` before
+    acting.

@@ -7,8 +7,8 @@ module: rules/global/quality-and-verification.md
 normative: true
 rationale: null
 ref: ''
-reviewed: 32Eal05XwISNDE8DYEiUjgk2FNGXvcsXLd8Xj1jTxCY=
+reviewed: JJd3CMXFA78IARq_m7fBiGOecorpISrfJz-gt_MW-cA=
 text: |
-  - Invalid-input tests: test-owned fixtures stating invalid condition, not
-    mutable production/live data staying invalid after correction. Test
-    current production/live validity separately.
+  - Invalid-input tests use test-owned fixtures stating the invalid condition, not
+    mutable production/live data left invalid after correction; test current
+    production/live validity separately.

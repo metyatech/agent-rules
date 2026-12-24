@@ -1,14 +1,14 @@
 active: true
 derived: false
 header: ''
-level: 1.495
+level: 1.493
 links: []
 module: rules/global/rule-system.md
 normative: true
 rationale: null
 ref: ''
-reviewed: Dv597RbTyAZXV1g0MaReMry5JkrTvr0fhBCeppxXEms=
+reviewed: 9Tuz74wJ4RAgFM8GR52aCxWMq9ZcO9M6OmWC8elNX7g=
 text: |
   - Mechanize concrete machine contracts/critical invariants only when detection
-    benefit exceeds implementation/maintenance cost. Reuse checks; no duplicate
-    gates or infrastructure to verify infrastructure.
+    benefit exceeds implementation/maintenance cost. Reuse checks; do not
+    duplicate gates or build infrastructure to verify infrastructure.

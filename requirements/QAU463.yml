@@ -7,10 +7,10 @@ module: rules/global/quality-and-verification.md
 normative: true
 rationale: null
 ref: ''
-reviewed: Fzxe86buzM9NQlm5sHe12HeCQc48aCFDA5ou5Kq7ifk=
+reviewed: LmdUyjeJ1DOVdRlb8Ni1jEpQuNBvOtmEQxR3ML0kpDo=
 text: |
-  - Security controls based on actual exposure/impact: internet-accessible
+  - Base security controls on actual exposure/impact: internet-accessible
     services, untrusted input/code execution, credentials/sensitive data,
-    destructive operations, external users/distribution, known exploitable flaw.
-    Public visibility/dependencies alone don't trigger scanners/audits/security
-    docs.
+    destructive operations, external users/distribution or known exploitable
+    flaws. Public visibility/dependencies alone do not trigger
+    scanners/audits/security docs.

@@ -7,8 +7,8 @@ module: rules/global/sub-agent-delegation.md
 normative: true
 rationale: QAU534
 ref: ''
-reviewed: -LuNKcaJ4t6gG3HU0GNRftIQofg5oObyaRpiEE4Z9p4=
+reviewed: -OD7_xLi4cRLDL84laJbWONiLOgsD8izhxDWBkXrRfg=
 text: |
-  - Explicitly select the matching configured native role when delegating.
-    Use the least costly sufficient model and effort. Escalate when a concrete
-    capability need or diagnosed impasse warrants it.
+  - Explicitly select the matching configured native role; use the least costly
+    sufficient model/effort. Escalate only for a concrete capability need or
+    diagnosed impasse.

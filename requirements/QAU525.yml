@@ -1,15 +1,15 @@
 active: true
 derived: false
 header: ''
-level: 1.525
+level: 1.524
 links: []
 module: rules/global/writing-and-documentation.md
 normative: true
 rationale: QAU548
 ref: ''
-reviewed: miDDDznC_UDJdj_m9ubNRYhK9xoHcI1rOg5a5tV2Hj8=
+reviewed: hE039DfatmH-H3ZkOl1EmR8gLQPmSjeblDJPQUq_4lM=
 text: |
-  - Record durable knowledge materially useful for future
-    development/operation/maintenance and not readily apparent from code/docs
-    in appropriate repo docs; omit secrets, logs, task-only evidence. Local
-    Markdown links document-relative.
+  - Record durable, materially useful development/operation/maintenance knowledge
+    that is not readily apparent from existing code/docs in appropriate repo docs;
+    omit secrets, logs and task-only evidence. Local Markdown links are
+    document-relative.

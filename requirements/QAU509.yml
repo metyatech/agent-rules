@@ -7,8 +7,11 @@ module: rules/global/sub-agent-delegation.md
 normative: true
 rationale: QAU535
 ref: ''
-reviewed: Tp-nyiYcG7AdpL_JnYCFTtR4Cb97QIBLJelkaLazzjk=
+reviewed: UK9nnrGDcbNaoTrUYNGsxKzlHn8JdrI0Ra7q-CqQpEw=
 text: |
-  - Delegates inherit scope without expansion. When delegating rule changes,
-    repo creation/deletion, release/deploy, merge/close, force-push or
-    published-history rewrite, explicitly authorize the operation per call.
+  - Prompts state delegated mode, scope, approval state, acceptance criteria,
+    verification and task context; MUST NOT restate AGENTS.md. No scope expansion:
+    delegates inherit the stated scope. Explicitly authorize each delegated rule
+    change, repo creation/deletion, release/deploy, merge/close, force-push or
+    published-history rewrite. Writing agents MAY work concurrently only in
+    isolated worktrees/checkouts with one integration owner; otherwise serialize.

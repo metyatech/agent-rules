@@ -7,7 +7,7 @@ module: rules/global/posture-and-delivery.md
 normative: true
 rationale: null
 ref: ''
-reviewed: xZFyHg-A7QIvoyY1O6BX_LzdL--EofJjnh9tRzQh7CQ=
+reviewed: sjc703dYKRD_luZK55j-itsX0TfAdg_GJ8AWWVq48Ig=
 text: |
   - With delegates and no in-scope local work, wait for completion/material
-    change; no polling without progress.
+    change; do not poll without progress.

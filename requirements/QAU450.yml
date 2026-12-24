@@ -7,7 +7,7 @@ module: rules/global/posture-and-delivery.md
 normative: true
 rationale: null
 ref: ''
-reviewed: 0YW4GT3WvoB0Qw_LJF0yUJpd58TpmFYD0M1hRR0py5A=
+reviewed: pYVCYiA4EU0FsG2KhAIO-SAOltemAtbWwNg6zEmvrFQ=
 text: |
-  - Don't turn agent-operating/workflow/environment context into artifact
+  - Do not turn agent-operating/workflow/environment context into artifact
     features, scope or UI requirements unless asked.

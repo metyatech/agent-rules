@@ -7,11 +7,11 @@ module: rules/global/quality-and-verification.md
 normative: true
 rationale: QAU532
 ref: ''
-reviewed: 4nIBsPCXIO9LhBvkSdjtFYzj7lrUavDAFim4YdhNlJo=
+reviewed: h6eH1LY_XEhMSlktLzGjJHqjkvmMwESNKIWOdpwDqz4=
 text: |
-  - Run applicable repo/CI/branch-protection/release gates using smallest
+  - Run applicable repo/CI/branch-protection/release gates with the smallest
     sufficient commands. Omit unaffected/low-value optional checks; report
-    material omissions NOT RUN with reason/gap. Never bypass gates or weaken
-    tests/assertions. Verify silent results; preserve timeouts/billing/failure
-    propagation. Failed/unrun mandatory gates block completion unless explicitly
-    excepted by an applicable rule.
+    material omissions NOT RUN with reason/gap. Never bypass approval or
+    applicable gates or weaken tests/assertions/verification. Verify silent
+    results; preserve timeouts, billing and failure propagation. Failed/unrun
+    mandatory gates block unless an applicable rule explicitly excepts them.

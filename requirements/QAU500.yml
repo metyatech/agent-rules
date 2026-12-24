@@ -7,9 +7,9 @@ module: rules/global/runtime-reliability.md
 normative: true
 rationale: null
 ref: ''
-reviewed: KATrLcvgGgyUZ6-lSs9GO6ElC8zWpQr3hw9oct-oWro=
+reviewed: jAnhB9bh1pmMO0vxbkDA5vo-YZnbjInW2nZJe6ZIudo=
 text: |
-  - Where continued operation warrants, implement/verify automatic recovery.
-    Retained workflows default to no human stops unless continuing risks
-    concrete harm and no feasible
-    recovery; respect user-approved stops.
+  - Where continued operation warrants it, implement and verify automatic
+    recovery. Retained workflows default to no human stops unless continued
+    operation risks concrete harm and no feasible recovery; respect user-approved
+    stops.

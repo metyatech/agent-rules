@@ -1,7 +1,7 @@
-active: true
+active: false
 derived: false
 header: ''
-level: 1.521
+level: 1.525
 links: []
 module: rules/global/writing-and-documentation.md
 normative: true

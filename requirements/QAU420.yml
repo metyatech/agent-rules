@@ -1,22 +1,21 @@
 active: true
 derived: false
 header: ''
-level: '1.420'
+level: 1.418
 links: []
 module: rules/global/engineering-standards.md
 normative: true
 rationale: QAU538
 ref: ''
-reviewed: 5NOtAUD4Q4Bmupd5WMvZvEFuBkhVUkLa3KZii7D5HfA=
+reviewed: b1kqN4CMxdXC07hmhV_cTQsbJvFqrbEC2UkD4NB4Q3o=
 text: |
-  - Design systems/workflows for all affected users/operators: evaluate
-    end-to-end tasks, effort and prerequisites, not just implementation ease.
-    Avoid manual work or information requests the system can reliably handle
-    through cost-effective automation.
-  - Justify feature/restriction changes/retention by concrete need, reachable
-    failures, existing guarantees, cost/benefit, valid-flow harm. Prohibit only
-    plausible/selectable concretely harmful paths not already prevented.
-    Inspect constraints; prefer sufficient removal/generalization over special
-    cases; remove obsolete restrictions/redundant checks. Validate appropriate
-    boundaries; preserve specified behavior and input-shape/authorization/
-    state-transition validation. Explain behavior/purpose/removal impact to users.
+  - Design systems/workflows for all affected users/operators; assess end-to-end
+    tasks, effort and prerequisites, not implementation convenience. Avoid manual
+    work/information automation can reliably handle cost-effectively.
+  - Justify feature/restriction changes and retention by concrete need, reachable
+    failures, existing guarantees, cost/benefit and valid-flow harm. Prohibit only
+    plausible/selectable harmful paths not already prevented. Inspect constraints;
+    prefer sufficient removal/generalization over special cases; remove obsolete
+    restrictions/redundant checks. Validate appropriate boundaries; preserve
+    specified behavior, input-shape, authorization and state-transition
+    validation. Explain behavior, purpose and removal impact to users.

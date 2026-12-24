@@ -7,10 +7,10 @@ module: rules/global/runtime-reliability.md
 normative: true
 rationale: QAU539
 ref: ''
-reviewed: 28_KMsQ9ZVn_OTTidYo_i7zrJ3Fsb1qBojUqjVHkHnQ=
+reviewed: O1Pz2wEqb9E-xZIC9FCeD7qrR3DQm4HUEFIRN7ms_Zs=
 text: |
-  - User-facing multi-client/environment or persisted-state systems: claim only
-    verified environments/paths. Verify affected auth, billing, authorization,
-    persistence and other high-consequence journeys E2E in live/production-like
-    conditions:
-    interruption, retry, reload, invalid input, stale state.
+  - For user-facing multi-client/environment or persisted-state systems, claim
+    only verified environments/paths. Verify affected auth, billing,
+    authorization, persistence and other high-consequence journeys end-to-end in
+    live/production-like conditions, including interruption, retry, reload,
+    invalid input and stale state.

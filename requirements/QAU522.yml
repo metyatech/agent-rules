@@ -1,15 +1,16 @@
 active: true
 derived: false
 header: ''
-level: 1.522
+level: 1.521
 links: []
 module: rules/global/writing-and-documentation.md
 normative: true
 rationale: QAU548
 ref: ''
-reviewed: hrzqS_4fNvzUMVMmyqmw7SqLgdWmVZdY-JM_HNCu6qo=
+reviewed: Ipc7qxHtCSX8-q2OQmBOk56dDjlIvIHWgZR3thbl7lw=
 text: |
-  - No irrelevant README boilerplate. Update all affected docs with behavior in
-    same change set; omit no-op notes. Docs/code conflict: check authoritative
-    specifications and actual behavior to determine what to correct; report
-    unresolved task-relevant inconsistencies.
+  - Write developer docs/comments, commit messages, PR descriptions and rule
+    modules in English. Avoid irrelevant README boilerplate. Update
+    behavior-affected docs in the same change; omit no-op notes. For docs/code
+    conflicts, check authoritative specs and actual behavior, correct accordingly
+    and report unresolved relevant inconsistencies.

@@ -1,15 +1,19 @@
 active: true
 derived: false
 header: ''
-level: 1.417
+level: 1.416
 links: []
 module: rules/global/engineering-standards.md
 normative: true
 rationale: QAU549
 ref: ''
-reviewed: uM1-ShWuO7cNy1AUDdsExM-x19CXK9AY3075UZW-_oA=
+reviewed: OjqfsnGXy6Fo4PGMvPGBKmfQKa8Udp7uBkmuJbZrWVA=
 text: |
-  - Unify equivalent cross-target concepts; share logic, isolate differences in
-    inputs/config. Identify and verify affected supported targets sharing bug
-    mechanisms. Manage/distribute interdependent tool files as one reusable
-    bundle, not individually enumerated files.
+  - Unify equivalent concepts across targets; share logic and isolate input/config
+    differences. Manage/distribute interdependent tool files as one reusable
+    bundle, not individually enumerated files. Preserve last-known-good until
+    replacement validates; reconcile failures, tear down resources, verify
+    cleanup/recovery and leave no partial state. Risky
+    updates/syncs/migrations/self-updates/generated-runtime replacements need
+    off-path validation only when direct staged verification is insufficient, then
+    narrow cutover. See runtime-reliability for recovery.

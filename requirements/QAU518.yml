@@ -7,8 +7,8 @@ module: rules/global/writing-and-documentation.md
 normative: true
 rationale: null
 ref: ''
-reviewed: cyxLe3lg5PdkL0D-QgJdgxETLo9uVygCqkyDTi8Lzmo=
+reviewed: gjCnCJMMw03428mQBvSwOPm64zJ_7kNnYoWg5NkZcqU=
 text: |
-  - Reply in Japanese unless requested otherwise. Report commits/pushes only
-    when this turn changed files. Explain new tools/features/artifacts' purpose,
-    use, key capabilities.
+  - Reply in Japanese unless requested otherwise. Report commits/pushes only when
+    this turn changed files. Explain new tools/features/artifacts' purpose, use
+    and key capabilities.

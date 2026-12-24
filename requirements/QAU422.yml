@@ -1,15 +1,16 @@
 active: true
 derived: false
 header: ''
-level: 1.422
+level: '1.420'
 links: []
 module: rules/global/engineering-standards.md
 normative: true
 rationale: null
 ref: ''
-reviewed: 2UoAEPC6fkoNxm8pdOueHjwAky_fWC2xNJ3bb0_AguI=
+reviewed: KE8yraBTaDQvIp_jAL3hG4PQYFbB9llDvFSqdM0X4zk=
 text: |
-  - Exclude non-deliverable build outputs; align dirs with .gitignore. Keep
-    task/review/build/verification-only evidence in OS/untracked temp, never
-    Git or test/CI requirements. Source/tests/config/reproducibility fixtures
-    and contractual product/distribution artifacts may remain.
+  - Exclude non-deliverable build outputs and align dirs with .gitignore. Keep
+    task/review/build/verification-only evidence out of Git and test/CI
+    requirements; OS/untracked temp is allowed.
+    Source/tests/config/reproducibility fixtures and contractual
+    product/distribution artifacts may remain.

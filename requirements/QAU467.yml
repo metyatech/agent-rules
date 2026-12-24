@@ -7,9 +7,9 @@ module: rules/global/quality-and-verification.md
 normative: true
 rationale: null
 ref: ''
-reviewed: qF6zYN0rcFS1pVQCioRllyupqgc3PqrVp3Y5zNKFQMo=
+reviewed: mQFZIU0mqJHRKQQ8JDI1SyYNjlWJfbgXJUNmDUkk-sU=
 text: |
-  - Separate confirmed facts/probable causes/unverified hypotheses; retries or
-    temporary non-reproduction don't prove fixes. Own-change incidents: compare
-    timing/logs/history/deployed revisions/before-after behavior; report
-    evidenced causality (own change/pre-existing/undetermined).
+  - Separate confirmed facts, probable causes and unverified hypotheses. Retries
+    or temporary non-reproduction do not prove fixes. For own-change incidents
+    compare timing/logs/history/deployed revisions/before-after behavior and
+    report evidenced causality (own change/pre-existing/undetermined).
