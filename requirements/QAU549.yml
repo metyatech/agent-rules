@@ -7,7 +7,7 @@ module: rationale/global/engineering-standards.md
 normative: false
 rationale: null
 ref: ''
-reviewed: _rZ_5jivY3VsvmgXIRVZKRrp6ETGB2oFLuixuTeLk6c=
+reviewed: UmJNF2CfBF_IDtyGInXKTlPDSShAHOkfrmufUakQ8VE=
 text: |
   ## Shared target failures and dependency defects
 
@@ -19,3 +19,5 @@ text: |
   exception is justified by the observed missed target and cross-project
   applicability; keep both obligations in existing engineering rules rather
   than introducing a separate module or workflow.
+
+  The user explicitly requires preservation of imported originals across all their VRChat projects, independent of source-control tooling. This scoped policy belongs in always-loaded guidance because the existing VRChat UVCS skill does not cover ordinary avatar or world customization.

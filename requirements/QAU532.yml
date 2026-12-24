@@ -7,7 +7,7 @@ module: rationale/global/quality-and-verification.md
 normative: false
 rationale: null
 ref: ''
-reviewed: t0skro-M4EhPeDTQO0JTr6SupO_VE9nqq8RPUXjGgnQ=
+reviewed: kZczhp_Xgm08CrjAecdbqirtQzifqBOyFijRW2zeRhU=
 text: |
   ## Mandatory gates and exact equality
 
@@ -43,3 +43,5 @@ text: |
   risk-proportionate verification. The narrow clarification warrants an
   advisory-budget exception because it addresses an observed failure at
   the existing verification decision point without new infrastructure.
+
+  Reusable regression tests belong to the target project, even when execution needs a disposable environment. User-approved after Varg tests were initially isolated from the maintained project. One-off probes remain disposable.

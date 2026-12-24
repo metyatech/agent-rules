@@ -32,3 +32,5 @@ The policy limits manual user testing to residual coverage and retains
 risk-proportionate verification. The narrow clarification warrants an
 advisory-budget exception because it addresses an observed failure at
 the existing verification decision point without new infrastructure.
+
+Reusable regression tests belong to the target project, even when execution needs a disposable environment. User-approved after Varg tests were initially isolated from the maintained project. One-off probes remain disposable.
