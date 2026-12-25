@@ -5,8 +5,8 @@ level: 1.458
 links: []
 module: rules/global/quality-and-verification.md
 normative: true
-rationale: null
+rationale: QAU532
 ref: ''
-reviewed: cYPGV9yfCBSzyyxLOPyNl7HnlEMv0LBCVAa95aQRsvg=
+reviewed: K4gW1txx2BVi0hU9RG1F__npqRPZJsTReqGaZxQJjDE=
 text: |
-  - Before changes, set binary acceptance criteria and an independent oracle; state outcomes. Prefer sufficient direct evidence to plans/harnesses. Select checks by affected contracts, required gates, risk, detection value and cost. Use repo-wide suites only when required/narrower checks are insufficient; expand for shared components/dependencies/runtime/broad workflows/uncertainty.
+  - Before changes, set binary acceptance criteria and an independent oracle; state outcomes. Prefer sufficient direct evidence to plans/harnesses. Select checks and review existing tests by affected contracts, required gates, risk, detection value and execution/maintenance cost; remove unnecessary, redundant or obsolete tests while preserving sufficient assurance. Use repo-wide suites only when required/narrower checks are insufficient; expand for shared components/dependencies/runtime/broad workflows/uncertainty.

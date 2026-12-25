@@ -34,3 +34,10 @@ advisory-budget exception because it addresses an observed failure at
 the existing verification decision point without new infrastructure.
 
 Reusable regression tests belong to the target project, even when execution needs a disposable environment. User-approved after Varg tests were initially isolated from the maintained project. One-off probes remain disposable.
+
+## Existing test necessity
+
+QAU458 records the user's test-speed policy after the CGCL audit initially
+assumed all existing tests must remain. Remove only unnecessary coverage
+while preserving sufficient assurance and mandatory gates. The narrow
+clarification warrants an advisory-budget exception; no new gate is needed.
